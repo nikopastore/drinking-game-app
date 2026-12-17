@@ -11,7 +11,7 @@ import {
   AGE_CONSENT_MAX_AGE,
   nativeAgeConfirmed,
 } from "@/lib/ageConsentConfig";
-const navigation = vi.hoisted(() => ({ pathname: "/games" }));
+const navigation = vi.hoisted(() => ({ pathname: "/play/beer-pong" }));
 vi.mock("next/navigation", () => ({ usePathname: () => navigation.pathname }));
 vi.mock("next/link", () => ({
   default: ({
@@ -38,7 +38,7 @@ function Application() {
 const status = (confirmed = false) =>
   new Response(JSON.stringify({ confirmed, version: AGE_CONSENT_VERSION }));
 beforeEach(() => {
-  navigation.pathname = "/games";
+  navigation.pathname = "/play/beer-pong";
 });
 afterEach(() => {
   cleanup();
@@ -46,6 +46,19 @@ afterEach(() => {
 });
 
 describe("age confirmation UI", () => {
+  it("shows rules while keeping play gated", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => status()),
+    );
+    navigation.pathname = "/games/beer-pong";
+    const view = render(<AgeGate>Read rules</AgeGate>);
+    expect(screen.getByText("Read rules")).toBeInTheDocument();
+    navigation.pathname = "/play/beer-pong";
+    view.rerender(<AgeGate>Start session</AgeGate>);
+    await screen.findByRole("button", { name: "I am of legal drinking age" });
+    expect(screen.queryByText("Start session")).toBeNull();
+  });
   it("renders public recipes immediately but gates a requested interactive action", async () => {
     navigation.pathname = "/cocktails/negroni";
     vi.stubGlobal(

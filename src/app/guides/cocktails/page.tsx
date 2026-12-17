@@ -77,11 +77,7 @@ export default function CocktailsGuidePage() {
             variant="primary"
           />
 
-          {/* AdSense In-Content Ad Placeholder */}
-          <div className="my-8 rounded-xl border border-dashed border-dark-600 bg-dark-800/40 px-6 py-10 text-center text-sm text-gray-500">
-            {/* AdSense: Guide In-Content Ad */}
-            Ad Placeholder - Guide In-Content
-          </div>
+
 
           <div className="prose prose-invert max-w-none mt-12">
             <h2>What Are Cocktails?</h2>

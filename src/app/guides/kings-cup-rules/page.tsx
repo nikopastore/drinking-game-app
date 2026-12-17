@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Kings Cup Rules: Complete Card Meanings & How to Play (2024 Guide)",
+  title: "Kings Cup Rules: Complete Card Meanings & How to Play",
   description: "Official Kings Cup rules with all card meanings explained. Learn the waterfall, make a rule, question master & more. Free printable rules + popular variations.",
   keywords: [
     "kings cup rules",

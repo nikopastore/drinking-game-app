@@ -1,4 +1,3 @@
-
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -16,7 +15,6 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-
 export const metadata: Metadata = {
   // CRITICAL: This tells Google your canonical domain
   metadataBase: new URL("https://sipwiki.app"),
@@ -26,7 +24,8 @@ export const metadata: Metadata = {
     default: "SipWiki - Drinking Game Rules & Party App",
     template: "%s | SipWiki",
   },
-  description: "SipWiki is a party companion with 58 drinking games, 50 cocktail recipes, party planning tools, and an AI game finder for house parties and game nights.",
+  description:
+    "SipWiki is a party companion with 58 drinking games, 50 cocktail recipes, party planning tools, and an AI game finder for house parties and game nights.",
 
   // Application name for brand recognition
   applicationName: "SipWiki",
@@ -65,7 +64,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "SipWiki - Drinking Game Rules & Party App",
-    description: "Browse 58 drinking games with complete rules. Card games, cup games, dice games, and no-prop favorites. Find the perfect party game tonight!",
+    description:
+      "Browse 58 drinking games with complete rules. Card games, cup games, dice games, and no-prop favorites. Find the perfect party game tonight!",
     type: "website",
     locale: "en_US",
     siteName: "SipWiki",
@@ -74,7 +74,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "SipWiki - Drinking Game Rules & Party App",
-    description: "Browse 58 drinking games with complete rules. Find the perfect party game tonight!",
+    description:
+      "Browse 58 drinking games with complete rules. Find the perfect party game tonight!",
   },
   alternates: {
     canonical: "https://sipwiki.app",
@@ -122,7 +123,7 @@ const websiteSchema = {
   name: "SipWiki",
   alternateName: "Sip Wiki",
   url: "https://sipwiki.app",
-  description: "The #1 drinking game rules and party game companion app",
+  description: "Drinking game rules and party game companion app",
   potentialAction: {
     "@type": "SearchAction",
     target: {
@@ -144,7 +145,9 @@ export default function RootLayout({
         {/* Organization Schema for Brand Identity */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema),
+          }}
         />
         {/* WebSite Schema for Sitelinks */}
         <script

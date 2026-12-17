@@ -16,6 +16,28 @@
     }
   ],
   "paths": {
+    "/catalog/games.json": {
+      "get": {
+        "operationId": "listGames",
+        "summary": "Public game rules, player ranges, equipment and canonical URLs",
+        "responses": {
+          "200": {
+            "description": "Game catalogue",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "count": { "type": "integer" },
+                    "games": { "type": "array", "items": { "type": "object" } }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/catalog/drinks.json": {
       "get": {
         "operationId": "listAdditionalDrinkRecipes",

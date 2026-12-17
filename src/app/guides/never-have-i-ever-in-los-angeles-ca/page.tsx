@@ -36,7 +36,7 @@ export default function NeverHaveIEverInLosAngelesPage() {
     author: { name: "SipWiki" },
     publishDate: "2025-01-15",
     url: "https://sipwiki.app/guides/never-have-i-ever-in-los-angeles-ca",
-    imageUrl: "/games/never-have-i-ever-1.png",
+    imageUrl: "/tabletop/never-have-i-ever.webp",
     keywords: ["Drinking Games", "Party Games", "Los Angeles", "City Guides"],
   });
 
@@ -73,11 +73,7 @@ export default function NeverHaveIEverInLosAngelesPage() {
             variant="primary"
           />
 
-          {/* AdSense In-Content Ad Placeholder */}
-          <div className="my-8 rounded-xl border border-dashed border-dark-600 bg-dark-800/40 px-6 py-10 text-center text-sm text-gray-500">
-            {/* AdSense: Guide In-Content Ad */}
-            Ad Placeholder - Guide In-Content
-          </div>
+
 
           <div className="prose prose-invert max-w-none mt-12">
             <h2>Playing Never Have I Ever in Los Angeles</h2>

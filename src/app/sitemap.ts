@@ -21,178 +21,178 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       // The root route redirects to /games; emit the canonical URL directly.
       url: `${baseUrl}/games`,
-      lastModified: new Date(),
+
       changeFrequency: "daily",
       priority: 1.0,
     },
     {
       url: `${baseUrl}/spin`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
       url: `${baseUrl}/submit`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${baseUrl}/shop`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.6,
     },
     {
       url: `${baseUrl}/about`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.8,
     },
     // SEO Tool Pages - High Priority
     {
       url: `${baseUrl}/party-planner`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.95,
     },
     {
       url: `${baseUrl}/alcohol-calculator`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/quiz`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/quiz/what-drinking-game-are-you`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.95,
     },
     {
       url: `${baseUrl}/quiz/what-cocktail-are-you`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.95,
     },
     {
       url: `${baseUrl}/drinking-quiz`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.85,
     },
     // SEO Guide Pages - High Priority
     {
       url: `${baseUrl}/guides`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.9,
     },
     // Cocktails Section - High Priority
     {
       url: `${baseUrl}/cocktails`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/drinks`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/drinks/cocktails`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/drinks/shots`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/drinks/punches`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/drinks/mocktails`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/tv-games`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/games/for-2-people`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/games/for-3-people`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/games/for-4-people`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/games/for-5-plus`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/games/for-large-groups`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.85,
     },
     {
       url: `${baseUrl}/guides/kings-cup-rules`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.95,
     },
     {
       url: `${baseUrl}/guides/beer-pong-rules`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.95,
     },
     {
       url: `${baseUrl}/guides/drinking-games-for-2`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/guides/drinking-games-without-cards`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/guides/drinking-games-for-large-groups`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -441,7 +441,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const guidePages: MetadataRoute.Sitemap = guideSlugs.map((slug) => ({
     url: `${baseUrl}/guides/${slug}`,
-    lastModified: new Date(),
+
     changeFrequency: "monthly" as const,
     priority: 0.85,
   }));
@@ -450,7 +450,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const categoryPages: MetadataRoute.Sitemap = getAllCategorySlugs().map(
     (slug) => ({
       url: `${baseUrl}/games/${slug}`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly" as const,
       priority: 0.8,
     }),
@@ -459,7 +459,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Game detail pages
   const gamePages: MetadataRoute.Sitemap = games.map((game) => ({
     url: `${baseUrl}/games/${game.slug}`,
-    lastModified: new Date(),
+
     changeFrequency: "monthly" as const,
     priority: 0.9,
   }));
@@ -494,14 +494,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((drink) => !cocktails.some((c) => c.slug === drink.slug))
     .map((drink) => ({
       url: `${baseUrl}/drinks/${drink.slug}`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly" as const,
       priority: 0.8,
     }));
 
   const tvGamePages: MetadataRoute.Sitemap = tvGames.map((game) => ({
     url: `${baseUrl}/tv-games/${game.slug}`,
-    lastModified: new Date(),
+
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
@@ -509,7 +509,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogIndexPages: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}/blog`,
-      lastModified: new Date(),
+
       changeFrequency: "weekly" as const,
       priority: 0.9,
     },
@@ -518,7 +518,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogCategoryPages: MetadataRoute.Sitemap = blogCategories.map(
     (category) => ({
       url: `${baseUrl}/blog/${category.slug}`,
-      lastModified: new Date(),
+
       changeFrequency: "monthly" as const,
       priority: 0.75,
     }),
@@ -526,12 +526,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogPostPages: MetadataRoute.Sitemap = blogPosts.map((post) => ({
     url: `${baseUrl}${post.slug}`,
-    lastModified: new Date(),
+
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
 
-  return [
+  const entries = [
     ...staticPages,
     ...guidePages,
     ...categoryPages,
@@ -544,4 +544,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...blogCategoryPages,
     ...blogPostPages,
   ];
+  return Array.from(new Map(entries.map((e) => [e.url, e])).values());
 }

@@ -10,7 +10,7 @@ import {
 } from "react";
 import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui";
-import { Wine, AlertTriangle } from "lucide-react";
+import { BrandWordmark } from "./BrandWordmark";
 import Link from "next/link";
 import {
   AGE_CONSENT_MAX_AGE,
@@ -39,7 +39,10 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
     pathname === "/terms" ||
     pathname === "/auth/callback";
   // Public recipes are identical for people and crawlers. Personal tools remain gated.
+  const gamePage = /^\/(games|tv-games|guides)(\/|$)/.test(pathname);
   const publicRecipe =
+    pathname === "/shop" ||
+    gamePage ||
     pathname === "/cocktails" ||
     pathname.startsWith("/cocktails/") ||
     pathname === "/drinks" ||
@@ -182,10 +185,7 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
         role="status"
         className="min-h-screen bg-dark-900 flex items-center justify-center"
       >
-        <Wine
-          aria-label="Loading age confirmation"
-          className="h-12 w-12 animate-pulse text-neon-pink"
-        />
+        Checking age confirmation…
       </div>
     );
   } else {
@@ -193,13 +193,8 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
       <div className="min-h-screen bg-dark-900 flex items-center justify-center p-4">
         <div className="max-w-md w-full bg-dark-800 border border-dark-600 rounded-xl p-8">
           <div className="text-center mb-6">
-            {declined ? (
-              <AlertTriangle className="mx-auto mb-4 h-14 w-14 text-yellow-500" />
-            ) : (
-              <Wine className="mx-auto mb-4 h-14 w-14 text-neon-pink" />
-            )}
-            <h1 className="text-3xl font-bold text-white">
-              Sip<span className="text-neon-pink">Wiki</span>
+            <h1>
+              <BrandWordmark />
             </h1>
             <p className="mt-2 text-gray-400">Your party companion</p>
           </div>
@@ -232,7 +227,7 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
             <div className="space-y-3">
               <Button
                 size="lg"
-                className="w-full"
+                className="w-full !rounded !bg-[#e9b48a] !text-black !shadow-none"
                 isLoading={busy}
                 onClick={() => void confirm()}
               >
@@ -269,7 +264,11 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
                 setDeclined(false);
               }}
             >
-              Back to recipe
+              {pathname.startsWith("/guides")
+                ? "Back to guide"
+                : gamePage
+                  ? "Back to games"
+                  : "Back to recipe"}
             </Button>
           )}
           <p className="mt-6 text-xs text-center text-gray-400">

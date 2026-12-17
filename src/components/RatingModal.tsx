@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Modal, Button } from "@/components/ui";
-import { Star, PartyPopper } from "lucide-react";
+import { Star } from "lucide-react";
 import { cn, getDeviceId } from "@/lib/utils";
 
 interface RatingModalProps {
@@ -36,17 +36,20 @@ export function RatingModal({
         localStorage.setItem(`sipwiki-rating:${gameSlug}`, String(score));
       } else {
         const response = await fetch("/api/ratings", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ gameSlug, score, deviceId: getDeviceId() }),
-      });
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ gameSlug, score, deviceId: getDeviceId() }),
+        });
 
-        if (response.status === 428) window.dispatchEvent(new Event("sipwiki-age-consent-expired"));
+        if (response.status === 428)
+          window.dispatchEvent(new Event("sipwiki-age-consent-expired"));
         if (!response.ok) throw new Error("Rating unavailable");
       }
       setHasRated(true);
     } catch {
-      setError("Your rating could not be saved. Please try again or skip for now.");
+      setError(
+        "Your rating could not be saved. Please try again or skip for now.",
+      );
     } finally {
       setIsSubmitting(false);
     }
@@ -64,14 +67,15 @@ export function RatingModal({
   };
 
   return (
-    <Modal isOpen={isOpen} onClose={onSkip} title={`Rate ${gameName}`} size="sm">
+    <Modal
+      isOpen={isOpen}
+      onClose={onSkip}
+      title={`Rate ${gameName}`}
+      size="sm"
+    >
       <div className="text-center py-4">
         {!hasRated ? (
           <>
-            <div className="w-16 h-16 rounded-full bg-neon-pink/20 flex items-center justify-center mx-auto mb-4">
-              <PartyPopper className="h-8 w-8 text-neon-pink" />
-            </div>
-
             <h2 className="text-xl font-bold text-white mb-2">
               How was {gameName}?
             </h2>
@@ -96,7 +100,7 @@ export function RatingModal({
                       "h-10 w-10 transition-colors",
                       (hoveredRating || rating) >= score
                         ? "fill-neon-yellow text-neon-yellow"
-                        : "text-dark-600"
+                        : "text-dark-600",
                     )}
                   />
                 </button>
@@ -107,7 +111,11 @@ export function RatingModal({
             <p className="text-gray-300 h-6 mb-6">
               {getRatingLabel(hoveredRating || rating)}
             </p>
-            {error && <p role="alert" className="mb-4 text-sm text-red-400">{error}</p>}
+            {error && (
+              <p role="alert" className="mb-4 text-sm text-red-400">
+                {error}
+              </p>
+            )}
 
             <Button variant="ghost" onClick={onSkip} className="w-full">
               Skip for now

@@ -1,4 +1,3 @@
-
 import { describe, expect, it, vi } from "vitest";
 import { render, screen } from "@testing-library/react";
 import { GameCard } from "./GameCard";
@@ -44,37 +43,41 @@ describe("GameCard", () => {
   });
 
   it("retains the existing cover artwork", () => {
-    render(<GameCard game={createMockGame({ image: "/games/beer-pong.webp" })} />);
-    expect(screen.getByRole("img", { name: "Beer Pong" })).toHaveAttribute("src", "/games/beer-pong.webp");
+    render(
+      <GameCard game={createMockGame({ image: "/games/beer-pong.webp" })} />,
+    );
+    expect(screen.getByRole("img", { name: "Beer Pong" })).toHaveAttribute(
+      "src",
+      "/games/beer-pong.webp",
+    );
   });
 
   it("uses a semantic link to the game page", () => {
     render(<GameCard game={createMockGame({ slug: "flip-cup" })} />);
-    expect(screen.getByRole("link", { name: /View Beer Pong rules/i })).toHaveAttribute("href", "/games/flip-cup");
+    expect(
+      screen.getByRole("link", { name: /View Beer Pong rules/i }),
+    ).toHaveAttribute("href", "/games/flip-cup");
   });
 
   it("renders sip factor when requested", () => {
-    render(<GameCard game={createMockGame({ drunkenness_level: 4 })} showSipFactor />);
+    render(
+      <GameCard
+        game={createMockGame({ drunkenness_level: 4 })}
+        showSipFactor
+      />,
+    );
     expect(screen.getByLabelText("Sip factor 4 out of 5")).toBeInTheDocument();
-    expect(screen.getByText(/more glasses means more sips/i)).toBeInTheDocument();
+    expect(screen.getByText("Sip factor 4/5")).toBeInTheDocument();
   });
 
   it("does not render the expanded sip factor by default", () => {
     render(<GameCard game={createMockGame()} />);
-    expect(screen.queryByText(/more glasses means more sips/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/Sip factor/i)).not.toBeInTheDocument();
   });
 
-  it.each([
-    [["cards"], "Card game", "🃏"],
-    [["ping pong balls"], "Pong", "🏓"],
-    [["dice"], "Dice game", "🎲"],
-    [["cups"], "Cup game", "🥤"],
-    [[], "Movie game", "🎬"],
-    [[], "Thunderstruck", "🎵"],
-    [["no prop"], "Conversation", "💬"],
-    [["random stuff"], "Other game", "🎉"],
-  ])("shows the right fallback artwork for %s", (materials, name, emoji) => {
-    render(<GameCard game={createMockGame({ image: undefined, materials, name })} />);
-    expect(screen.getByText(emoji)).toBeInTheDocument();
+  it("keeps image-free games readable without poster placeholders", () => {
+    render(<GameCard game={createMockGame()} />);
+    expect(screen.getByRole("heading")).toHaveTextContent("Beer Pong");
+    expect(screen.queryByRole("img")).toBeNull();
   });
 });

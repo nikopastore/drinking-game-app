@@ -1,131 +1,60 @@
-import { Game } from "@/types";
-import { Badge, Card, CardContent } from "@/components/ui";
-import { ExternalLink, Package } from "lucide-react";
-import {
-  getAffiliateLink,
-  getBundleSuggestions,
-  nonAffiliateItems,
-} from "@/config/monetizationConfig";
+"use client";
+import type { Game } from "@/types";
+import { getAffiliateLink } from "@/config/monetizationConfig";
 import { withAssociateTag } from "@/lib/affiliateUrl";
-
-const formatPrice = (value: number) => `$${value.toFixed(0)}`;
-
-const parsePrice = (price?: string) => {
-  if (!price) return null;
-  const cleaned = price.replace(/[^0-9.]/g, "");
-  const parsed = Number(cleaned);
-  return Number.isFinite(parsed) ? parsed : null;
-};
-
+import { trackEvent } from "@/lib/analytics";
+import g from "./games/Games.module.css";
 export function WhatYouNeed({ game }: { game: Game }) {
-  const materials = game.materials[0] === "no prop" ? [] : game.materials;
-
-  const affiliateItems = materials.map((material) => {
-    const affiliate = getAffiliateLink(material);
-    return {
-      material,
-      affiliate,
-      isNonAffiliate: nonAffiliateItems.includes(material.toLowerCase()),
-    };
+  const materials = game.materials.filter((m) => m !== "no prop");
+  const items = materials.flatMap((m) => {
+    const p = getAffiliateLink(m);
+    return p ? [{ ...p, m }] : [];
   });
-
-  const pricedItems = affiliateItems
-    .map((item) => parsePrice(item.affiliate?.price))
-    .filter((price): price is number => price !== null);
-
-  const estimatedTotal = pricedItems.length
-    ? formatPrice(pricedItems.reduce((sum, price) => sum + price, 0))
-    : "Varies";
-
-  const bundles = getBundleSuggestions(game.materials, game.slug);
-
   return (
-    <div className="space-y-4 mb-8">
-      <Card className="border-dark-600">
-        <CardContent className="p-6">
-          <h2 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
-            <Package className="h-5 w-5 text-neon-pink" />
-            What You Need
-          </h2>
-
-          {materials.length === 0 ? (
-            <Badge variant="green" className="text-base py-1.5 px-3">
-              No props needed - just bring drinks!
-            </Badge>
-          ) : (
-            <div className="flex flex-wrap gap-3">
-              {affiliateItems.map((item) => {
-                if (item.affiliate && !item.isNonAffiliate) {
-                  return (
-                    <a
-                      key={item.material}
-                      href={withAssociateTag(item.affiliate.url)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-amber-500 to-orange-500 text-white font-medium rounded-lg hover:opacity-90 transition-all hover:scale-105"
-                    >
-                      <span>{item.affiliate.label}</span>
-                      {item.affiliate.price ? (
-                        <span className="text-xs opacity-80">{item.affiliate.price}</span>
-                      ) : null}
-                      <ExternalLink className="h-4 w-4" />
-                    </a>
-                  );
-                }
-
-                return (
-                  <Badge
-                    key={item.material}
-                    variant="muted"
-                    className="text-base py-1.5 px-3 capitalize"
-                  >
-                    {item.material}
-                  </Badge>
-                );
-              })}
-            </div>
-          )}
-
-          <p className="text-sm text-gray-500 mt-4">
-            Estimated gear cost: <span className="text-gray-300">{estimatedTotal}</span>
-          </p>
-          <p className="text-xs text-gray-500 mt-2">* Amazon affiliate links help support SipWiki</p>
-        </CardContent>
-      </Card>
-
-      {bundles.length > 0 && (
-        <Card className="border-dark-600">
-          <CardContent className="p-6">
-            <h3 className="text-lg font-bold text-white mb-3">Bundle Suggestions</h3>
-            <div className="grid gap-3 md:grid-cols-2">
-              {bundles.map((bundle) => (
-                <a
-                  key={bundle.id}
-                  href={bundle.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex flex-col gap-2 p-4 rounded-lg border border-dark-600 bg-dark-800/60 hover:border-neon-pink/50 transition-colors"
-                >
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <p className="text-white font-semibold">{bundle.title}</p>
-                      <p className="text-sm text-gray-400">{bundle.description}</p>
-                    </div>
-                    <Badge variant="pink" className="text-xs">{bundle.price}</Badge>
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    {bundle.tags.map((tag) => (
-                      <Badge key={tag} variant="muted" className="text-[10px] uppercase tracking-wide">
-                        {tag}
-                      </Badge>
-                    ))}
-                  </div>
-                </a>
-              ))}
-            </div>
-          </CardContent>
-        </Card>
+    <section className={g.gear}>
+      <h2 className="font-serif text-3xl">What you need</h2>
+      {materials.length ? (
+        <ul>
+          {materials.map((m) => (
+            <li className="capitalize" key={m}>
+              {m}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p>No props needed.</p>
       )}
-    </div>
+      {game.slug === "beer-pong" && (
+        <p>
+          For two racks, set out 20 cups and two balls. Fill the cups with water
+          and keep drinks separate.
+        </p>
+      )}
+      {items.length > 0 && (
+        <>
+          <h3 className="font-serif text-xl">Missing supplies?</h3>
+          <small>
+            As an Amazon Associate, SipWiki earns from qualifying purchases.
+          </small>
+          {items.map((p) => (
+            <a
+              key={p.m}
+              href={withAssociateTag(p.url)}
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              onClick={() =>
+                trackEvent(
+                  "affiliate_click",
+                  "gear-" + p.m.replaceAll(" ", "-"),
+                )
+              }
+            >
+              {p.label}
+              <span className="block text-sm">Check price on Amazon ↗</span>
+            </a>
+          ))}
+        </>
+      )}
+    </section>
   );
 }
