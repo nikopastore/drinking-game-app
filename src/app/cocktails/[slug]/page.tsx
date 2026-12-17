@@ -1,171 +1,51 @@
 import { notFound } from "next/navigation";
-import { getCocktailBySlug, cocktails } from "@/config/cocktailData";
+import { cocktails, getCocktailBySlug } from "@/config/cocktailData";
 import { CocktailDetailClient } from "./CocktailDetailClient";
+import { recipeJsonLd } from "@/lib/cocktailRecipes";
 import type { Metadata } from "next";
-import type { Cocktail } from "@/types";
-
-interface PageProps {
-  params: Promise<{ slug: string }>;
+type Props = { params: Promise<{ slug: string }> };
+export function generateStaticParams() {
+  return cocktails.map((c) => ({ slug: c.slug }));
 }
-
-export async function generateStaticParams() {
-  return cocktails.map((cocktail) => ({
-    slug: cocktail.slug,
-  }));
-}
-
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const cocktail = getCocktailBySlug(slug);
-
-  if (!cocktail) {
-    return {
-      title: "Cocktail Not Found - SipWiki",
-    };
-  }
-
-  const difficultyLabel = ["Easy", "Medium", "Hard"][cocktail.difficulty - 1];
-  const spiritName = cocktail.baseSpirit === "none"
-    ? "Non-Alcoholic"
-    : cocktail.baseSpirit.charAt(0).toUpperCase() + cocktail.baseSpirit.slice(1);
-
-  // SEO optimized title
-  const seoTitle = `${cocktail.name} Recipe - How to Make a ${cocktail.name}`;
-
-  // SEO optimized description
-  const ingredientList = cocktail.ingredients.slice(0, 3).map(i => i.name).join(", ");
-  const seoDescription = `Learn how to make a perfect ${cocktail.name}. ${difficultyLabel} ${spiritName.toLowerCase()} cocktail with ${ingredientList}. Step-by-step instructions and pro tips.`;
-
+  const c = getCocktailBySlug(slug);
+  if (!c) return { title: "Recipe not found" };
   return {
-    title: seoTitle,
-    description: seoDescription,
-    alternates: { canonical: `/cocktails/${cocktail.slug}` },
-    keywords: [
-      `${cocktail.name.toLowerCase()} recipe`,
-      `how to make ${cocktail.name.toLowerCase()}`,
-      `${cocktail.name.toLowerCase()} cocktail`,
-      `${cocktail.baseSpirit} cocktails`,
-      `${cocktail.category} cocktails`,
-      "cocktail recipes",
-      "drink recipes",
-      "mixed drinks",
-    ],
+    title: `${c.name} Recipe – Ingredients & Instructions`,
+    description: c.description,
+    alternates: {
+      canonical: `/cocktails/${slug}`,
+      types: { "application/json": `/api/catalog/cocktails/${slug}` },
+    },
     openGraph: {
-      title: `${cocktail.name} Recipe - Complete Cocktail Guide`,
-      description: seoDescription,
+      title: `${c.name} Recipe`,
+      description: c.description,
+      url: `https://sipwiki.app/cocktails/${slug}`,
       type: "article",
-      images: cocktail.image ? [{ url: cocktail.image, alt: `${cocktail.name} cocktail` }] : undefined,
+      images: c.image ? [{ url: c.image, alt: c.name }] : undefined,
     },
     twitter: {
       card: "summary_large_image",
-      title: `${cocktail.name} Recipe`,
-      description: `Learn how to make a ${cocktail.name}. ${difficultyLabel} difficulty.`,
+      title: `${c.name} Recipe`,
+      description: c.description,
+      images: c.image ? [c.image] : undefined,
     },
   };
 }
-
-// Generate Recipe JSON-LD structured data
-function generateRecipeJsonLd(cocktail: Cocktail) {
-  const difficultyLabel = ["Easy", "Medium", "Hard"][cocktail.difficulty - 1];
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "Recipe",
-    name: cocktail.name,
-    description: cocktail.description,
-    author: {
-      "@type": "Organization",
-      name: "SipWiki",
-      url: "https://sipwiki.app",
-    },
-    datePublished: cocktail.created_at,
-    prepTime: "PT5M",
-    totalTime: cocktail.difficulty === 1 ? "PT5M" : cocktail.difficulty === 2 ? "PT10M" : "PT15M",
-    recipeCategory: "Cocktail",
-    recipeCuisine: "International",
-    recipeYield: "1 serving",
-    keywords: [
-      cocktail.name,
-      `${cocktail.baseSpirit} cocktail`,
-      cocktail.category,
-      ...cocktail.tags,
-    ].join(", "),
-    recipeIngredient: cocktail.ingredients.map(
-      (i) => `${i.amount}${i.unit ? ` ${i.unit}` : ""} ${i.name}`
-    ),
-    recipeInstructions: cocktail.instructions.map((step, index) => ({
-      "@type": "HowToStep",
-      position: index + 1,
-      text: step,
-    })),
-    nutrition: {
-      "@type": "NutritionInformation",
-      servingSize: "1 cocktail",
-    },
-    suitableForDiet: cocktail.baseSpirit === "none" ? "https://schema.org/VeganDiet" : undefined,
-    tool: [
-      { "@type": "HowToTool", name: cocktail.glass },
-      { "@type": "HowToTool", name: "Shaker" },
-      { "@type": "HowToTool", name: "Jigger" },
-    ],
-    url: `https://sipwiki.app/cocktails/${cocktail.slug}`,
-    ...(cocktail.image && { image: `https://sipwiki.app${cocktail.image}` }),
-  };
-}
-
-// Generate HowTo JSON-LD for additional SEO
-function generateHowToJsonLd(cocktail: Cocktail) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    name: `How to Make a ${cocktail.name}`,
-    description: cocktail.description,
-    totalTime: cocktail.difficulty === 1 ? "PT5M" : cocktail.difficulty === 2 ? "PT10M" : "PT15M",
-    estimatedCost: {
-      "@type": "MonetaryAmount",
-      currency: "USD",
-      value: cocktail.difficulty === 1 ? "5" : cocktail.difficulty === 2 ? "10" : "15",
-    },
-    supply: cocktail.ingredients.map((i) => ({
-      "@type": "HowToSupply",
-      name: i.name,
-    })),
-    tool: [
-      { "@type": "HowToTool", name: cocktail.glass },
-      { "@type": "HowToTool", name: "Cocktail shaker" },
-      { "@type": "HowToTool", name: "Jigger or measuring cup" },
-    ],
-    step: cocktail.instructions.map((step, index) => ({
-      "@type": "HowToStep",
-      position: index + 1,
-      text: step,
-    })),
-  };
-}
-
-export default async function CocktailPage({ params }: PageProps) {
+export default async function CocktailPage({ params }: Props) {
   const { slug } = await params;
-  const cocktail = getCocktailBySlug(slug);
-
-  if (!cocktail) {
-    notFound();
-  }
-
-  const recipeJsonLd = generateRecipeJsonLd(cocktail);
-  const howToJsonLd = generateHowToJsonLd(cocktail);
-
+  const c = getCocktailBySlug(slug);
+  if (!c) notFound();
   return (
     <>
-      {/* JSON-LD Structured Data */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(recipeJsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(recipeJsonLd(c)).replace(/</g, "\\u003c"),
+        }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }}
-      />
-      <CocktailDetailClient cocktail={cocktail} />
+      <CocktailDetailClient key={c.slug} cocktail={c} />
     </>
   );
 }

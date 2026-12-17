@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "SipWiki Drinking Games API",
-    "description": "Search and discover 100+ drinking games with complete rules. Find party games by players, materials, and intensity level. Includes classics like Kings Cup, Beer Pong, Flip Cup, Never Have I Ever, and more.",
+    "description": "Discover SipWiki drinking games and public cocktail recipes. Personal bar-cart inventories are private and are not exposed by this API.",
     "version": "1.0.0",
     "contact": {
       "name": "SipWiki Support",
@@ -16,6 +16,70 @@
     }
   ],
   "paths": {
+    "/catalog/drinks.json": {
+      "get": {
+        "operationId": "listAdditionalDrinkRecipes",
+        "summary": "Read additional recipes and variations, with source and preferred canonical URLs",
+        "responses": {
+          "200": {
+            "description": "Additional public recipes",
+            "content": {
+              "application/json": { "schema": { "type": "object" } }
+            }
+          }
+        }
+      }
+    },
+    "/catalog/cocktails.json": {
+      "get": {
+        "operationId": "listCocktailRecipes",
+        "summary": "Read the public cocktail catalogue with ingredients, instructions and canonical URLs",
+        "responses": {
+          "200": {
+            "description": "Public recipe catalogue",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["version", "count", "recipes"],
+                  "properties": {
+                    "version": { "type": "integer" },
+                    "count": { "type": "integer" },
+                    "recipes": {
+                      "type": "array",
+                      "items": { "type": "object" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/catalog/cocktails/{slug}": {
+      "get": {
+        "operationId": "getCocktailRecipe",
+        "summary": "Read one public cocktail recipe",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Recipe including quantities, method, canonical URL and Recipe schema",
+            "content": {
+              "application/json": { "schema": { "type": "object" } }
+            }
+          },
+          "404": { "description": "Unknown recipe" }
+        }
+      }
+    },
     "/mcp": {
       "post": {
         "operationId": "mcpRequest",
@@ -80,13 +144,37 @@
       "Game": {
         "type": "object",
         "properties": {
-          "name": { "type": "string", "description": "Game name (e.g., Kings Cup, Beer Pong)" },
-          "slug": { "type": "string", "description": "URL-friendly identifier" },
-          "description": { "type": "string", "description": "Short game description" },
-          "rules": { "type": "string", "description": "Complete game rules and instructions" },
-          "players": { "type": "string", "description": "Player count range (e.g., 4-10)" },
-          "materials": { "type": "array", "items": { "type": "string" }, "description": "Required materials (cards, dice, cups, etc.)" },
-          "sipFactor": { "type": "integer", "minimum": 1, "maximum": 5, "description": "Drinking intensity 1-5" },
+          "name": {
+            "type": "string",
+            "description": "Game name (e.g., Kings Cup, Beer Pong)"
+          },
+          "slug": {
+            "type": "string",
+            "description": "URL-friendly identifier"
+          },
+          "description": {
+            "type": "string",
+            "description": "Short game description"
+          },
+          "rules": {
+            "type": "string",
+            "description": "Complete game rules and instructions"
+          },
+          "players": {
+            "type": "string",
+            "description": "Player count range (e.g., 4-10)"
+          },
+          "materials": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Required materials (cards, dice, cups, etc.)"
+          },
+          "sipFactor": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5,
+            "description": "Drinking intensity 1-5"
+          },
           "alcoholType": { "type": "string", "enum": ["beer", "liquor", "any"] }
         }
       }

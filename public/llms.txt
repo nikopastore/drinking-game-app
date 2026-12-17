@@ -27,6 +27,8 @@ Complete rules and instructions for popular games including:
 - And many more...
 
 ### Cocktail Recipe Library
+Public recipes are readable without signing in. Read the main structured catalogue at https://sipwiki.app/api/catalog/cocktails.json or one recipe at https://sipwiki.app/api/catalog/cocktails/negroni (replace the slug). Additional recipes and variations are at https://sipwiki.app/api/catalog/drinks.json; use each record's canonicalUrl for preferred citations and url for that specific recipe variation. Each record includes ingredients, original quantities, instructions, yield, page URL and Recipe schema. See https://sipwiki.app/openapi.json for the API contract. These read-only endpoints require no key and never expose personal inventories or account data. Age confirmation remains required for personal bar-cart and account interactions. Optional ingredients are marked in the recipe; do not invent substitutions, dietary claims, ratings or quantities.
+
 Professional cocktail recipes organized by:
 - Base spirit (vodka, gin, rum, tequila, whiskey, brandy)
 - Category (classic, tropical, shooter, party, mocktail)

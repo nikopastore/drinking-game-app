@@ -1,49 +1,39 @@
 "use client";
-
-import { Dice5, Martini } from "lucide-react";
-import { useRouter } from "next/navigation";
-import { AppMode, useMode } from "@/contexts/ModeContext";
-import { cn } from "@/lib/utils";
-
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useMode } from "@/contexts/ModeContext";
+import s from "./SectionSwitch.module.css";
 export function ModeToggle() {
+  const path = usePathname();
   const { mode, setMode } = useMode();
-  const router = useRouter();
-
-  const selectMode = (nextMode: AppMode) => {
-    setMode(nextMode);
-    router.push(nextMode === "games" ? "/games" : "/cocktails");
-  };
-
+  const active =
+    path.startsWith("/cocktails") ||
+    path.startsWith("/drinks") ||
+    path === "/quiz/what-cocktail-are-you" ||
+    path === "/liquor-cabinet"
+      ? "cocktails"
+      : path.startsWith("/games")
+        ? "games"
+        : mode;
   return (
-    <div className="flex items-center rounded-full border border-white/10 bg-dark-800 p-1">
-      <button
-        type="button"
-        onClick={() => selectMode("games")}
-        className={cn(
-          "flex h-8 items-center gap-1.5 rounded-full px-3 text-xs font-bold transition",
-          mode === "games" ? "bg-[#fff7eb] text-dark-900 shadow-sm" : "text-muted hover:text-white"
-        )}
-        aria-pressed={mode === "games"}
+    <nav className={s.switch} aria-label="SipWiki sections">
+      <Link
+        href="/games"
+        aria-current={active === "games" ? "page" : undefined}
+        onClick={() => setMode("games")}
       >
-        <Dice5 className="h-3.5 w-3.5" />
-        <span className="hidden sm:inline">Games</span>
-      </button>
-      <button
-        type="button"
-        onClick={() => selectMode("cocktails")}
-        className={cn(
-          "flex h-8 items-center gap-1.5 rounded-full px-3 text-xs font-bold transition",
-          mode === "cocktails" ? "bg-neon-purple text-white shadow-sm" : "text-muted hover:text-white"
-        )}
-        aria-pressed={mode === "cocktails"}
+        Games
+      </Link>
+      <Link
+        href="/cocktails"
+        aria-current={active === "cocktails" ? "page" : undefined}
+        onClick={() => setMode("cocktails")}
       >
-        <Martini className="h-3.5 w-3.5" />
-        <span className="hidden sm:inline">Cocktails</span>
-      </button>
-    </div>
+        Cocktails
+      </Link>
+    </nav>
   );
 }
-
 export function ModeToggleCompact() {
   return <ModeToggle />;
 }

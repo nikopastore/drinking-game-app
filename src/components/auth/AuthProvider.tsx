@@ -1,6 +1,14 @@
 "use client";
 
-import { createContext, useContext, useState, useEffect, useCallback, ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useState,
+  useEffect,
+  useCallback,
+  Suspense,
+  ReactNode,
+} from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import { User } from "@supabase/supabase-js";
 import { useAuth } from "@/lib/auth/useAuth";
@@ -8,6 +16,7 @@ import { AuthModal } from "./AuthModal";
 import { ContactSyncPrompt } from "@/components/contacts/ContactSyncPrompt";
 import { FriendsFoundModal } from "@/components/contacts/FriendsFoundModal";
 import { Friend, UserProfile } from "@/types";
+import { useAgeGate } from "@/components/AgeGate";
 
 type AuthStep = "idle" | "auth" | "contact-sync" | "friends-found";
 
@@ -36,9 +45,38 @@ interface AuthProviderProps {
   children: ReactNode;
 }
 
-export function AuthProvider({ children }: AuthProviderProps) {
-  const searchParams = useSearchParams();
+// Keep query-dependent auth handling inside its own boundary, so public recipes
+// retain server-rendered HTML instead of suspending the entire application.
+function AuthReturn({
+  user,
+  profile,
+  onReturn,
+}: {
+  user: User | null;
+  profile: UserProfile | null;
+  onReturn: () => void;
+}) {
+  const params = useSearchParams();
   const router = useRouter();
+  const { isVerified } = useAgeGate();
+  useEffect(() => {
+    if (
+      isVerified &&
+      params.get("auth") === "success" &&
+      user &&
+      !profile?.contacts_synced_at
+    ) {
+      onReturn();
+      const url = new URL(window.location.href);
+      url.searchParams.delete("auth");
+      router.replace(url.pathname + url.search, { scroll: false });
+    }
+  }, [params, user, profile, router, onReturn, isVerified]);
+  return null;
+}
+
+export function AuthProvider({ children }: AuthProviderProps) {
+  const { isVerified, requestVerification } = useAgeGate();
   const {
     user,
     profile,
@@ -50,26 +88,19 @@ export function AuthProvider({ children }: AuthProviderProps) {
   const [authStep, setAuthStep] = useState<AuthStep>("idle");
   const [foundFriends, setFoundFriends] = useState<Friend[]>([]);
 
-  // Check for auth callback params
-  useEffect(() => {
-    const authStatus = searchParams.get("auth");
-    if (authStatus === "success" && user && !profile?.contacts_synced_at) {
-      // User just logged in and hasn't synced contacts - show contact sync prompt
-      setAuthStep("contact-sync");
-      // Clean up URL
-      const url = new URL(window.location.href);
-      url.searchParams.delete("auth");
-      router.replace(url.pathname + url.search, { scroll: false });
-    }
-  }, [searchParams, user, profile, router]);
+  const handleAuthReturn = useCallback(() => setAuthStep("contact-sync"), []);
 
   const requireAuth = useCallback(() => {
+    if (!isVerified) {
+      requestVerification();
+      return false;
+    }
     if (user) {
       return true;
     }
     setAuthStep("auth");
     return false;
-  }, [user]);
+  }, [user, isVerified, requestVerification]);
 
   const handleAuthModalClose = () => {
     setAuthStep("idle");
@@ -111,13 +142,13 @@ export function AuthProvider({ children }: AuthProviderProps) {
 
   return (
     <AuthContext.Provider value={contextValue}>
+      <Suspense fallback={null}>
+        <AuthReturn user={user} profile={profile} onReturn={handleAuthReturn} />
+      </Suspense>
       {children}
 
       {/* Auth Modal */}
-      <AuthModal
-        isOpen={authStep === "auth"}
-        onClose={handleAuthModalClose}
-      />
+      <AuthModal isOpen={authStep === "auth"} onClose={handleAuthModalClose} />
 
       {/* Contact Sync Prompt - shown after successful OAuth */}
       {user && (
