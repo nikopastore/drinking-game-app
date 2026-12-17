@@ -1,6 +1,12 @@
 "use client";
 
-import { createContext, useContext, useState, useEffect, ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useState,
+  useEffect,
+  ReactNode,
+} from "react";
 import { usePathname } from "next/navigation";
 
 export type AppMode = "games" | "cocktails";
@@ -46,7 +52,7 @@ export function ModeProvider({ children }: ModeProviderProps) {
 
   // Auto-detect mode from URL
   useEffect(() => {
-    if (pathname.startsWith("/cocktail") || pathname.startsWith("/cocktails")) {
+    if (pathname.startsWith("/cocktail") || pathname === "/liquor-cabinet") {
       setModeState("cocktails");
     } else if (pathname.startsWith("/game") || pathname.startsWith("/games")) {
       setModeState("games");
@@ -57,16 +63,25 @@ export function ModeProvider({ children }: ModeProviderProps) {
   // Load preference from cookie on mount
   useEffect(() => {
     const saved = getModeCookie();
-    if (saved) {
+    if (
+      saved &&
+      !pathname.startsWith("/cocktail") &&
+      pathname !== "/liquor-cabinet" &&
+      !pathname.startsWith("/game")
+    ) {
       setModeState(saved);
     }
-  }, []);
+  }, [pathname]);
 
   // Save preference to cookie and localStorage
   const setMode = (newMode: AppMode) => {
     setModeState(newMode);
     setModeCookie(newMode);
-    localStorage.setItem("sipwiki-mode", newMode);
+    try {
+      localStorage.setItem("sipwiki-mode", newMode);
+    } catch {
+      /* Navigation works when browser storage is unavailable. */
+    }
   };
 
   const toggleMode = () => {

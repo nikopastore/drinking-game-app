@@ -4,8 +4,7 @@
 User-agent: *
 Allow: /
 
-# Block static assets (fonts, chunks, etc.) - not useful for indexing
-Disallow: /_next/static/
+# Allow rendering resources, including Next.js scripts and styles.
 
 # Sitemap location
 Sitemap: https://sipwiki.app/sitemap.xml

@@ -25,6 +25,9 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "https://sipwiki.app/cocktails",
+    types: {
+      "application/json": "https://sipwiki.app/api/catalog/cocktails.json",
+    },
   },
 };
 

@@ -6,11 +6,16 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "/cocktails/wine" },
   title: "Wine Cocktails - SipWiki",
-  description: "Discover refreshing wine cocktail recipes. From Sangria to Spritzers, find your perfect wine-based drink.",
+  description:
+    "Wine and sparkling-wine cocktail recipes, including the Aperol Spritz, French 75 and Black Velvet.",
 };
 
 export default function WineCocktailsPage() {
-  const wineCocktails = cocktails.filter((c) => c.category === "wine-cocktail");
+  const wineCocktails = cocktails.filter((c) =>
+    c.ingredients.some((i) =>
+      /champagne|prosecco|red wine|white wine|sparkling wine/i.test(i.name),
+    ),
+  );
 
   return (
     <CategoryPageClient

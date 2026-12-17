@@ -6,6 +6,7 @@ import { Button } from "@/components/ui";
 import { useFavoritesContext } from "./FavoritesProvider";
 import { useAuthContext } from "@/components/auth/AuthProvider";
 import { FavoriteType } from "@/lib/favorites";
+import { useAgeGate } from "@/components/AgeGate";
 
 interface FavoriteButtonProps {
   type: FavoriteType;
@@ -27,6 +28,7 @@ export function FavoriteButton({
   const { isFavorited, toggleFavorite } = useFavoritesContext();
   const { isAuthenticated, requireAuth } = useAuthContext();
   const [isAnimating, setIsAnimating] = useState(false);
+  const { isVerified, requestVerification } = useAgeGate();
 
   const favorited = isFavorited(type, slug);
 
@@ -45,6 +47,10 @@ export function FavoriteButton({
   const handleClick = async (e: React.MouseEvent) => {
     e.preventDefault();
     e.stopPropagation();
+    if (!isVerified) {
+      requestVerification();
+      return;
+    }
 
     if (!isAuthenticated) {
       requireAuth();
@@ -66,9 +72,10 @@ export function FavoriteButton({
         onClick={handleClick}
         className={`
           flex items-center gap-2 transition-all duration-200
-          ${favorited
-            ? "text-red-500 hover:text-red-400"
-            : "text-gray-400 hover:text-white"
+          ${
+            favorited
+              ? "text-red-500 hover:text-red-400"
+              : "text-gray-400 hover:text-white"
           }
           ${className}
         `}
@@ -92,9 +99,10 @@ export function FavoriteButton({
       className={`
         ${buttonSizeClasses[size]}
         rounded-full transition-all duration-200
-        ${favorited
-          ? "text-red-500 hover:text-red-400 bg-red-500/10"
-          : "text-gray-400 hover:text-white hover:bg-dark-700"
+        ${
+          favorited
+            ? "text-red-500 hover:text-red-400 bg-red-500/10"
+            : "text-gray-400 hover:text-white hover:bg-dark-700"
         }
         ${className}
       `}

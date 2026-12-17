@@ -6,7 +6,8 @@ export const cocktails: Cocktail[] = [
     id: "1",
     slug: "moscow-mule",
     name: "Moscow Mule",
-    description: "A refreshing vodka cocktail with ginger beer and lime, traditionally served in a copper mug.",
+    description:
+      "A refreshing vodka cocktail with ginger beer and lime, traditionally served in a copper mug.",
     image: "/cocktails/moscow-mule.jpg",
     ingredients: [
       { name: "Vodka", amount: "2", unit: "oz" },
@@ -32,7 +33,8 @@ export const cocktails: Cocktail[] = [
     id: "2",
     slug: "cosmopolitan",
     name: "Cosmopolitan",
-    description: "A sophisticated pink cocktail made famous by Sex and the City. Tart, sweet, and elegant.",
+    description:
+      "A sophisticated pink cocktail made famous by Sex and the City. Tart, sweet, and elegant.",
     image: "/cocktails/cosmopolitan.jpg",
     ingredients: [
       { name: "Vodka", amount: "1.5", unit: "oz" },
@@ -59,7 +61,8 @@ export const cocktails: Cocktail[] = [
     id: "3",
     slug: "vodka-martini",
     name: "Vodka Martini",
-    description: "The iconic James Bond drink. Clean, crisp, and sophisticated - shaken or stirred.",
+    description:
+      "The iconic James Bond drink. Clean, crisp, and sophisticated - shaken or stirred.",
     image: "/cocktails/vodka-martini.jpg",
     ingredients: [
       { name: "Vodka", amount: "2.5", unit: "oz" },
@@ -84,7 +87,8 @@ export const cocktails: Cocktail[] = [
     id: "4",
     slug: "bloody-mary",
     name: "Bloody Mary",
-    description: "The ultimate brunch cocktail. Savory, spicy, and the perfect hangover cure.",
+    description:
+      "A savory, spicy vodka cocktail with tomato juice, citrus, and a customizable garnish. A familiar brunch classic.",
     image: "/cocktails/bloody-mary.jpg",
     ingredients: [
       { name: "Vodka", amount: "1.5", unit: "oz" },
@@ -107,14 +111,15 @@ export const cocktails: Cocktail[] = [
     category: "classic",
     difficulty: 2,
     strength: 2,
-    tags: ["brunch", "savory", "spicy", "hangover cure"],
+    tags: ["brunch", "savory", "spicy"],
     created_at: "2025-01-01",
   },
   {
     id: "5",
     slug: "screwdriver",
     name: "Screwdriver",
-    description: "Simple, refreshing, and perfect for day drinking. Just vodka and OJ.",
+    description:
+      "Simple, refreshing, and perfect for day drinking. Just vodka and OJ.",
     image: "/cocktails/screwdriver.jpg",
     ingredients: [
       { name: "Vodka", amount: "2", unit: "oz" },
@@ -139,7 +144,8 @@ export const cocktails: Cocktail[] = [
     id: "6",
     slug: "espresso-martini",
     name: "Espresso Martini",
-    description: "The perfect pick-me-up cocktail. Rich coffee flavor meets smooth vodka.",
+    description:
+      "The perfect pick-me-up cocktail. Rich coffee flavor meets smooth vodka.",
     image: "/cocktails/espresso-martini.jpg",
     ingredients: [
       { name: "Vodka", amount: "2", unit: "oz" },
@@ -168,7 +174,8 @@ export const cocktails: Cocktail[] = [
     id: "7",
     slug: "gin-and-tonic",
     name: "Gin & Tonic",
-    description: "The quintessential British highball. Crisp, botanical, and utterly refreshing.",
+    description:
+      "The quintessential British highball. Crisp, botanical, and utterly refreshing.",
     image: "/cocktails/gin-and-tonic.jpg",
     ingredients: [
       { name: "Gin", amount: "2", unit: "oz" },
@@ -193,7 +200,8 @@ export const cocktails: Cocktail[] = [
     id: "8",
     slug: "classic-martini",
     name: "Classic Martini",
-    description: "The king of cocktails. Gin, vermouth, and a twist - nothing more, nothing less.",
+    description:
+      "The king of cocktails. Gin, vermouth, and a twist - nothing more, nothing less.",
     image: "/cocktails/classic-martini.jpg",
     ingredients: [
       { name: "Gin", amount: "2.5", unit: "oz" },
@@ -218,7 +226,8 @@ export const cocktails: Cocktail[] = [
     id: "9",
     slug: "negroni",
     name: "Negroni",
-    description: "A perfectly balanced Italian aperitif. Bitter, sweet, and boozy in equal measure.",
+    description:
+      "A perfectly balanced Italian aperitif. Bitter, sweet, and boozy in equal measure.",
     image: "/cocktails/negroni.jpg",
     ingredients: [
       { name: "Gin", amount: "1", unit: "oz" },
@@ -243,7 +252,8 @@ export const cocktails: Cocktail[] = [
     id: "10",
     slug: "tom-collins",
     name: "Tom Collins",
-    description: "A refreshing gin sour topped with soda. Light, citrusy, and perfect for summer.",
+    description:
+      "A refreshing gin sour topped with soda. Light, citrusy, and perfect for summer.",
     image: "/cocktails/tom-collins.jpg",
     ingredients: [
       { name: "Gin", amount: "2", unit: "oz" },
@@ -270,7 +280,8 @@ export const cocktails: Cocktail[] = [
     id: "11",
     slug: "french-75",
     name: "French 75",
-    description: "Elegant gin and champagne cocktail. Named after a WWI artillery gun for its kick.",
+    description:
+      "Elegant gin and champagne cocktail. Named after a WWI artillery gun for its kick.",
     image: "/cocktails/french-75.jpg",
     ingredients: [
       { name: "Gin", amount: "1.5", unit: "oz" },
@@ -299,7 +310,8 @@ export const cocktails: Cocktail[] = [
     id: "12",
     slug: "mojito",
     name: "Mojito",
-    description: "Cuba's gift to cocktails. Fresh mint, lime, rum, and soda - pure refreshment.",
+    description:
+      "Cuba's gift to cocktails. Fresh mint, lime, rum, and soda - pure refreshment.",
     image: "/cocktails/mojito.jpg",
     ingredients: [
       { name: "White Rum", amount: "2", unit: "oz" },
@@ -327,7 +339,8 @@ export const cocktails: Cocktail[] = [
     id: "13",
     slug: "daiquiri",
     name: "Daiquiri",
-    description: "The original rum sour. Simple, balanced, and dangerously drinkable.",
+    description:
+      "The original rum sour. Simple, balanced, and dangerously drinkable.",
     image: "/cocktails/daiquiri.jpg",
     ingredients: [
       { name: "White Rum", amount: "2", unit: "oz" },
@@ -352,7 +365,8 @@ export const cocktails: Cocktail[] = [
     id: "14",
     slug: "pina-colada",
     name: "Pina Colada",
-    description: "Tropical paradise in a glass. Creamy coconut and pineapple with rum.",
+    description:
+      "Tropical paradise in a glass. Creamy coconut and pineapple with rum.",
     image: "/cocktails/pina-colada.jpg",
     ingredients: [
       { name: "White Rum", amount: "2", unit: "oz" },
@@ -378,7 +392,8 @@ export const cocktails: Cocktail[] = [
     id: "15",
     slug: "dark-n-stormy",
     name: "Dark 'n' Stormy",
-    description: "Dark rum meets spicy ginger beer. A Bermuda classic with serious depth.",
+    description:
+      "Dark rum meets spicy ginger beer. A Bermuda classic with serious depth.",
     image: "/cocktails/dark-n-stormy.jpg",
     ingredients: [
       { name: "Dark Rum", amount: "2", unit: "oz" },
@@ -404,7 +419,8 @@ export const cocktails: Cocktail[] = [
     id: "16",
     slug: "mai-tai",
     name: "Mai Tai",
-    description: "The ultimate tiki cocktail. Complex, tropical, and perfect for luau vibes.",
+    description:
+      "The ultimate tiki cocktail. Complex, tropical, and perfect for luau vibes.",
     image: "/cocktails/mai-tai.jpg",
     ingredients: [
       { name: "White Rum", amount: "1", unit: "oz" },
@@ -432,7 +448,8 @@ export const cocktails: Cocktail[] = [
     id: "17",
     slug: "cuba-libre",
     name: "Cuba Libre",
-    description: "Rum and coke elevated with fresh lime. Simple but satisfying.",
+    description:
+      "Rum and coke elevated with fresh lime. Simple but satisfying.",
     image: "/cocktails/cuba-libre.jpg",
     ingredients: [
       { name: "White Rum", amount: "2", unit: "oz" },
@@ -460,7 +477,8 @@ export const cocktails: Cocktail[] = [
     id: "18",
     slug: "margarita",
     name: "Margarita",
-    description: "The world's most popular cocktail. Tangy lime, smooth tequila, and a salted rim.",
+    description:
+      "The world's most popular cocktail. Tangy lime, smooth tequila, and a salted rim.",
     image: "/cocktails/margarita.jpg",
     ingredients: [
       { name: "Tequila", amount: "2", unit: "oz" },
@@ -486,7 +504,8 @@ export const cocktails: Cocktail[] = [
     id: "19",
     slug: "tequila-sunrise",
     name: "Tequila Sunrise",
-    description: "Beautiful layered cocktail that looks like a sunrise. Sweet, fruity, and Instagram-worthy.",
+    description:
+      "Beautiful layered cocktail that looks like a sunrise. Sweet, fruity, and Instagram-worthy.",
     image: "/cocktails/tequila-sunrise.jpg",
     ingredients: [
       { name: "Tequila", amount: "2", unit: "oz" },
@@ -512,7 +531,8 @@ export const cocktails: Cocktail[] = [
     id: "20",
     slug: "paloma",
     name: "Paloma",
-    description: "Mexico's favorite tequila cocktail. Grapefruit, lime, and a hint of salt.",
+    description:
+      "Mexico's favorite tequila cocktail. Grapefruit, lime, and a hint of salt.",
     image: "/cocktails/paloma.jpg",
     ingredients: [
       { name: "Tequila", amount: "2", unit: "oz" },
@@ -539,7 +559,8 @@ export const cocktails: Cocktail[] = [
     id: "21",
     slug: "tommy's-margarita",
     name: "Tommy's Margarita",
-    description: "A modern classic using agave instead of triple sec. Pure tequila flavor shines.",
+    description:
+      "A modern classic using agave instead of triple sec. Pure tequila flavor shines.",
     image: "/cocktails/tommys-margarita.jpg",
     ingredients: [
       { name: "Tequila", amount: "2", unit: "oz" },
@@ -566,7 +587,8 @@ export const cocktails: Cocktail[] = [
     id: "22",
     slug: "old-fashioned",
     name: "Old Fashioned",
-    description: "The original cocktail. Whiskey, sugar, bitters - timeless sophistication.",
+    description:
+      "The original cocktail. Whiskey, sugar, bitters - timeless sophistication.",
     image: "/cocktails/old-fashioned.jpg",
     ingredients: [
       { name: "Bourbon", amount: "2", unit: "oz" },
@@ -593,7 +615,8 @@ export const cocktails: Cocktail[] = [
     id: "23",
     slug: "whiskey-sour",
     name: "Whiskey Sour",
-    description: "A perfectly balanced whiskey cocktail. Sweet, sour, and silky smooth.",
+    description:
+      "A perfectly balanced whiskey cocktail. Sweet, sour, and silky smooth.",
     image: "/cocktails/whiskey-sour.jpg",
     ingredients: [
       { name: "Bourbon", amount: "2", unit: "oz" },
@@ -620,7 +643,8 @@ export const cocktails: Cocktail[] = [
     id: "24",
     slug: "manhattan",
     name: "Manhattan",
-    description: "The sophisticated older sibling of the Martini. Whiskey, vermouth, and bitters.",
+    description:
+      "The sophisticated older sibling of the Martini. Whiskey, vermouth, and bitters.",
     image: "/cocktails/manhattan.jpg",
     ingredients: [
       { name: "Rye Whiskey", amount: "2", unit: "oz" },
@@ -646,7 +670,8 @@ export const cocktails: Cocktail[] = [
     id: "25",
     slug: "mint-julep",
     name: "Mint Julep",
-    description: "The Kentucky Derby classic. Bourbon and fresh mint over crushed ice.",
+    description:
+      "The Kentucky Derby classic. Bourbon and fresh mint over crushed ice.",
     image: "/cocktails/mint-julep.jpg",
     ingredients: [
       { name: "Bourbon", amount: "2.5", unit: "oz" },
@@ -673,7 +698,8 @@ export const cocktails: Cocktail[] = [
     id: "26",
     slug: "irish-coffee",
     name: "Irish Coffee",
-    description: "Warm, cozy, and caffeinated. Irish whiskey, coffee, and cream.",
+    description:
+      "Warm, cozy, and caffeinated. Irish whiskey, coffee, and cream.",
     image: "/cocktails/irish-coffee.jpg",
     ingredients: [
       { name: "Irish Whiskey", amount: "1.5", unit: "oz" },
@@ -728,7 +754,8 @@ export const cocktails: Cocktail[] = [
     id: "28",
     slug: "sidecar",
     name: "Sidecar",
-    description: "A classic brandy sour with Cointreau. Elegant and citrus-forward.",
+    description:
+      "A classic brandy sour with Cointreau. Elegant and citrus-forward.",
     image: "/cocktails/sidecar.jpg",
     ingredients: [
       { name: "Cognac", amount: "2", unit: "oz" },
@@ -753,7 +780,8 @@ export const cocktails: Cocktail[] = [
     id: "29",
     slug: "brandy-alexander",
     name: "Brandy Alexander",
-    description: "A creamy, dessert-like cocktail. Perfect after-dinner indulgence.",
+    description:
+      "A creamy, dessert-like cocktail. Perfect after-dinner indulgence.",
     image: "/cocktails/brandy-alexander.jpg",
     ingredients: [
       { name: "Cognac", amount: "1.5", unit: "oz" },
@@ -780,7 +808,8 @@ export const cocktails: Cocktail[] = [
     id: "30",
     slug: "b-52",
     name: "B-52",
-    description: "A layered shooter with coffee, Irish cream, and orange liqueur.",
+    description:
+      "A layered shooter with coffee, Irish cream, and orange liqueur.",
     image: "/cocktails/b-52.jpg",
     ingredients: [
       { name: "Kahlua", amount: "0.5", unit: "oz" },
@@ -791,14 +820,14 @@ export const cocktails: Cocktail[] = [
       "Pour Kahlua into a shot glass",
       "Layer Baileys on top using a spoon",
       "Layer Grand Marnier on top",
-      "Optionally set on fire before drinking",
+      "Serve without lighting the drink",
     ],
     glass: "Shot Glass",
-    baseSpirit: "none",
+    baseSpirit: "various",
     category: "shooter",
     difficulty: 2,
     strength: 4,
-    tags: ["layered", "coffee", "party", "flaming"],
+    tags: ["layered", "coffee", "party"],
     created_at: "2025-01-01",
   },
   {
@@ -853,7 +882,8 @@ export const cocktails: Cocktail[] = [
     id: "33",
     slug: "jello-shot",
     name: "Jello Shot",
-    description: "The ultimate party shot. Vodka-infused jello in endless flavor combinations.",
+    description:
+      "The ultimate party shot. Vodka-infused jello in endless flavor combinations.",
     image: "/cocktails/jello-shot.jpg",
     ingredients: [
       { name: "Vodka", amount: "1", unit: "cup" },
@@ -880,7 +910,8 @@ export const cocktails: Cocktail[] = [
     id: "34",
     slug: "jungle-juice",
     name: "Jungle Juice",
-    description: "The legendary party punch. A fruity, boozy mix that serves a crowd.",
+    description:
+      "The legendary party punch. A fruity, boozy mix that serves a crowd.",
     image: "/cocktails/jungle-juice.jpg",
     ingredients: [
       { name: "Vodka", amount: "1", unit: "handle" },
@@ -897,7 +928,7 @@ export const cocktails: Cocktail[] = [
     ],
     glass: "Plastic Cup",
     garnish: "Fresh fruit",
-    baseSpirit: "none",
+    baseSpirit: "various",
     category: "party",
     difficulty: 1,
     strength: 4,
@@ -908,7 +939,8 @@ export const cocktails: Cocktail[] = [
     id: "35",
     slug: "long-island-iced-tea",
     name: "Long Island Iced Tea",
-    description: "Deceptively strong but tastes like iced tea. Five spirits in one glass.",
+    description:
+      "Deceptively strong but tastes like iced tea. Five spirits in one glass.",
     image: "/cocktails/long-island-iced-tea.jpg",
     ingredients: [
       { name: "Vodka", amount: "0.5", unit: "oz" },
@@ -928,7 +960,7 @@ export const cocktails: Cocktail[] = [
     ],
     glass: "Collins Glass",
     garnish: "Lemon wedge",
-    baseSpirit: "none",
+    baseSpirit: "various",
     category: "party",
     difficulty: 2,
     strength: 5,
@@ -968,7 +1000,8 @@ export const cocktails: Cocktail[] = [
     id: "37",
     slug: "virgin-mojito",
     name: "Virgin Mojito",
-    description: "All the refreshing mint and lime without the alcohol. Perfect for designated drivers.",
+    description:
+      "All the refreshing mint and lime without the alcohol. Perfect for designated drivers.",
     image: "/cocktails/virgin-mojito.jpg",
     ingredients: [
       { name: "Fresh Mint", amount: "8-10", unit: "leaves" },
@@ -995,7 +1028,8 @@ export const cocktails: Cocktail[] = [
     id: "38",
     slug: "shirley-temple",
     name: "Shirley Temple",
-    description: "The classic kiddie cocktail. Sweet, fizzy, and topped with cherries.",
+    description:
+      "The classic kiddie cocktail. Sweet, fizzy, and topped with cherries.",
     image: "/cocktails/shirley-temple.jpg",
     ingredients: [
       { name: "Ginger Ale", amount: "4", unit: "oz" },
@@ -1021,7 +1055,8 @@ export const cocktails: Cocktail[] = [
     id: "39",
     slug: "arnold-palmer",
     name: "Arnold Palmer",
-    description: "Half iced tea, half lemonade. Named after the legendary golfer.",
+    description:
+      "Half iced tea, half lemonade. Named after the legendary golfer.",
     image: "/cocktails/arnold-palmer.jpg",
     ingredients: [
       { name: "Iced Tea", amount: "4", unit: "oz" },
@@ -1076,16 +1111,14 @@ export const cocktails: Cocktail[] = [
     id: "41",
     slug: "black-velvet",
     name: "Black Velvet",
-    description: "A luxurious mix of stout and champagne. Surprisingly delicious.",
+    description:
+      "A luxurious mix of stout and champagne. Surprisingly delicious.",
     image: "/cocktails/black-velvet.jpg",
     ingredients: [
       { name: "Stout Beer", amount: "4", unit: "oz" },
       { name: "Champagne", amount: "4", unit: "oz" },
     ],
-    instructions: [
-      "Pour champagne into a flute",
-      "Slowly layer stout on top",
-    ],
+    instructions: ["Pour champagne into a flute", "Slowly layer stout on top"],
     glass: "Champagne Flute",
     baseSpirit: "various",
     category: "beer-cocktail",
@@ -1098,7 +1131,8 @@ export const cocktails: Cocktail[] = [
     id: "42",
     slug: "shandy",
     name: "Shandy",
-    description: "A refreshing beer and lemonade mix. Perfect for hot summer days.",
+    description:
+      "A refreshing beer and lemonade mix. Perfect for hot summer days.",
     image: "/cocktails/shandy.jpg",
     ingredients: [
       { name: "Lager Beer", amount: "6", unit: "oz" },
@@ -1124,7 +1158,8 @@ export const cocktails: Cocktail[] = [
     id: "43",
     slug: "amaretto-sour",
     name: "Amaretto Sour",
-    description: "Sweet almond liqueur balanced with citrus. Smooth and approachable.",
+    description:
+      "Sweet almond liqueur balanced with citrus. Smooth and approachable.",
     image: "/cocktails/amaretto-sour.jpg",
     ingredients: [
       { name: "Amaretto", amount: "1.5", unit: "oz" },
@@ -1178,7 +1213,8 @@ export const cocktails: Cocktail[] = [
     id: "45",
     slug: "white-russian",
     name: "White Russian",
-    description: "The Dude's drink of choice. Vodka, coffee liqueur, and cream.",
+    description:
+      "The Dude's drink of choice. Vodka, coffee liqueur, and cream.",
     image: "/cocktails/white-russian.jpg",
     ingredients: [
       { name: "Vodka", amount: "2", unit: "oz" },
@@ -1203,7 +1239,8 @@ export const cocktails: Cocktail[] = [
     id: "46",
     slug: "hurricane",
     name: "Hurricane",
-    description: "A New Orleans classic. Fruity, potent, and perfect for Mardi Gras.",
+    description:
+      "A New Orleans classic. Fruity, potent, and perfect for Mardi Gras.",
     image: "/cocktails/hurricane.jpg",
     ingredients: [
       { name: "Light Rum", amount: "2", unit: "oz" },
@@ -1260,7 +1297,8 @@ export const cocktails: Cocktail[] = [
     id: "48",
     slug: "caipirinha",
     name: "Caipirinha",
-    description: "Brazil's national cocktail. Muddled lime, sugar, and cachaca.",
+    description:
+      "Brazil's national cocktail. Muddled lime, sugar, and cachaca.",
     image: "/cocktails/caipirinha.jpg",
     ingredients: [
       { name: "Cachaca", amount: "2", unit: "oz" },
@@ -1316,7 +1354,8 @@ export const cocktails: Cocktail[] = [
     id: "50",
     slug: "sazerac",
     name: "Sazerac",
-    description: "New Orleans' official cocktail. Rye, absinthe rinse, and Peychaud's bitters.",
+    description:
+      "New Orleans' official cocktail. Rye, absinthe rinse, and Peychaud's bitters.",
     image: "/cocktails/sazerac.jpg",
     ingredients: [
       { name: "Rye Whiskey", amount: "2", unit: "oz" },
@@ -1347,11 +1386,15 @@ export const getCocktailBySlug = (slug: string): Cocktail | undefined => {
   return cocktails.find((c) => c.slug === slug);
 };
 
-export const getCocktailsBySpirit = (spirit: Cocktail["baseSpirit"]): Cocktail[] => {
+export const getCocktailsBySpirit = (
+  spirit: Cocktail["baseSpirit"],
+): Cocktail[] => {
   return cocktails.filter((c) => c.baseSpirit === spirit);
 };
 
-export const getCocktailsByCategory = (category: Cocktail["category"]): Cocktail[] => {
+export const getCocktailsByCategory = (
+  category: Cocktail["category"],
+): Cocktail[] => {
   return cocktails.filter((c) => c.category === category);
 };
 
@@ -1362,6 +1405,6 @@ export const searchCocktails = (query: string): Cocktail[] => {
       c.name.toLowerCase().includes(q) ||
       c.description.toLowerCase().includes(q) ||
       c.tags.some((t) => t.toLowerCase().includes(q)) ||
-      c.ingredients.some((i) => i.name.toLowerCase().includes(q))
+      c.ingredients.some((i) => i.name.toLowerCase().includes(q)),
   );
 };

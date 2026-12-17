@@ -1,0 +1,31 @@
+.switch {
+  display: inline-flex;
+  gap: 4px;
+  border: 1px solid #645c69;
+  padding: 4px;
+  border-radius: 5px;
+  background: #17141c;
+  font-family: Arial, Helvetica, sans-serif;
+  flex-shrink: 0;
+}
+.switch a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 12px;
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 600;
+  border-radius: 3px;
+  color: #d3ccd6;
+  text-decoration: none;
+}
+.switch a[aria-current="page"] {
+  background: #f4efe7;
+  color: #16141b;
+}
+.switch a:focus-visible {
+  outline: 3px solid #e9b48a;
+  outline-offset: 3px;
+}

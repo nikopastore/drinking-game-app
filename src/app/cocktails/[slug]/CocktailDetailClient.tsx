@@ -1,320 +1,298 @@
 "use client";
-
-import { useRouter } from "next/navigation";
-import { cocktails } from "@/config/cocktailData";
-import { Cocktail } from "@/types";
-import { Header } from "@/components/Header";
-import { Sidebar, useSidebar } from "@/components/Sidebar";
-import { MobileNav } from "@/components/MobileNav";
-import { Card, CardContent, Badge, Button } from "@/components/ui";
-import {
-  ArrowLeft,
-  Flame,
-  Wine,
-  ListOrdered,
-  Sparkles,
-  Share2,
-  ChefHat,
-} from "lucide-react";
-import { cn } from "@/lib/utils";
+import { useState } from "react";
 import Link from "next/link";
-import { FavoriteButton } from "@/components/favorites";
+import Image from "next/image";
+import type { Cocktail } from "@/types";
+import { cocktails } from "@/config/cocktailData";
+import {
+  ingredientQuantity,
+  isBatchRecipe,
+  spiritLabel,
+} from "@/lib/cocktailRecipes";
+import { CocktailShell } from "@/components/cocktails/CocktailShell";
+import { CocktailCard } from "@/components/cocktails/CocktailCard";
+import { FavoriteButton } from "@/components/favorites/FavoriteButton";
+import { affiliateLinks } from "@/config/monetizationConfig";
+import { trackEvent } from "@/lib/analytics";
+import s from "@/components/cocktails/Cocktail.module.css";
 
-interface CocktailDetailClientProps {
+export function CocktailDetailClient({
+  cocktail: c,
+  canonicalPath = `/cocktails/${c.slug}`,
+  servingSize,
+  proTips,
+}: {
   cocktail: Cocktail;
-}
-
-export function CocktailDetailClient({ cocktail }: CocktailDetailClientProps) {
-  const router = useRouter();
-  const { isExpanded } = useSidebar();
-
-  const strengthIcons = Array.from({ length: 5 }, (_, i) => (
-    <Flame
-      key={i}
-      className={cn(
-        "h-4 w-4",
-        i < cocktail.strength
-          ? "text-neon-pink drop-shadow-[0_0_4px_rgba(236,72,153,0.8)]"
-          : "text-gray-600"
-      )}
-    />
-  ));
-
-  const difficultyLabel = ["Easy", "Medium", "Hard"][cocktail.difficulty - 1];
-  const difficultyColor = cocktail.difficulty === 1 ? "green" : cocktail.difficulty === 2 ? "yellow" : "pink";
-
-  // Get related cocktails (same spirit or category)
-  const relatedCocktails = cocktails
-    .filter(
-      (c) =>
-        c.id !== cocktail.id &&
-        (c.baseSpirit === cocktail.baseSpirit || c.category === cocktail.category)
-    )
+  canonicalPath?: string;
+  servingSize?: string;
+  proTips?: string[];
+}) {
+  const [servings, setServings] = useState(1);
+  const [units, setUnits] = useState<"oz" | "ml">("oz");
+  const [checked, setChecked] = useState<string[]>([]);
+  const [message, setMessage] = useState("");
+  const related = cocktails
+    .filter((r) => r.slug !== c.slug && r.baseSpirit === c.baseSpirit)
     .slice(0, 4);
-
-  const handleShare = async () => {
-    if (navigator.share) {
-      try {
+  const batch =
+    isBatchRecipe(c) ||
+    (servingSize ? /^[2-9]|^[1-9]\d|batch/i.test(servingSize) : false);
+  const toolKeys = [
+    "jigger",
+    ...(c.instructions.some((step) => /shak/i.test(step))
+      ? ["cocktail shaker"]
+      : []),
+  ];
+  async function share() {
+    try {
+      if (navigator.share)
         await navigator.share({
-          title: `${cocktail.name} Recipe - SipWiki`,
-          text: cocktail.description,
-          url: window.location.href,
+          title: `${c.name} recipe`,
+          url: `https://sipwiki.app${canonicalPath}`,
         });
-      } catch (err) {
-        console.log("Share cancelled");
+      else {
+        await navigator.clipboard.writeText(
+          `https://sipwiki.app${canonicalPath}`,
+        );
+        setMessage("Recipe link copied.");
       }
-    } else {
-      navigator.clipboard.writeText(window.location.href);
-      alert("Link copied to clipboard!");
+    } catch (err) {
+      if (!(err instanceof DOMException && err.name === "AbortError"))
+        setMessage("Could not share. Copy the address from your browser.");
     }
-  };
-
+  }
   return (
-    <div className="min-h-screen bg-dark-900">
-      <Header />
-      <Sidebar />
-
-      <main
-        className={`
-          max-w-4xl mx-auto px-4 py-8 pb-24 md:pb-8
-          transition-all duration-300 ease-in-out
-          ${isExpanded ? "md:ml-60" : "md:ml-[72px]"}
-        `}
-      >
-        {/* Back button */}
-        <button
-          onClick={() => router.back()}
-          className="flex items-center gap-2 text-gray-400 hover:text-white mb-6 transition-colors"
+    <CocktailShell>
+      <div className={s.breadcrumbs}>
+        <Link href="/cocktails">Cocktails</Link>
+        <span>/</span>
+        <span>{c.name}</span>
+      </div>
+      <article>
+        <header
+          className={`${s.recipeHero} ${!c.image ? s.recipeHeroText : ""}`}
         >
-          <ArrowLeft className="h-4 w-4" />
-          Back
-        </button>
-
-        {/* Hero Image */}
-        {cocktail.image && (
-          <div className="relative aspect-[4/3] md:aspect-[16/9] w-full max-h-96 rounded-xl overflow-hidden mb-8 bg-dark-700">
-            <img
-              src={cocktail.image}
-              alt={cocktail.name}
-              className="w-full h-full object-contain p-4"
-              loading="lazy"
-              decoding="async"
-            />
-            <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-dark-900 to-transparent" />
-          </div>
-        )}
-
-        {/* Header */}
-        <div className="mb-8">
-          <div className="flex items-start justify-between mb-4">
-            <div>
-              <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">
-                {cocktail.name}
-              </h1>
-              <p className="text-gray-400 text-lg">{cocktail.description}</p>
-            </div>
-            <div className="flex gap-2">
-              <button
-                onClick={handleShare}
-                className="p-2 rounded-lg bg-dark-700 text-gray-400 hover:text-white hover:bg-dark-600 transition-colors"
-              >
-                <Share2 className="h-5 w-5" />
-              </button>
+          <div>
+            <p className={s.eyebrow}>
+              {spiritLabel(c.baseSpirit)} · {c.category.replaceAll("-", " ")}
+            </p>
+            <h1 className={s.title}>{c.name}</h1>
+            <p className={s.intro}>{c.description}</p>
+            <dl className={s.facts}>
+              <div>
+                <dt>Difficulty</dt>
+                <dd>
+                  {["Easy", "Intermediate", "Advanced"][c.difficulty - 1]}
+                </dd>
+              </div>
+              <div>
+                <dt>Serve in</dt>
+                <dd>{c.glass}</dd>
+              </div>
+              <div>
+                <dt>Recipe makes</dt>
+                <dd>{servingSize ?? (batch ? "1 batch" : "1 drink")}</dd>
+              </div>
+            </dl>
+            <div className={s.actions}>
+              <a href="#recipe" className={s.button}>
+                Make this drink ↓
+              </a>
               <FavoriteButton
                 type="cocktail"
-                slug={cocktail.slug}
-                name={cocktail.name}
-                size="md"
+                slug={c.slug}
+                name={c.name}
+                variant="button"
               />
+              <button className={s.secondary} onClick={() => void share()}>
+                Share
+              </button>
+              <button className={s.secondary} onClick={() => window.print()}>
+                Print
+              </button>
             </div>
+            <p role="status" className={s.status}>
+              {message}
+            </p>
           </div>
-
-          {/* Meta badges */}
-          <div className="flex flex-wrap gap-2">
-            <Badge variant="purple">
-              {cocktail.baseSpirit === "none" ? "Non-Alcoholic" : cocktail.baseSpirit.charAt(0).toUpperCase() + cocktail.baseSpirit.slice(1)}
-            </Badge>
-            <Badge variant="default">{cocktail.glass}</Badge>
-            <Badge variant={difficultyColor as "green" | "yellow" | "pink"}>{difficultyLabel}</Badge>
-            <Badge variant="default">{cocktail.category}</Badge>
-          </div>
-        </div>
-
-        <div className="grid md:grid-cols-3 gap-6">
-          {/* Main content */}
-          <div className="md:col-span-2 space-y-6">
-            {/* Ingredients */}
-            <Card>
-              <CardContent className="p-6">
-                <h2 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
-                  <Wine className="h-5 w-5 text-neon-pink" />
-                  Ingredients
-                </h2>
-                <ul className="space-y-3">
-                  {cocktail.ingredients.map((ingredient, index) => (
-                    <li
-                      key={index}
-                      className="flex items-center justify-between py-2 border-b border-dark-600 last:border-0"
-                    >
-                      <span className="text-white">{ingredient.name}</span>
-                      <span className="text-gray-400">
-                        {ingredient.amount}
-                        {ingredient.unit && ` ${ingredient.unit}`}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-                {cocktail.garnish && (
-                  <div className="mt-4 pt-4 border-t border-dark-600">
-                    <span className="text-gray-400">Garnish: </span>
-                    <span className="text-white">{cocktail.garnish}</span>
-                  </div>
-                )}
-              </CardContent>
-            </Card>
-
-            {/* Instructions */}
-            <Card>
-              <CardContent className="p-6">
-                <h2 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
-                  <ListOrdered className="h-5 w-5 text-neon-blue" />
-                  Instructions
-                </h2>
-                <ol className="space-y-4">
-                  {cocktail.instructions.map((step, index) => (
-                    <li key={index} className="flex gap-4">
-                      <span className="flex-shrink-0 w-8 h-8 rounded-full bg-neon-pink/20 text-neon-pink flex items-center justify-center font-bold">
-                        {index + 1}
-                      </span>
-                      <p className="text-gray-300 pt-1">{step}</p>
-                    </li>
-                  ))}
-                </ol>
-              </CardContent>
-            </Card>
-
-            {/* Tags */}
-            {cocktail.tags.length > 0 && (
-              <div className="flex flex-wrap gap-2">
-                {cocktail.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="px-3 py-1 bg-dark-700 text-gray-400 rounded-full text-sm"
+          {c.image && (
+            <Image
+              src={c.image}
+              alt={`${c.name} served in a ${c.glass.toLowerCase()}`}
+              width={800}
+              height={800}
+              sizes="(max-width: 700px) 90vw, 45vw"
+              preload
+              className={s.recipeImage}
+            />
+          )}
+        </header>
+        <div id="recipe" className={s.recipeBody}>
+          <section
+            className={s.ingredients}
+            aria-labelledby="ingredients-heading"
+          >
+            <h2 id="ingredients-heading" className={s.heading}>
+              Ingredients
+            </h2>
+            <div className={s.controls}>
+              <div className={s.counter}>
+                <button
+                  aria-label={`Fewer ${batch ? "batches" : "drinks"}`}
+                  disabled={servings === 1}
+                  onClick={() => setServings((v) => v - 1)}
+                >
+                  −
+                </button>
+                <span aria-live="polite">
+                  {servings}{" "}
+                  {batch
+                    ? servings === 1
+                      ? "batch"
+                      : "batches"
+                    : servings === 1
+                      ? "drink"
+                      : "drinks"}
+                </span>
+                <button
+                  aria-label={`More ${batch ? "batches" : "drinks"}`}
+                  disabled={servings === 12}
+                  onClick={() => setServings((v) => v + 1)}
+                >
+                  +
+                </button>
+              </div>
+              <div className={s.unitButtons} aria-label="Measurement units">
+                {(["oz", "ml"] as const).map((u) => (
+                  <button
+                    key={u}
+                    aria-pressed={units === u}
+                    onClick={() => setUnits(u)}
                   >
-                    #{tag}
-                  </span>
+                    {u}
+                  </button>
                 ))}
               </div>
-            )}
-          </div>
-
-          {/* Sidebar info */}
-          <div className="space-y-6">
-            {/* Quick Info */}
-            <Card>
-              <CardContent className="p-6 space-y-4">
-                <h3 className="font-bold text-white flex items-center gap-2">
-                  <ChefHat className="h-5 w-5 text-neon-purple" />
-                  Quick Info
-                </h3>
-
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <span className="text-gray-400">Difficulty</span>
-                    <Badge variant={difficultyColor as "green" | "yellow" | "pink"}>
-                      {difficultyLabel}
-                    </Badge>
-                  </div>
-
-                  <div className="flex items-center justify-between">
-                    <span className="text-gray-400">Strength</span>
-                    <div className="flex gap-0.5">{strengthIcons}</div>
-                  </div>
-
-                  <div className="flex items-center justify-between">
-                    <span className="text-gray-400">Glass</span>
-                    <span className="text-white text-sm">{cocktail.glass}</span>
-                  </div>
-
-                  <div className="flex items-center justify-between">
-                    <span className="text-gray-400">Category</span>
-                    <span className="text-white text-sm capitalize">{cocktail.category.replace("-", " ")}</span>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Pro Tips */}
-            <Card className="border-neon-pink/30">
-              <CardContent className="p-6">
-                <h3 className="font-bold text-white flex items-center gap-2 mb-3">
-                  <Sparkles className="h-5 w-5 text-neon-pink" />
-                  Pro Tips
-                </h3>
-                <ul className="space-y-2 text-sm text-gray-400">
-                  <li>• Use fresh ingredients when possible</li>
-                  <li>• Chill your glass for a better experience</li>
-                  <li>• Measure your ingredients precisely</li>
-                  {cocktail.baseSpirit !== "none" && (
-                    <li>• Quality spirits make a difference</li>
-                  )}
-                </ul>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardContent className="p-6">
-                <h3 className="font-bold text-white mb-3">Hosting Resources</h3>
-                <div className="space-y-3 text-sm">
-                  <Link
-                    href="/blog/buying-guides/party-supplies-checklist"
-                    className="block text-gray-400 hover:text-neon-pink transition-colors"
-                  >
-                    Party Supplies Checklist
-                  </Link>
-                  <Link
-                    href="/blog/buying-guides/best-party-cups"
-                    className="block text-gray-400 hover:text-neon-pink transition-colors"
-                  >
-                    Best Party Cups
-                  </Link>
-                  <Link
-                    href="/party-planner"
-                    className="block text-gray-400 hover:text-neon-pink transition-colors"
-                  >
-                    Party Planner Calculator
-                  </Link>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-
-        {/* Related Cocktails */}
-        {relatedCocktails.length > 0 && (
-          <div className="mt-12">
-            <h2 className="text-2xl font-bold text-white mb-6">You Might Also Like</h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              {relatedCocktails.map((related) => (
-                <Link key={related.id} href={`/cocktails/${related.slug}`}>
-                  <Card className="h-full hover:border-neon-pink/50 transition-all cursor-pointer">
-                    <CardContent className="p-4">
-                      <h3 className="font-bold text-white text-sm mb-1 line-clamp-1">
-                        {related.name}
-                      </h3>
-                      <p className="text-gray-500 text-xs line-clamp-2">
-                        {related.description}
-                      </p>
-                    </CardContent>
-                  </Card>
-                </Link>
-              ))}
             </div>
+            <ul className={s.ingredientList}>
+              {c.ingredients.map((i, index) => (
+                <li key={`${i.name}-${index}`}>
+                  <label>
+                    <input
+                      type="checkbox"
+                      checked={checked.includes(i.name)}
+                      onChange={() =>
+                        setChecked((prev) =>
+                          prev.includes(i.name)
+                            ? prev.filter((n) => n !== i.name)
+                            : [...prev, i.name],
+                        )
+                      }
+                    />
+                    <span className={s.quantity}>
+                      {ingredientQuantity(i, servings, units)}
+                    </span>
+                    <span>{i.name}</span>
+                  </label>
+                </li>
+              ))}
+            </ul>
+            {c.garnish && (
+              <p className={s.note}>
+                Garnish: {c.garnish}. Have ice ready when called for in the
+                method.
+              </p>
+            )}
+            <p className={s.note}>
+              Quantities scale the written recipe.{" "}
+              {units === "ml"
+                ? "US fluid ounces convert at 29.5735 ml; displayed values are rounded."
+                : "oz means US fluid ounces."}{" "}
+              For multiple drinks, mix in portions that fit your equipment. Add
+              carbonated ingredients just before serving.
+            </p>
+            <Link href="/liquor-cabinet" className={s.textLink}>
+              Check what’s on my bar cart ↗
+            </Link>
+          </section>
+          <section aria-labelledby="method-heading">
+            <p className={s.eyebrow}>The method</p>
+            <h2 id="method-heading" className={s.heading}>
+              Let’s make it.
+            </h2>
+            <ol className={s.steps}>
+              {c.instructions.map((step, i) => (
+                <li key={i}>
+                  <span>{step}</span>
+                </li>
+              ))}
+            </ol>
+            {proTips && proTips.length > 0 && (
+              <aside className={s.ingredients}>
+                <h3 className={s.heading}>Make it yours.</h3>
+                {proTips.map((tip) => (
+                  <p key={tip} className={s.note}>
+                    {tip}
+                  </p>
+                ))}
+              </aside>
+            )}
+            {c.ingredients.some((i) => /egg/i.test(i.name)) && (
+              <p className={s.note}>
+                This recipe includes egg. Use pasteurized egg products if
+                serving uncooked; omit optional egg if preferred.
+              </p>
+            )}
+            <aside className={s.tools}>
+              <h3 className={s.heading}>Useful at the bar</h3>
+              <p className={s.note}>
+                As an Amazon Associate, SipWiki earns from qualifying purchases.
+                These links are optional; use equipment you already own.
+              </p>
+              {toolKeys.map((key) => (
+                <a
+                  key={key}
+                  className={s.tool}
+                  href={affiliateLinks[key].url}
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  onClick={() =>
+                    trackEvent(
+                      "affiliate_click",
+                      `cocktail-${c.slug}-${key.replaceAll(" ", "-")}`,
+                    )
+                  }
+                >
+                  <div>
+                    <strong>{affiliateLinks[key].label}</strong>
+                    <small>
+                      {key === "jigger"
+                        ? "Measure ingredients consistently."
+                        : "For the shaken method in this recipe."}
+                    </small>
+                  </div>
+                  <span>View on Amazon ↗</span>
+                </a>
+              ))}
+            </aside>
+          </section>
+        </div>
+      </article>
+      {related.length > 0 && (
+        <section className={s.section}>
+          <div className={s.sectionHead}>
+            <h2>Keep exploring.</h2>
+            <Link href="/cocktails" className={s.textLink}>
+              All recipes ↗
+            </Link>
           </div>
-        )}
-      </main>
-
-      <MobileNav />
-    </div>
+          <div className={s.grid}>
+            {related.map((r) => (
+              <CocktailCard key={r.slug} cocktail={r} />
+            ))}
+          </div>
+        </section>
+      )}
+    </CocktailShell>
   );
 }
