@@ -38,7 +38,7 @@ export default function BeerPongInBostonPage() {
     author: { name: "SipWiki" },
     publishDate: "2025-01-15",
     url: "https://sipwiki.app/guides/beer-pong-in-boston-ma",
-    imageUrl: "/games/bp-1.png",
+    imageUrl: "/tabletop/beer-pong.webp",
     keywords: ["Drinking Games", "Party Games", "Boston", "College", "City Guides"],
   });
 
@@ -75,11 +75,7 @@ export default function BeerPongInBostonPage() {
             variant="primary"
           />
 
-          {/* AdSense In-Content Ad Placeholder */}
-          <div className="my-8 rounded-xl border border-dashed border-dark-600 bg-dark-800/40 px-6 py-10 text-center text-sm text-gray-500">
-            {/* AdSense: Guide In-Content Ad */}
-            Ad Placeholder - Guide In-Content
-          </div>
+
 
           <div className="prose prose-invert max-w-none mt-12">
             <h2>Playing Beer Pong in Boston</h2>

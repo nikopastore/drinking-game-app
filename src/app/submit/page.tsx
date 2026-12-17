@@ -1,20 +1,18 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Header } from "@/components/Header";
-import { Button, Card, CardContent, Input, Textarea, Badge } from "@/components/ui";
+import { GameShell } from "@/components/games/GameShell";
+import {
+  Button,
+  Card,
+  CardContent,
+  Input,
+  Textarea,
+  Badge,
+} from "@/components/ui";
 import { createClient, isSupabaseConfigured } from "@/lib/supabase/client";
 import { User, Session } from "@supabase/supabase-js";
-import {
-  PlusCircle,
-  LogIn,
-  Send,
-  CheckCircle,
-  Link as LinkIcon,
-  Users,
-  Package,
-  Wine,
-} from "lucide-react";
+import { LogIn, Send, CheckCircle, Link as LinkIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const materialOptions = [
@@ -45,7 +43,9 @@ export default function SubmitPage() {
   const [customMaterial, setCustomMaterial] = useState("");
   const [minPlayers, setMinPlayers] = useState<number>(2);
   const [maxPlayers, setMaxPlayers] = useState<number | null>(null);
-  const [alcoholType, setAlcoholType] = useState<"beer" | "liquor" | "any">("any");
+  const [alcoholType, setAlcoholType] = useState<"beer" | "liquor" | "any">(
+    "any",
+  );
   const [sourceUrl, setSourceUrl] = useState("");
 
   const supabase = createClient();
@@ -69,9 +69,11 @@ export default function SubmitPage() {
 
     const {
       data: { subscription },
-    } = supabase.auth.onAuthStateChange((_event: unknown, session: Session | null) => {
-      setUser(session?.user ?? null);
-    });
+    } = supabase.auth.onAuthStateChange(
+      (_event: unknown, session: Session | null) => {
+        setUser(session?.user ?? null);
+      },
+    );
 
     return () => subscription.unsubscribe();
   }, [supabase.auth]);
@@ -102,12 +104,15 @@ export default function SubmitPage() {
     setSelectedMaterials((prev) =>
       prev.includes(material)
         ? prev.filter((m) => m !== material)
-        : [...prev, material]
+        : [...prev, material],
     );
   };
 
   const addCustomMaterial = () => {
-    if (customMaterial.trim() && !selectedMaterials.includes(customMaterial.trim())) {
+    if (
+      customMaterial.trim() &&
+      !selectedMaterials.includes(customMaterial.trim())
+    ) {
       setSelectedMaterials((prev) => [...prev, customMaterial.trim()]);
       setCustomMaterial("");
     }
@@ -165,54 +170,35 @@ export default function SubmitPage() {
   // Show placeholder when Supabase isn't configured
   if (!isConfigured) {
     return (
-      <div className="min-h-screen bg-dark-900">
-        <Header />
-        <main className="max-w-2xl mx-auto px-4 py-8">
+      <GameShell>
+        <div className="max-w-2xl mx-auto px-4 py-8">
           <div className="text-center mb-8">
-            <div className="w-16 h-16 rounded-full bg-neon-pink/20 flex items-center justify-center mx-auto mb-4">
-              <PlusCircle className="h-8 w-8 text-neon-pink" />
-            </div>
-            <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">
-              Submit a{" "}
-              <span className="bg-gradient-to-r from-neon-pink to-neon-purple bg-clip-text text-transparent">
-                Drinking Game
-              </span>
+            <h1 className="text-4xl md:text-5xl font-serif text-white mb-4">
+              Submit a <span className="text-[#e9b48a]">Drinking Game</span>
             </h1>
           </div>
           <Card>
             <CardContent className="p-8 text-center">
-              <PlusCircle className="h-12 w-12 text-gray-500 mx-auto mb-4" />
               <h2 className="text-xl font-bold text-white mb-2">
                 Coming Soon!
               </h2>
               <p className="text-gray-400 mb-4">
-                Game submissions will be available once Supabase is configured.
-              </p>
-              <p className="text-gray-500 text-sm">
-                See .env.example for setup instructions.
+                Game submissions are currently unavailable.
               </p>
             </CardContent>
           </Card>
-        </main>
-      </div>
+        </div>
+      </GameShell>
     );
   }
 
   return (
-    <div className="min-h-screen bg-dark-900">
-      <Header />
-
-      <main className="max-w-2xl mx-auto px-4 py-8">
+    <GameShell>
+      <div className="max-w-2xl mx-auto px-4 py-8">
         {/* Hero */}
         <div className="text-center mb-8">
-          <div className="w-16 h-16 rounded-full bg-neon-pink/20 flex items-center justify-center mx-auto mb-4">
-            <PlusCircle className="h-8 w-8 text-neon-pink" />
-          </div>
-          <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Submit a{" "}
-            <span className="bg-gradient-to-r from-neon-pink to-neon-purple bg-clip-text text-transparent">
-              Drinking Game
-            </span>
+          <h1 className="text-4xl md:text-5xl font-serif text-white mb-4">
+            Submit a <span className="text-[#e9b48a]">Drinking Game</span>
           </h1>
           <p className="text-gray-400">
             Know a game we&apos;re missing? Share it with the community!
@@ -281,7 +267,9 @@ export default function SubmitPage() {
                   </label>
                   <Textarea
                     value={description}
-                    onChange={(e) => setDescription(e.target.value.slice(0, 300))}
+                    onChange={(e) =>
+                      setDescription(e.target.value.slice(0, 300))
+                    }
                     placeholder="A fun one-liner that describes the vibe of the game..."
                     className="min-h-[80px]"
                     required
@@ -313,7 +301,6 @@ Example:
                 {/* Materials */}
                 <div>
                   <label className="flex items-center gap-2 text-sm font-medium text-gray-300 mb-3">
-                    <Package className="h-4 w-4 text-neon-pink" />
                     Materials Needed *
                   </label>
                   <div className="flex flex-wrap gap-2 mb-3">
@@ -326,7 +313,7 @@ Example:
                           "px-3 py-1.5 rounded-full text-sm font-medium transition-all capitalize",
                           selectedMaterials.includes(material)
                             ? "bg-neon-pink text-white"
-                            : "bg-dark-700 text-gray-300 hover:bg-dark-600"
+                            : "bg-dark-700 text-gray-300 hover:bg-dark-600",
                         )}
                       >
                         {material}
@@ -345,12 +332,16 @@ Example:
                         }
                       }}
                     />
-                    <Button type="button" variant="secondary" onClick={addCustomMaterial}>
+                    <Button
+                      type="button"
+                      variant="secondary"
+                      onClick={addCustomMaterial}
+                    >
                       Add
                     </Button>
                   </div>
-                  {selectedMaterials.filter((m) => !materialOptions.includes(m)).length >
-                    0 && (
+                  {selectedMaterials.filter((m) => !materialOptions.includes(m))
+                    .length > 0 && (
                     <div className="flex flex-wrap gap-2 mt-3">
                       {selectedMaterials
                         .filter((m) => !materialOptions.includes(m))
@@ -372,7 +363,6 @@ Example:
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <label className="flex items-center gap-2 text-sm font-medium text-gray-300 mb-2">
-                      <Users className="h-4 w-4 text-neon-blue" />
                       Min Players *
                     </label>
                     <select
@@ -395,13 +385,18 @@ Example:
                       value={maxPlayers ?? "unlimited"}
                       onChange={(e) =>
                         setMaxPlayers(
-                          e.target.value === "unlimited" ? null : Number(e.target.value)
+                          e.target.value === "unlimited"
+                            ? null
+                            : Number(e.target.value),
                         )
                       }
                       className="w-full px-4 py-2 bg-dark-700 border border-dark-600 rounded-lg text-white"
                     >
                       {maxPlayerOptions.map((num) => (
-                        <option key={num ?? "unlimited"} value={num ?? "unlimited"}>
+                        <option
+                          key={num ?? "unlimited"}
+                          value={num ?? "unlimited"}
+                        >
                           {num ?? "Unlimited"}
                         </option>
                       ))}
@@ -412,7 +407,6 @@ Example:
                 {/* Alcohol Type */}
                 <div>
                   <label className="flex items-center gap-2 text-sm font-medium text-gray-300 mb-3">
-                    <Wine className="h-4 w-4 text-neon-purple" />
                     Best Played With *
                   </label>
                   <div className="flex flex-wrap gap-2">
@@ -429,7 +423,7 @@ Example:
                           "px-4 py-2 rounded-full text-sm font-medium transition-all",
                           alcoholType === option.value
                             ? "bg-neon-purple text-white"
-                            : "bg-dark-700 text-gray-300 hover:bg-dark-600"
+                            : "bg-dark-700 text-gray-300 hover:bg-dark-600",
                         )}
                       >
                         {option.label}
@@ -451,8 +445,8 @@ Example:
                     type="url"
                   />
                   <p className="text-xs text-gray-500 mt-1">
-                    Found a YouTube video or website for this game? Paste the link so we
-                    can feature it!
+                    Found a YouTube video or website for this game? Paste the
+                    link so we can feature it!
                   </p>
                 </div>
               </CardContent>
@@ -470,7 +464,7 @@ Example:
             </Button>
           </form>
         )}
-      </main>
-    </div>
+      </div>
+    </GameShell>
   );
 }

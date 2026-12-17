@@ -36,7 +36,7 @@ export default function KingsCupInNewYorkPage() {
     author: { name: "SipWiki" },
     publishDate: "2025-01-15",
     url: "https://sipwiki.app/guides/kings-cup-in-new-york-ny",
-    imageUrl: "/games/kings-cup-1.png",
+    imageUrl: "/tabletop/kings-cup.webp",
     keywords: ["Drinking Games", "Party Games", "New York", "City Guides"],
   });
 
@@ -73,11 +73,7 @@ export default function KingsCupInNewYorkPage() {
             variant="primary"
           />
 
-          {/* AdSense In-Content Ad Placeholder */}
-          <div className="my-8 rounded-xl border border-dashed border-dark-600 bg-dark-800/40 px-6 py-10 text-center text-sm text-gray-500">
-            {/* AdSense: Guide In-Content Ad */}
-            Ad Placeholder - Guide In-Content
-          </div>
+
 
           <div className="prose prose-invert max-w-none mt-12">
             <h2>Playing King's Cup in New York City</h2>

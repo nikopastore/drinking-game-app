@@ -1,9 +1,9 @@
+import { GameShell } from "@/components/games/GameShell";
+import s from "@/components/cocktails/Cocktail.module.css";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Link from "next/link";
-import { Header } from "@/components/Header";
-import { AlcoholDisclaimer } from "@/components/AlcoholDisclaimer";
-import { Card, CardContent, Badge } from "@/components/ui";
+
 import { getTvGameBySlug, tvGames } from "@/config/tvGameData";
 
 interface PageProps {
@@ -14,7 +14,9 @@ export async function generateStaticParams() {
   return tvGames.map((game) => ({ slug: game.slug }));
 }
 
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const game = getTvGameBySlug(slug);
 
@@ -22,7 +24,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return { title: "TV Game Not Found - SipWiki" };
   }
 
-  const description = `Play the ${game.name} drinking game with ${game.drinkRules.length} drink rules, ${game.shotRules.length} shot rules, and episode recommendations.`;
+  const description = `Play the ${game.name} drinking game with ${game.drinkRules.length} drink rules, ${game.shotRules.length} bonus cues, and episode recommendations.`;
 
   return {
     title: game.title,
@@ -41,72 +43,33 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
-export default async function TvGameDetailPage({ params }: PageProps) {
-  const { slug } = await params;
-  const game = getTvGameBySlug(slug);
-
-  if (!game) {
-    notFound();
-  }
-
+export default async function Page({ params }: PageProps) {
+  const t = getTvGameBySlug((await params).slug);
+  if (!t) notFound();
   return (
-    <div className="min-h-screen bg-dark-900">
-      <Header />
-      <main className="max-w-5xl mx-auto px-4 py-10">
-        <nav className="text-sm text-gray-400 mb-6">
-          <Link href="/" className="hover:text-white">Home</Link>
-          <span className="mx-2">/</span>
-          <Link href="/tv-games" className="hover:text-white">TV Games</Link>
-          <span className="mx-2">/</span>
-          <span className="text-neon-pink">{game.name}</span>
-        </nav>
-
-        <div className="mb-6">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-2">{game.title}</h1>
-          <p className="text-gray-400 text-lg">{game.name} drinking game rules and episode picks.</p>
-          <div className="flex flex-wrap gap-2 mt-4">
-            <Badge variant="pink">{game.drinkRules.length} drink rules</Badge>
-            <Badge variant="purple">{game.shotRules.length} shot rules</Badge>
-          </div>
-        </div>
-
-        <AlcoholDisclaimer variant="compact" className="mb-6" />
-
-        <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
-          <Card className="border-dark-600">
-            <CardContent className="p-6">
-              <h2 className="text-xl font-bold text-white mb-3">Take a Drink When...</h2>
-              <ul className="space-y-2 text-gray-300">
-                {game.drinkRules.map((rule) => (
-                  <li key={rule}>• {rule}</li>
-                ))}
-              </ul>
-            </CardContent>
-          </Card>
-
-          <Card className="border-dark-600">
-            <CardContent className="p-6">
-              <h2 className="text-xl font-bold text-white mb-3">Take a Shot When...</h2>
-              <ul className="space-y-2 text-gray-300">
-                {game.shotRules.map((rule) => (
-                  <li key={rule}>• {rule}</li>
-                ))}
-              </ul>
-            </CardContent>
-          </Card>
-        </div>
-
-        <Card className="border-dark-600 mt-6">
-          <CardContent className="p-6">
-            <h2 className="text-xl font-bold text-white mb-3">Best Episodes or Movies</h2>
-            <ul className="space-y-2 text-gray-300">
-              {game.episodeRecommendations.map((episode) => (
-                <li key={episode}>• {episode}</li>
-              ))}
-            </ul>
-          </CardContent>
-        </Card>
-      </main>
-    </div>
+    <GameShell>
+      <Link href="/tv-games" className={s.textLink}>
+        ← TV games
+      </Link>
+      <h1 className={s.title}>{t.name} drinking game</h1>
+      <p className={s.intro}>
+        Pick a few cues before the episode. Score a point each time you spot
+        one, with two points for a bonus cue. Drinks are optional.
+      </p>
+      {[t.drinkRules, t.shotRules, t.episodeRecommendations].map((items, i) => (
+        <section key={i} className={s.section}>
+          <h2 className={s.heading}>
+            {["Watch for", "Bonus cues", "Episodes to try"][i]}
+          </h2>
+          <ul>
+            {items.map((item) => (
+              <li className={s.tool} key={item}>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </GameShell>
   );
 }

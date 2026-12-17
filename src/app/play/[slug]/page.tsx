@@ -13,7 +13,9 @@ export async function generateStaticParams() {
   }));
 }
 
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const game = getGameBySlug(slug);
 
@@ -24,6 +26,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
+    robots: { index: false, follow: true },
     title: `Playing ${game.name}`,
     description: `Live game session for ${game.name}. Get AI referee help and track your game time.`,
   };

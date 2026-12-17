@@ -5,7 +5,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     id: "seed-1",
     slug: "kings-cup",
     name: "King's Cup",
-    image: "/games/kings-cup-1.png",
+
     video_url: "https://www.youtube.com/watch?v=sGd0pPKxyqo",
     description:
       "King's Cup (a.k.a. Kings or Ring of Fire) is a classic card-based drinking game where players take turns drawing cards from a ring and perform actions dictated by the card drawn. Each card value has a specific rule, and the King's Cup in the center receives drink contributions until the final King is drawn.",
@@ -21,7 +21,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     id: "seed-2",
     slug: "beer-pong",
     name: "Beer Pong",
-    image: "/games/bp-1.png",
+
     video_url: "https://www.youtube.com/watch?v=5_vT_1ksQlo",
     description:
       "Beer Pong is the quintessential party drinking game where two teams throw ping pong balls across a table trying to land them in the opposing team's cups of beer. When a ball lands in a cup, the defending team drinks that cup and removes it. First team to eliminate all opposing cups wins.",
@@ -47,12 +47,11 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: 8,
     alcohol_type: "any",
     drunkenness_level: 5,
-    image: "/games/ride-the-bus-3.png",
   },
   {
     id: "seed-4",
     slug: "flip-cup",
-    image: "/games/flip-cup-2.png",
+
     video_url: "https://www.youtube.com/watch?v=FaKiZoTgXAc",
     name: "Flip Cup",
     description:
@@ -69,7 +68,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     id: "seed-5",
     slug: "rage-cage",
     name: "Rage Cage (Stack Cup)",
-    image: "/games/rage-cage-1.png",
+
     video_url: "https://www.youtube.com/watch?v=r_T-3m2g9-4",
     description:
       "Rage Cage (also known as Stack Cup or Boom) is a fast, chaotic drinking game where players bounce ping pong balls into cups and race to 'pass' before getting caught. If you bounce in before the person to your left, you stack their cup and they drink!",
@@ -85,7 +84,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     id: "seed-6",
     slug: "edward-40-hands",
     name: "Edward 40 Hands",
-    image: "/games/edward-40-hands-1.png",
+
     description:
       "Edward 40 Hands is a drinking challenge where each participant has a 40-ounce beer bottle duct-taped to each hand. You cannot remove them until both are empty - meaning no bathroom, no phone, nothing until you finish 80oz of beer!",
     rules_text:
@@ -110,12 +109,11 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "any",
     drunkenness_level: 2,
-    image: "/games/never-have-i-ever-1.png",
   },
   {
     id: "seed-8",
     slug: "three-man",
-    image: "/games/three-man-1.png",
+
     name: "Three Man",
     description:
       "Three Man is a classic dice drinking game where one player is designated the 'Three Man' who drinks whenever a 3 is rolled. Other dice combinations cause various drinking outcomes, making it a fast-paced social game.",
@@ -131,7 +129,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     id: "seed-9",
     slug: "thunderstruck",
     name: "Thunderstruck",
-    image: "/games/thunderstruck-1.png",
+
     description:
       "Thunderstruck is a musical endurance drinking game played to AC/DC's 'Thunderstruck'. Players take turns chugging whenever 'Thunder' is sung, passing the drinking baton at each occurrence. Watch out for the long guitar solo!",
     rules_text:
@@ -145,7 +143,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
   {
     id: "seed-10",
     slug: "quarters",
-    image: "/games/quarters-1.png",
+
     video_url: "https://www.youtube.com/watch?v=43_nL34e9v4",
     name: "Quarters",
     description:
@@ -171,7 +169,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "liquor",
     drunkenness_level: 4,
-    image: "/games/medusa-1.png",
   },
   {
     id: "seed-12",
@@ -187,7 +184,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "beer",
     drunkenness_level: 5,
-    image: "/games/power-hour-1.png",
   },
   {
     id: "seed-13",
@@ -202,7 +198,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "beer",
     drunkenness_level: 4,
-    image: "/games/wizard-staff-1.png",
   },
   {
     id: "seed-14",
@@ -217,7 +212,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: 6,
     alcohol_type: "beer",
     drunkenness_level: 5,
-    image: "/games/civil-war-1.png",
   },
   {
     id: "seed-15",
@@ -232,7 +226,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "any",
     drunkenness_level: 2,
-    image: "/games/card-blow-1.png",
   },
   {
     id: "seed-16",
@@ -248,7 +241,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: 6,
     alcohol_type: "any",
     drunkenness_level: 3,
-    image: "/games/drunk-jenga-2.png",
   },
   {
     id: "seed-17",
@@ -263,7 +255,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "any",
     drunkenness_level: 2,
-    image: "/games/buffalo-1.png",
   },
   {
     id: "seed-18",
@@ -278,7 +269,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: 8,
     alcohol_type: "any",
     drunkenness_level: 4,
-    image: "/games/f-the-dealer-2.png",
   },
   {
     id: "seed-19",
@@ -293,12 +283,11 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "any",
     drunkenness_level: 4,
-    image: "/games/roxanne-1.png",
   },
   {
     id: "seed-20",
     slug: "movie-drinking-game",
-    image: "/games/movie-drinking-game-1.png",
+
     name: "Movie Drinking Game (Generic)",
     description:
       "A Movie Drinking Game is a customizable set of rules for any movie. Pick common occurrences, cliches, or catchphrases and drink whenever they happen on screen. Turns passive watching into an interactive party!",
@@ -313,7 +302,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
   {
     id: "seed-21",
     slug: "truth-or-drink",
-    image: "/games/truth-or-drink-1.png",
+
     name: "Truth or Drink",
     description:
       "Truth or Drink is Truth or Dare's boozy cousin. Players ask each other personal questions - answer honestly or take a drink to refuse. It leads to juicy revelations... or a lot of drinking to keep secrets!",
@@ -338,12 +327,11 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "any",
     drunkenness_level: 3,
-    image: "/games/most-likely-to-1.png",
   },
   {
     id: "seed-24",
     slug: "slap-cup",
-    image: "/games/slap-cup-1.png",
+
     video_url: "https://www.youtube.com/watch?v=JOh2467Yqvc",
     name: "Slap Cup",
     description:
@@ -369,7 +357,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: 10,
     alcohol_type: "any",
     drunkenness_level: 3,
-    image: "/games/horse-race-3.png",
   },
   {
     id: "seed-26",
@@ -384,12 +371,11 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "any",
     drunkenness_level: 3,
-    image: "/games/bite-the-bag-1.png",
   },
   {
     id: "seed-27",
     slug: "chandelier",
-    image: "/games/chandelier-1.png",
+
     video_url: "https://www.youtube.com/watch?v=S3wYNTOaG5M",
     name: "Chandelier",
     description:
@@ -415,12 +401,11 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: 8,
     alcohol_type: "any",
     drunkenness_level: 4,
-    image: "/games/irish-poker-2.png",
   },
   {
     id: "seed-29",
     slug: "cheers-to-the-governor",
-    image: "/games/cheers-to-the-governor-1.png",
+
     name: "Cheers to the Governor",
     description:
       "Cheers to the Governor is a counting game from 1-21 where rules stack up. Reach 21 and you make a new rule (like swapping numbers or silly actions). Mess up any rule? Drink and restart. It gets chaotic fast!",
@@ -445,13 +430,12 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: 8,
     alcohol_type: "any",
     drunkenness_level: 4,
-    image: "/games/beeramid-1.png",
   },
   {
     id: "seed-32",
     slug: "around-the-world",
     name: "Around the World",
-    image: "/games/around-the-world-1.png",
+
     description:
       "Around the World (a.k.a. 4 Guesses) is a quick guessing chain where you try to correctly predict four cards in a row: color, higher/lower, inside/outside, and suit. Each wrong guess means more drinks!",
     rules_text:
@@ -465,7 +449,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
   {
     id: "seed-33",
     slug: "chems",
-    image: "/games/chems-1.png",
+
     name: "Chems",
     description:
       "Chems is a partner-based, high-attention card game where you try to collect four-of-a-kind and secretly signal your teammate to call 'Chems!' Watch your opponents closely - catch them signaling and make them drink!",
@@ -481,7 +465,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     id: "seed-34",
     slug: "juggernaut",
     name: "Juggernaut",
-    image: "/games/juggernaut-1.png",
+
     description:
       "Juggernaut is an endurance-style flip-and-drink game where the 'Juggernaut' must drink based on card values while another player flips rapidly. How long can you last before passing the role?",
     rules_text:
@@ -495,7 +479,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
   {
     id: "seed-35",
     slug: "vietnam-war",
-    image: "/games/vietnam-war-1.png",
+
     name: "Vietnam War",
     description:
       "Vietnam War is an asymmetric team beer pong game where 'Vietnam' can place cups anywhere and 'USA' has more cups that get replaced when hit. A historically-themed twist on classic pong!",
@@ -520,7 +504,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: 10,
     alcohol_type: "beer",
     drunkenness_level: 4,
-    image: "/games/baseball-2.png",
   },
   {
     id: "seed-37",
@@ -535,7 +518,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "beer",
     drunkenness_level: 4,
-    image: "/games/7-11-doubles-1.png",
   },
   {
     id: "seed-38",
@@ -550,7 +532,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: null,
     alcohol_type: "any",
     drunkenness_level: 4,
-    image: "/games/titanic-1.png",
   },
   {
     id: "seed-39",
@@ -565,7 +546,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     max_players: 8,
     alcohol_type: "beer",
     drunkenness_level: 4,
-    image: "/games/landmines-1.png",
   },
   {
     id: "seed-40",
@@ -581,7 +561,6 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     alcohol_type: "beer",
     drunkenness_level: 4,
     difficulty: "Medium",
-    image: "/games/7-11-doubles-1.png",
   },
   {
     id: "seed-41",
@@ -590,13 +569,12 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     description:
       "Boat Race is a team chugging relay where players line up and race to finish their drinks. It's a classic pregame and party game that builds instant hype.",
     rules_text:
-      "**Setup:**\n- Split into two teams and line up on opposite sides of a table\n- Each player gets a cup filled with beer (or a drink of choice)\n\n**Start:**\n- On \"Go!\" the first player on each team starts chugging\n- Once finished, they raise their cup to signal the next teammate\n\n**Relay:**\n- The next player starts chugging only after the previous player finishes\n- Continue down the line until the last player finishes\n\n**Winning:**\n- First team to finish the full line wins the Boat Race\n\n**House Rules:**\n- False start = 5-second penalty\n- Spilled drink = refill and re-chug\n- Winning team assigns a penalty drink to the losers\n\n**Tips:**\n- Use light beer for faster races\n- Keep cups filled equally for fairness\n- Try tournament brackets for big groups",
+      '**Setup:**\n- Split into two teams and line up on opposite sides of a table\n- Each player gets a cup filled with beer (or a drink of choice)\n\n**Start:**\n- On "Go!" the first player on each team starts chugging\n- Once finished, they raise their cup to signal the next teammate\n\n**Relay:**\n- The next player starts chugging only after the previous player finishes\n- Continue down the line until the last player finishes\n\n**Winning:**\n- First team to finish the full line wins the Boat Race\n\n**House Rules:**\n- False start = 5-second penalty\n- Spilled drink = refill and re-chug\n- Winning team assigns a penalty drink to the losers\n\n**Tips:**\n- Use light beer for faster races\n- Keep cups filled equally for fairness\n- Try tournament brackets for big groups',
     materials: ["cups", "beer", "table"],
     min_players: 4,
     max_players: null,
     alcohol_type: "beer",
     drunkenness_level: 4,
-    image: "/games/horse-race-3.png",
   },
   {
     id: "seed-42",
@@ -680,7 +658,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     description:
       "Black or Red is the simplest possible drinking game: guess the card color, drink if you're wrong. It's great for quick rounds or between bigger games.",
     rules_text:
-      "**Setup:**\n- Shuffle a deck and place it face-down\n- Choose a starting player\n\n**Gameplay:**\n- On your turn, guess \"black\" or \"red\"\n- Flip the top card to reveal the color\n- Wrong guess = take 2 drinks\n- Correct guess = give 1 drink\n\n**Winning:**\n- No formal winner. Play until the deck is done or the group moves on\n\n**House Rules:**\n- **Face Card Bonus:** Face cards = double drinks\n- **Streak Reward:** 3 correct guesses = give 3 drinks\n- **Dealer's Curse:** Dealer drinks whenever an Ace appears\n\n**Beginner Tips:**\n- Keep drink sizes small for fast play\n- Decide if Aces count as red or black before starting\n- Keep the deck moving to keep energy high",
+      '**Setup:**\n- Shuffle a deck and place it face-down\n- Choose a starting player\n\n**Gameplay:**\n- On your turn, guess "black" or "red"\n- Flip the top card to reveal the color\n- Wrong guess = take 2 drinks\n- Correct guess = give 1 drink\n\n**Winning:**\n- No formal winner. Play until the deck is done or the group moves on\n\n**House Rules:**\n- **Face Card Bonus:** Face cards = double drinks\n- **Streak Reward:** 3 correct guesses = give 3 drinks\n- **Dealer\'s Curse:** Dealer drinks whenever an Ace appears\n\n**Beginner Tips:**\n- Keep drink sizes small for fast play\n- Decide if Aces count as red or black before starting\n- Keep the deck moving to keep energy high',
     materials: ["cards"],
     min_players: 2,
     max_players: 10,
@@ -740,7 +718,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     description:
       "Liar's Dice is a bluffing game where players wager on how many dice of a certain value are hidden under cups. Call a bluff and the loser drinks.",
     rules_text:
-      "**Setup:**\n- Each player gets 5 dice and a cup\n- Roll dice in secret and keep them hidden\n\n**Gameplay:**\n- The first player makes a bid (e.g., \"three 4s\")\n- Next player must raise the bid or call \"liar\"\n- If \"liar\" is called, all dice are revealed\n\n**Resolution:**\n- If the bid is true, the caller drinks\n- If the bid is false, the bidder drinks\n\n**Winning:**\n- No formal winner. Play for a set number of rounds or remove a die each time you lose\n\n**House Rules:**\n- **Wild Ones:** 1s count as any face value\n- **Exact Bid:** If you call \"exact\" and it's correct, everyone else drinks\n- **Shot Round:** Final round uses shots instead of sips\n\n**Beginner Tips:**\n- Start with small, safe bids\n- Track how many dice are in play\n- Bluff confidently, but not every time",
+      '**Setup:**\n- Each player gets 5 dice and a cup\n- Roll dice in secret and keep them hidden\n\n**Gameplay:**\n- The first player makes a bid (e.g., "three 4s")\n- Next player must raise the bid or call "liar"\n- If "liar" is called, all dice are revealed\n\n**Resolution:**\n- If the bid is true, the caller drinks\n- If the bid is false, the bidder drinks\n\n**Winning:**\n- No formal winner. Play for a set number of rounds or remove a die each time you lose\n\n**House Rules:**\n- **Wild Ones:** 1s count as any face value\n- **Exact Bid:** If you call "exact" and it\'s correct, everyone else drinks\n- **Shot Round:** Final round uses shots instead of sips\n\n**Beginner Tips:**\n- Start with small, safe bids\n- Track how many dice are in play\n- Bluff confidently, but not every time',
     materials: ["dice", "cups"],
     min_players: 3,
     max_players: 8,
@@ -800,7 +778,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     description:
       "Paranoia is a whisper-based drinking game where players ask juicy questions in secret. If the target wants to know the question, they drink.",
     rules_text:
-      "**Setup:**\n- Sit in a circle with drinks\n- Choose a starting player\n\n**Gameplay:**\n- The starting player whispers a question to the person on their right (e.g., \"Who is most likely to...?\")\n- The target answers out loud with a name\n- The named person can either accept it or drink to hear the question\n\n**Winning:**\n- No formal winner. Play until the group is done sharing secrets\n\n**House Rules:**\n- **Double Sip:** If you drink to hear the question, take two sips\n- **Reverse:** If the named person drinks, the questioner drinks too\n- **Wild Card:** Once per game, you can refuse to answer and drink instead\n\n**Beginner Tips:**\n- Keep questions playful, not cruel\n- Set comfort boundaries before starting\n- Use sips instead of shots for long sessions",
+      '**Setup:**\n- Sit in a circle with drinks\n- Choose a starting player\n\n**Gameplay:**\n- The starting player whispers a question to the person on their right (e.g., "Who is most likely to...?")\n- The target answers out loud with a name\n- The named person can either accept it or drink to hear the question\n\n**Winning:**\n- No formal winner. Play until the group is done sharing secrets\n\n**House Rules:**\n- **Double Sip:** If you drink to hear the question, take two sips\n- **Reverse:** If the named person drinks, the questioner drinks too\n- **Wild Card:** Once per game, you can refuse to answer and drink instead\n\n**Beginner Tips:**\n- Keep questions playful, not cruel\n- Set comfort boundaries before starting\n- Use sips instead of shots for long sessions',
     materials: ["no prop"],
     min_players: 4,
     max_players: 12,
@@ -828,9 +806,9 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     slug: "fuzzy-duck",
     name: "Fuzzy Duck",
     description:
-      "Fuzzy Duck is a tongue-twister drinking game where players repeat \"fuzzy duck\" around the circle. One player can reverse the flow and switch to \"ducky fuzz.\"",
+      'Fuzzy Duck is a tongue-twister drinking game where players repeat "fuzzy duck" around the circle. One player can reverse the flow and switch to "ducky fuzz."',
     rules_text:
-      "**Setup:**\n- Sit in a circle and choose a starting player\n\n**Gameplay:**\n- Players say \"fuzzy duck\" in order around the circle\n- At any time, a player can say \"does he?\" to reverse direction\n- After the reversal, players must say \"ducky fuzz\"\n- Mistakes or hesitation = drink\n\n**Winning:**\n- No formal winner. Play until the group is laughing too hard to continue\n\n**House Rules:**\n- **Double Reverse:** Two \"does he?\" calls in a row drinks\n- **Speed Round:** Increase speed every full lap\n- **Elimination:** Three mistakes and you're out\n\n**Beginner Tips:**\n- Slow down when switching phrases\n- Pay attention to direction changes\n- Keep it lighthearted—mistakes are the fun part",
+      '**Setup:**\n- Sit in a circle and choose a starting player\n\n**Gameplay:**\n- Players say "fuzzy duck" in order around the circle\n- At any time, a player can say "does he?" to reverse direction\n- After the reversal, players must say "ducky fuzz"\n- Mistakes or hesitation = drink\n\n**Winning:**\n- No formal winner. Play until the group is laughing too hard to continue\n\n**House Rules:**\n- **Double Reverse:** Two "does he?" calls in a row drinks\n- **Speed Round:** Increase speed every full lap\n- **Elimination:** Three mistakes and you\'re out\n\n**Beginner Tips:**\n- Slow down when switching phrases\n- Pay attention to direction changes\n- Keep it lighthearted—mistakes are the fun part',
     materials: ["no prop"],
     min_players: 3,
     max_players: 12,
@@ -845,7 +823,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     description:
       "The Name Game is a classic category game where players must quickly name items in a chosen category. Hesitate or repeat and you drink.",
     rules_text:
-      "**Setup:**\n- Choose a category (animals, bands, cocktails, etc.)\n- Pick a starting player\n\n**Gameplay:**\n- Players take turns naming something in the category\n- No repeats allowed\n- If you pause too long or repeat, you drink and the round restarts\n\n**Winning:**\n- No formal winner. Play as long as the category stays fresh\n\n**House Rules:**\n- **Alphabet Round:** Each answer must start with the next letter\n- **Double Sips:** If you repeat a used answer, drink twice\n- **No Stalling:** If you say \"uh\" or \"um,\" drink once\n\n**Beginner Tips:**\n- Start with broad categories\n- Keep a steady rhythm to avoid awkward pauses\n- Decide on a time limit (3 seconds) before starting",
+      '**Setup:**\n- Choose a category (animals, bands, cocktails, etc.)\n- Pick a starting player\n\n**Gameplay:**\n- Players take turns naming something in the category\n- No repeats allowed\n- If you pause too long or repeat, you drink and the round restarts\n\n**Winning:**\n- No formal winner. Play as long as the category stays fresh\n\n**House Rules:**\n- **Alphabet Round:** Each answer must start with the next letter\n- **Double Sips:** If you repeat a used answer, drink twice\n- **No Stalling:** If you say "uh" or "um," drink once\n\n**Beginner Tips:**\n- Start with broad categories\n- Keep a steady rhythm to avoid awkward pauses\n- Decide on a time limit (3 seconds) before starting',
     materials: ["no prop"],
     min_players: 3,
     max_players: 15,
@@ -875,7 +853,7 @@ export const initialGames: Omit<Game, "created_at" | "is_user_submitted">[] = [
     description:
       "If You Know You Know is a group in-joke guessing game. Players give cryptic clues about shared memories, and anyone who doesn't get it drinks.",
     rules_text:
-      "**Setup:**\n- Sit in a circle with drinks\n- Choose a starting player\n\n**Gameplay:**\n- The clue-giver says an \"IYKYK\" statement about a shared memory (\"If you know, you know: the taco run\")\n- Players who understand stay silent\n- Players who don't know must drink\n- The clue-giver explains briefly after the drink\n\n**Winning:**\n- No formal winner. Play until everyone has shared a few clues\n\n**House Rules:**\n- **Double Sip:** If only one person knows, everyone else drinks twice\n- **Reverse:** If everyone knows, the clue-giver drinks\n- **Topic Round:** Limit clues to a theme (college, travel, work)\n\n**Beginner Tips:**\n- Keep clues friendly and inclusive\n- Avoid overly private or embarrassing stories\n- Use small sips so the game lasts longer",
+      '**Setup:**\n- Sit in a circle with drinks\n- Choose a starting player\n\n**Gameplay:**\n- The clue-giver says an "IYKYK" statement about a shared memory ("If you know, you know: the taco run")\n- Players who understand stay silent\n- Players who don\'t know must drink\n- The clue-giver explains briefly after the drink\n\n**Winning:**\n- No formal winner. Play until everyone has shared a few clues\n\n**House Rules:**\n- **Double Sip:** If only one person knows, everyone else drinks twice\n- **Reverse:** If everyone knows, the clue-giver drinks\n- **Topic Round:** Limit clues to a theme (college, travel, work)\n\n**Beginner Tips:**\n- Keep clues friendly and inclusive\n- Avoid overly private or embarrassing stories\n- Use small sips so the game lasts longer',
     materials: ["no prop"],
     min_players: 3,
     max_players: 12,
@@ -890,6 +868,7 @@ const defaultTimestamp = new Date().toISOString();
 
 export const games: Game[] = initialGames.map((game) => ({
   ...game,
+  image: `/tabletop/${game.slug}.webp`,
   created_at: defaultTimestamp,
   updated_at: defaultTimestamp,
   is_user_submitted: false,

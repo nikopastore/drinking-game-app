@@ -7,12 +7,16 @@ import { AuthProvider } from "@/components/auth";
 import { SidebarProvider } from "@/components/Sidebar";
 import { ModeProvider } from "@/contexts/ModeContext";
 import { FavoritesProvider } from "@/components/favorites";
-import { AgeGate } from "@/components/AgeGate";
+import { AgeGate, useAgeGate } from "@/components/AgeGate";
 import { useRouter } from "next/navigation";
 
+function VerifiedRating({ children }: { children: React.ReactNode }) {
+  return useAgeGate().isVerified ? children : null;
+}
 function ProvidersContent({ children }: { children: React.ReactNode }) {
   const router = useRouter();
-  const { pendingRating, setPendingRating, checkExpiredSession } = useAppStore();
+  const { pendingRating, setPendingRating, checkExpiredSession } =
+    useAppStore();
   const [showRatingModal, setShowRatingModal] = useState(false);
 
   // Check for expired session on app load
@@ -56,14 +60,16 @@ function ProvidersContent({ children }: { children: React.ReactNode }) {
             <SidebarProvider>
               {children}
               {pendingRating && (
-                <RatingModal
-                  key={pendingRating.slug}
-                  isOpen={showRatingModal}
-                  gameName={pendingRating.name}
-                  gameSlug={pendingRating.slug}
-                  onComplete={handleRatingComplete}
-                  onSkip={handleRatingSkip}
-                />
+                <VerifiedRating>
+                  <RatingModal
+                    key={pendingRating.slug}
+                    isOpen={showRatingModal}
+                    gameName={pendingRating.name}
+                    gameSlug={pendingRating.slug}
+                    onComplete={handleRatingComplete}
+                    onSkip={handleRatingSkip}
+                  />
+                </VerifiedRating>
               )}
             </SidebarProvider>
           </ModeProvider>

@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect } from "react";
-import { CheckCircle2, Info } from "lucide-react";
 import { useFaqSchema } from "./FaqSchemaProvider";
 
 interface QuickAnswerProps {
@@ -61,7 +60,8 @@ export function QuickAnswer({
 
   const variantStyles = {
     default: "bg-dark-800 border-dark-700",
-    primary: "bg-gradient-to-br from-neon-pink/10 to-neon-blue/10 border-neon-pink/30",
+    primary:
+      "bg-gradient-to-br from-neon-pink/10 to-neon-blue/10 border-neon-pink/30",
     success: "bg-green-500/10 border-green-500/30",
   };
 
@@ -75,11 +75,7 @@ export function QuickAnswer({
     >
       {/* Question */}
       <div className="mb-4 flex items-start gap-3">
-        <Info className="mt-1 h-5 w-5 flex-shrink-0 text-neon-blue" />
-        <h2
-          className="text-lg font-semibold text-white"
-          itemProp="name"
-        >
+        <h2 className="text-lg font-semibold text-white" itemProp="name">
           {question}
         </h2>
       </div>
@@ -105,7 +101,6 @@ export function QuickAnswer({
         <div className="mt-4 space-y-2">
           {tips.map((tip, index) => (
             <div key={index} className="flex items-start gap-2">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-green-400" />
               <p className="text-sm text-gray-400">{tip}</p>
             </div>
           ))}
@@ -145,9 +140,7 @@ interface QuickAnswerListProps {
 export function QuickAnswerList({ title, answers }: QuickAnswerListProps) {
   return (
     <div className="space-y-4">
-      {title && (
-        <h2 className="text-2xl font-bold text-white mb-6">{title}</h2>
-      )}
+      {title && <h2 className="text-2xl font-bold text-white mb-6">{title}</h2>}
       <div className="space-y-4">
         {answers.map((qa, index) => (
           <QuickAnswer
