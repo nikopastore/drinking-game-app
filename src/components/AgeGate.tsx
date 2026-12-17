@@ -259,6 +259,19 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
               )}
             </div>
           )}
+          {publicRecipe && requested && (
+            <Button
+              variant="ghost"
+              className="w-full mt-3"
+              disabled={busy}
+              onClick={() => {
+                setRequested(false);
+                setDeclined(false);
+              }}
+            >
+              Back to recipe
+            </Button>
+          )}
           <p className="mt-6 text-xs text-center text-gray-400">
             Read our{" "}
             <Link href="/terms" className="text-neon-pink underline">

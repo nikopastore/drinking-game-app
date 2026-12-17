@@ -70,6 +70,8 @@ describe("age confirmation UI", () => {
     fireEvent.click(screen.getByRole("button", { name: "Save this recipe" }));
     await screen.findByRole("button", { name: "I am of legal drinking age" });
     expect(screen.queryByText("Public recipe instructions")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Back to recipe" }));
+    expect(screen.getByText("Public recipe instructions")).toBeInTheDocument();
   });
   it("ignores legacy local flags but keeps policies readable", async () => {
     vi.mocked(localStorage.getItem).mockReturnValue("true");
