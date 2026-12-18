@@ -18,7 +18,25 @@ import {
 import { formatPlayerCount } from "@/lib/utils";
 import s from "@/components/cocktails/Cocktail.module.css";
 import g from "@/components/games/Games.module.css";
+const furtherReading: Record<string, [string, string]> = {
+  "beer-pong": ["beer-pong-rules", "Re-rack diagrams and redemption rules"],
+  "kings-cup": ["kings-cup-rules", "Card meanings and house rules"],
+  "ride-the-bus": ["ride-the-bus-rules", "Round-by-round examples"],
+  "flip-cup": ["flip-cup-rules", "Relay setup and variations"],
+  "rage-cage": ["rage-cage-vs-slap-cup", "Rage Cage or Slap Cup?"],
+  "never-have-i-ever": [
+    "never-have-i-ever-questions",
+    "Questions for the first round",
+  ],
+  "most-likely-to": ["most-likely-to-questions", "Prompts to read aloud"],
+  "three-man": ["three-man-vs-7-11-doubles", "Compare two dice games"],
+  "7-11-doubles": ["7-11-doubles-rules", "Dice combinations and turns"],
+  quarters: ["quarters-rules", "Bouncing rules and variations"],
+  thunderstruck: ["thunderstruck-rules", "Music cues and timing"],
+  roxanne: ["roxanne-drinking-game-rules", "Split the room into teams"],
+};
 export function GameDetailClient({ game }: { game: Game }) {
+  const guide = furtherReading[game.slug];
   const categories = getCategoriesForGame(game),
     related = getGamesForCategory(categories[0]?.slug ?? "quick-easy")
       .filter((c) => c.slug !== game.slug)
@@ -90,6 +108,11 @@ export function GameDetailClient({ game }: { game: Game }) {
               let everyone skip a turn.
             </p>
             <Rules text={game.rules_text} />
+            {guide && (
+              <Link href={"/guides/" + guide[0]} className={s.tool}>
+                {guide[1]} ↗
+              </Link>
+            )}
           </div>
           <aside>
             <WhatYouNeed game={game} />

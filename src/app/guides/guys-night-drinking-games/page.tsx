@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Guys Night Drinking Games (2024) | Boys Night Party Games",
+  title: "Guys Night Drinking Games | Boys Night Party Games",
   description: "Best drinking games for guys night! Competitive, hilarious, and perfect for poker nights, sports watching, and bro hangs.",
   keywords: ["guys night drinking games", "boys night drinking games", "mens drinking games", "guy drinking games", "drinking games for guys"],
   openGraph: { title: "Guys Night Drinking Games", description: "Boys night!", type: "article", url: "https://sipwiki.app/guides/guys-night-drinking-games" },

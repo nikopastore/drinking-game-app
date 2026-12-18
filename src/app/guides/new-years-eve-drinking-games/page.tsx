@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best New Year's Eve Drinking Games (2024) | NYE Party Games",
+  title: "Best New Year's Eve Drinking Games | NYE Party Games",
   description: "Ring in the new year with these drinking games! Complete guide with countdown games, champagne challenges, midnight activities, and NYE party ideas to remember.",
   keywords: ["new years eve drinking games", "nye drinking games", "new years party games", "countdown drinking games", "new years eve party ideas", "midnight drinking games"],
   openGraph: { title: "New Year's Eve Drinking Games", description: "Countdown to midnight!", type: "article", url: "https://sipwiki.app/guides/new-years-eve-drinking-games" },

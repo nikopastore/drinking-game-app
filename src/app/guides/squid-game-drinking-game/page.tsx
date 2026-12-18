@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Squid Game Drinking Game Rules 2025: Red Light, Green Light & More",
+  title: "Squid Game Drinking Game Rules: Red Light, Green Light & More",
   description: "Complete Squid Game drinking game rules! Drink along to the hit Netflix show with rules for every episode. Includes games inspired by the show.",
   keywords: [
     "Squid Game drinking game",

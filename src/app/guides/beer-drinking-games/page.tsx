@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Beer Drinking Games (2024) | Games for Beer Lovers",
+  title: "Best Beer Drinking Games | Games for Beer Lovers",
   description: "The best drinking games for beer! Classic games designed for beer, from Beer Pong to Flip Cup. Perfect pacing for a long night.",
   keywords: ["beer drinking games", "beer games", "beer pong", "games for beer", "drinking games with beer", "beer party games"],
   openGraph: { title: "Best Beer Drinking Games", description: "Games made for beer.", type: "article", url: "https://sipwiki.app/guides/beer-drinking-games" },

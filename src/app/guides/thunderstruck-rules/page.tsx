@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Thunderstruck Drinking Game Rules (2024) | AC/DC Game",
+  title: "Thunderstruck Drinking Game Rules | AC/DC Game",
   description: "Thunderstruck drinking game rules! Drink every time they say 'Thunder' in the AC/DC classic - a legendary party game.",
   keywords: ["thunderstruck drinking game", "thunderstruck rules", "acdc drinking game", "thunder drinking game", "thunderstruck beer game"],
   openGraph: { title: "Thunderstruck Drinking Game", description: "Thunder! Drink!", type: "article", url: "https://sipwiki.app/guides/thunderstruck-rules" },

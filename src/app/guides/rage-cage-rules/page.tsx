@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Rage Cage Rules: How to Play Stack Cup (2024 Complete Guide)",
+  title: "Rage Cage Rules: How to Play Stack Cup",
   description: "Learn Rage Cage (Stack Cup) rules! Setup, stacking mechanics, and strategies for this intense elimination drinking game. Perfect for 6-15 players.",
   keywords: ["rage cage rules", "stack cup rules", "how to play rage cage", "rage cage drinking game", "stack cup drinking game", "boom cup", "slap cup vs rage cage"],
   openGraph: { title: "Rage Cage Rules: Complete Guide", description: "Master Rage Cage with our complete rules guide.", type: "article", url: "https://sipwiki.app/guides/rage-cage-rules" },

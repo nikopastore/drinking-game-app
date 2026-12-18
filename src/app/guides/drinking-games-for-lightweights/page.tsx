@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Games for Lightweights (2024) | Low Alcohol Games",
+  title: "Drinking Games for Lightweights | Low Alcohol Games",
   description: "Drinking games perfect for lightweights! Games with pacing, low alcohol options, and ways to participate without overdoing it.",
   keywords: ["drinking games for lightweights", "light drinking games", "low alcohol drinking games", "drinking games low tolerance", "beginner drinking games"],
   openGraph: { title: "Games for Lightweights", description: "Pace yourself!", type: "article", url: "https://sipwiki.app/guides/drinking-games-for-lightweights" },

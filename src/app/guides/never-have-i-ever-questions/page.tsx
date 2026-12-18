@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "200+ Never Have I Ever Questions (2024) | Clean, Dirty & Spicy",
+  title: "200+ Never Have I Ever Questions | Clean, Dirty & Spicy",
   description: "The ultimate list of Never Have I Ever questions for parties! Includes clean questions, spicy questions for adults, and drinking game rules. Perfect for any group.",
   keywords: ["never have i ever questions", "never have i ever drinking game", "never have i ever dirty", "never have i ever clean", "never have i ever spicy", "party questions", "drinking game questions"],
   openGraph: { title: "200+ Never Have I Ever Questions", description: "The ultimate question list for Never Have I Ever.", type: "article", url: "https://sipwiki.app/guides/never-have-i-ever-questions" },

@@ -295,10 +295,10 @@ export default function GirlsNightDrinkingGamesPage() {
 
       <h2>Related Guides</h2>
       <ul>
-        <li><Link href="/guides/bachelorette-drinking-games" className="text-neon-pink hover:underline">Bachelorette Drinking Games</Link></li>
+        <li><Link href="/guides/bachelorette-party-drinking-games" className="text-neon-pink hover:underline">Bachelorette Drinking Games</Link></li>
         <li><Link href="/guides/drinking-games-for-small-groups" className="text-neon-pink hover:underline">Drinking Games for Small Groups</Link></li>
         <li><Link href="/guides/wine-drinking-games" className="text-neon-pink hover:underline">Wine Drinking Games</Link></li>
-        <li><Link href="/guides/drinking-games-for-two-people" className="text-neon-pink hover:underline">Drinking Games for Two People</Link></li>
+        <li><Link href="/guides/drinking-games-for-2" className="text-neon-pink hover:underline">Drinking Games for Two People</Link></li>
       </ul>
     </GuideLayout>
   );

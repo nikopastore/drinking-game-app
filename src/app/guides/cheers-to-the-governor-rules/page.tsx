@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Cheers to the Governor Rules: The Rule-Stacking Counting Game (2025)",
+  title: "Cheers to the Governor Rules: The Rule-Stacking Counting Game",
   description: "Cheers to the Governor drinking game rules! Count to 21, add rules that stack up, and drink when you mess up. Complete guide with rule ideas and tips.",
   keywords: [
     "cheers to the governor rules",

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Bachelorette Party Drinking Games (2024) | Hen Party Games",
+  title: "Best Bachelorette Party Drinking Games | Hen Party Games",
   description: "Fun drinking games for bachelorette parties! Games to celebrate the bride, bond the squad, and create unforgettable memories. Complete guide with bride-focused activities and group games.",
   keywords: ["bachelorette party drinking games", "hen party games", "bachelorette games", "bride drinking games", "girls night drinking games", "bridal shower games"],
   openGraph: { title: "Bachelorette Party Drinking Games", description: "Celebrate the bride-to-be!", type: "article", url: "https://sipwiki.app/guides/bachelorette-party-drinking-games" },

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Icebreaker Drinking Games (2024) | Games for New Groups",
+  title: "Icebreaker Drinking Games | Games for New Groups",
   description: "Best icebreaker drinking games! Perfect for parties where not everyone knows each other. Break the ice and make friends fast.",
   keywords: ["icebreaker drinking games", "drinking games for strangers", "party icebreaker games", "get to know you drinking games", "first time meeting drinking games"],
   openGraph: { title: "Icebreaker Drinking Games", description: "Break the ice!", type: "article", url: "https://sipwiki.app/guides/icebreaker-drinking-games" },

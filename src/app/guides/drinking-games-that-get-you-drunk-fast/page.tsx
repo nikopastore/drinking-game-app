@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Games That Get You Drunk Fast (2024) | Quick Effect",
+  title: "Drinking Games That Get You Drunk Fast | Quick Effect",
   description: "Drinking games designed to get you drunk quickly! Fast-paced games for when you're short on time but ready to party.",
   keywords: ["drinking games that get you drunk fast", "get drunk fast games", "quick drunk games", "fast drinking games", "pregaming drinking games"],
   openGraph: { title: "Get Drunk Fast Games", description: "Efficiency mode!", type: "article", url: "https://sipwiki.app/guides/drinking-games-that-get-you-drunk-fast" },

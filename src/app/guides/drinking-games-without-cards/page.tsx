@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "20 Best Drinking Games Without Cards or Props (2024) | No Equipment Needed",
+  title: "20 Best Drinking Games Without Cards or Props | No Equipment Needed",
   description: "The ultimate list of drinking games that need no cards, no props, nothing but drinks and friends. Perfect for parties when you don't have supplies. Play instantly!",
   keywords: [
     "drinking games without cards",

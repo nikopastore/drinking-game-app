@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Irish Poker vs Ride the Bus: Card Drinking Game Comparison (2025)",
+  title: "Irish Poker vs Ride the Bus: Card Drinking Game Comparison",
   description: "Irish Poker vs Ride the Bus - two popular card guessing drinking games. Compare rules, intensity, and learn which game is right for your party.",
   keywords: [
     "irish poker vs ride the bus",

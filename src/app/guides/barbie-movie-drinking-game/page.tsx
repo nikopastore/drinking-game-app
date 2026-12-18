@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Barbie Movie Drinking Game Rules 2025: Hi Barbie Edition",
+  title: "Barbie Movie Drinking Game Rules: Hi Barbie Edition",
   description: "Complete Barbie movie drinking game rules! Drink every time someone says 'Hi Barbie', Ken does something kenough, or existential crisis happens.",
   keywords: [
     "Barbie movie drinking game",

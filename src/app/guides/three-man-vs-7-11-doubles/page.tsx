@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Three Man vs 7-11 Doubles: Dice Drinking Game Comparison (2025)",
+  title: "Three Man vs 7-11 Doubles: Dice Drinking Game Comparison",
   description: "Three Man vs 7-11 Doubles - two classic dice drinking games compared. Learn the differences, rules, and when to play each game.",
   keywords: [
     "three man vs 7-11 doubles",

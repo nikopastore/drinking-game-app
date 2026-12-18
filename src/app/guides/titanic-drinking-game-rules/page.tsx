@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Titanic Drinking Game Rules (2024) | Sinking Ship Game",
+  title: "Titanic Drinking Game Rules | Sinking Ship Game",
   description: "Titanic drinking game rules! Float a shot glass in beer and pour - whoever sinks the ship drinks it all. Intense and suspenseful!",
   keywords: ["titanic drinking game", "titanic rules", "sinking ship drinking game", "float the boat drinking game", "titanic shot game"],
   openGraph: { title: "Titanic Drinking Game", description: "Don't sink the ship!", type: "article", url: "https://sipwiki.app/guides/titanic-drinking-game-rules" },

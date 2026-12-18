@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Slap Cup Rules: How to Play This Intense Drinking Game (2024)",
+  title: "Slap Cup Rules: How to Play This Intense Drinking Game",
   description: "Slap Cup rules explained! Learn how to play this fast-paced bouncing and slapping drinking game. Similar to Rage Cage but with more drama.",
   keywords: ["slap cup rules", "slap cup drinking game", "how to play slap cup", "slap cup vs rage cage", "cup slapping game", "bounce cup game"],
   openGraph: { title: "Slap Cup Rules", description: "Master the intense Slap Cup game.", type: "article", url: "https://sipwiki.app/guides/slap-cup-rules" },

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Fortnite Drinking Game Rules 2025: Victory Royale Edition",
+  title: "Fortnite Drinking Game Rules: Victory Royale Edition",
   description: "Complete Fortnite drinking game rules! Drink on eliminations, storm deaths, and failed builds. Perfect for squad games and viewing parties.",
   keywords: [
     "Fortnite drinking game",

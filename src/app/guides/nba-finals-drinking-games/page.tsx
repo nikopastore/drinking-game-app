@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "NBA Finals Drinking Games: Basketball Watch Party (2025)",
+  title: "NBA Finals Drinking Games: Basketball Watch Party",
   description: "NBA Finals drinking games for basketball fans! Three-pointers, dunks, fouls, and timeout games. Make the Finals even more exciting with these rules.",
   keywords: [
     "nba finals drinking games",

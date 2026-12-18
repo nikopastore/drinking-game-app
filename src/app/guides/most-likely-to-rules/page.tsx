@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Most Likely To Rules: Voting Drinking Game (2025 Guide)",
+  title: "Most Likely To Rules: Voting Drinking Game",
   description: "Most Likely To drinking game rules! Point at who's most likely to do something - get the most votes and drink! Best questions and tips for a great game.",
   keywords: [
     "most likely to rules",

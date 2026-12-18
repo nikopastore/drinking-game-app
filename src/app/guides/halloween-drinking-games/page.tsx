@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "20 Best Halloween Drinking Games (2024) | Spooky Party Games for Adults",
+  title: "20 Best Halloween Drinking Games | Spooky Party Games for Adults",
   description: "Halloween drinking games for adults! Horror movie drinking games, costume-based games, pumpkin beer pong, and spooky party ideas. Perfect for Halloween parties 2024!",
   keywords: ["halloween drinking games", "halloween party games for adults", "spooky drinking games", "horror movie drinking games", "halloween beer pong"],
   openGraph: { title: "20 Best Halloween Drinking Games", type: "article", url: "https://sipwiki.app/guides/halloween-drinking-games" },

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Wizard Staff Drinking Game Rules (2024) | Build Your Staff!",
+  title: "Wizard Staff Drinking Game Rules | Build Your Staff!",
   description: "Complete Wizard Staff drinking game guide! Tape your empty cans into a staff and battle other wizards. Rules, strategies, and legendary staff-building tips.",
   keywords: ["wizard staff drinking game", "wizard staff rules", "wisest wizard", "staff drinking game", "can stacking drinking game", "wizard staff beer game"],
   openGraph: { title: "Wizard Staff - The Epic Beer Staff Game", description: "Build your staff, become the wizard!", type: "article", url: "https://sipwiki.app/guides/wizard-staff-drinking-game" },

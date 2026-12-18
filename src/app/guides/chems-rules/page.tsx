@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Chems Drinking Game Rules: Secret Signal Partner Game (2025)",
+  title: "Chems Drinking Game Rules: Secret Signal Partner Game",
   description: "Chems drinking game rules! A partner-based card game with secret signals. Collect four-of-a-kind and signal your teammate without getting caught. Full rules.",
   keywords: [
     "chems rules",

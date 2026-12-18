@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Drinking Games for Small Groups (3-5 People) | 2024 Guide",
+  title: "Best Drinking Games for Small Groups (3-5 People)",
   description: "Perfect drinking games for 3-5 players! Small groups mean more turns, better conversations, and games that actually work. Complete guide with recommendations by exact player count.",
   keywords: ["drinking games for small groups", "drinking games 3 people", "drinking games 4 people", "drinking games 5 people", "small group party games", "intimate drinking games"],
   openGraph: { title: "Drinking Games for Small Groups", description: "Perfect for 3-5 players.", type: "article", url: "https://sipwiki.app/guides/drinking-games-for-small-groups" },

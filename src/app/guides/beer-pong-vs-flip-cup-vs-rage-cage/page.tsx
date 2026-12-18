@@ -4,7 +4,7 @@ import { QuickAnswer, GameComparisonTable } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Beer Pong vs Flip Cup vs Rage Cage: Which Game Is Best? (2025)",
+  title: "Beer Pong vs Flip Cup vs Rage Cage: Which Game Is Best?",
   description: "Compare Beer Pong, Flip Cup, and Rage Cage side-by-side. Player count, difficulty, setup, and which game is right for your party. Complete comparison guide.",
   keywords: [
     "beer pong vs flip cup",

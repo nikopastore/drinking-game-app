@@ -244,6 +244,19 @@ export function CocktailLibrary({
       <section className={s.section}>
         <h2 className={s.heading}>Find your collection</h2>
         <div className={s.chips}>
+          {Object.entries({
+            "/guides/cocktails": "Mixing techniques",
+            "/drinks/cocktails": "Cocktail variations",
+            "/drinks/punches": "Party punches",
+            "/drinks/shots": "Shots",
+            "/drinks/mocktails": "More mocktails",
+          }).map(([path, label]) => (
+            <Link key={path} href={path} className={s.chip}>
+              {label}
+            </Link>
+          ))}
+        </div>
+        <div className={s.chips}>
           {[
             "vodka",
             "gin",

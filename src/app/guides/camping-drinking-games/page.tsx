@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Camping Drinking Games (2024) | Campfire & Tent Games",
+  title: "Best Camping Drinking Games | Campfire & Tent Games",
   description: "Drinking games perfect for camping! No electricity needed, minimal props. Complete guide with campfire games, card games, and wilderness drinking tips.",
   keywords: ["camping drinking games", "campfire drinking games", "outdoor drinking games camping", "tent drinking games", "hiking drinking games", "camp games adults"],
   openGraph: { title: "Best Camping Drinking Games", description: "Games for the great outdoors.", type: "article", url: "https://sipwiki.app/guides/camping-drinking-games" },

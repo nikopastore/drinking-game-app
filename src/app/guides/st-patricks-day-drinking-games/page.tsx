@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "St. Patrick's Day Drinking Games (2024) | Irish Pub Games",
+  title: "St. Patrick's Day Drinking Games | Irish Pub Games",
   description: "Celebrate St. Patrick's Day with these Irish-themed drinking games! Green beer, pub games, and luck of the Irish challenges.",
   keywords: ["st patricks day drinking games", "irish drinking games", "st paddys day games", "irish pub games", "green beer games"],
   openGraph: { title: "St. Patrick's Day Drinking Games", description: "Luck of the Irish!", type: "article", url: "https://sipwiki.app/guides/st-patricks-day-drinking-games" },

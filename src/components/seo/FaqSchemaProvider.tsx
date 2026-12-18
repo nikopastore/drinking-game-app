@@ -21,6 +21,19 @@ export function useFaqSchema(): FaqSchemaContextValue | null {
 
 export function FaqSchemaProvider({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  return (
+    <PageFaqs key={pathname} pathname={pathname}>
+      {children}
+    </PageFaqs>
+  );
+}
+function PageFaqs({
+  children,
+  pathname,
+}: {
+  children: React.ReactNode;
+  pathname: string;
+}) {
   const [faqs, setFaqs] = useState<FaqItem[]>([]);
   const seen = useRef(new Set<string>());
 
@@ -45,7 +58,9 @@ export function FaqSchemaProvider({ children }: { children: React.ReactNode }) {
       {faqJsonLd && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c"),
+          }}
         />
       )}
     </FaqSchemaContext.Provider>

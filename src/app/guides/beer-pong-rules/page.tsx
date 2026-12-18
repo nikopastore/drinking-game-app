@@ -4,8 +4,8 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Beer Pong Rules: Official Rules, Re-Racks & House Rules (2024 Guide)",
-  description: "Complete beer pong rules guide with official tournament rules, re-rack formations, bouncing rules, and popular house rules. Learn elbow rule, redemption, and more.",
+  title: "Beer Pong Rules: Re-Rack Diagrams, Bounces & Redemption",
+  description: "See where to place 6, 4, 3 or 2 cups. Compare bounce, elbow and redemption rules and agree on a house format before the first throw.",
   keywords: [
     "beer pong rules",
     "official beer pong rules",
@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     "beer pong formations",
   ],
   openGraph: {
-    title: "Beer Pong Rules: Complete Official Guide",
+    title: "Beer Pong Rules and Re-Rack Diagrams",
     description: "Master beer pong with official rules, re-rack formations, and pro tips. From setup to redemption shots.",
     type: "article",
     url: "https://sipwiki.app/guides/beer-pong-rules",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Beer Pong Rules: Official Guide",
+    title: "Beer Pong Rules and Re-Rack Diagrams",
     description: "Complete beer pong rules including re-racks, bouncing, and house rules.",
   },
   alternates: {
@@ -126,7 +126,7 @@ export default function BeerPongRulesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <GuideLayout
-        title="Beer Pong Rules: Official Rules, Re-Racks & How to Play"
+        title="Beer Pong re-racks, bounces and redemption"
         description="Beer pong is the king of party games. Whether you're a beginner or looking to settle house rule debates, this complete guide covers official tournament rules, re-rack formations, and the most popular house rules."
         breadcrumb="Beer Pong Rules"
         primaryGame={{ name: "Beer Pong", slug: "beer-pong" }}
@@ -192,7 +192,7 @@ export default function BeerPongRulesPage() {
             {reracks.map((rack) => (
               <div key={rack.name} className="p-4 bg-dark-800 rounded-xl border border-dark-600">
                 <div className="flex items-center gap-3">
-                  <span className="text-2xl font-bold text-neon-pink">{rack.cups}</span>
+                  <div role="img" aria-label={rack.description} className="w-20 shrink-0">{(rack.cups===6?[1,2,3]:rack.cups===4?[1,2,1]:rack.cups===3?[1,2]:[1,1]).map((size,row)=><div className="flex justify-center" key={row}>{Array.from({length:size},(_,i)=><span className="w-6 h-6 rounded-full border-2 border-orange-100 bg-red-800" key={i}/>)}</div>)}</div>
                   <div>
                     <h3 className="font-bold text-white">{rack.name}</h3>
                     <p className="text-gray-400 text-sm">{rack.description}</p>

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Games for Best Friends (2024) | BFF Party Games",
+  title: "Drinking Games for Best Friends | BFF Party Games",
   description: "Drinking games perfect for best friends! Games that use inside jokes, shared history, and test how well you know each other.",
   keywords: ["drinking games for best friends", "bff drinking games", "best friend drinking games", "drinking games close friends", "friend group drinking games"],
   openGraph: { title: "Drinking Games for Best Friends", description: "BFF game night!", type: "article", url: "https://sipwiki.app/guides/drinking-games-for-best-friends" },

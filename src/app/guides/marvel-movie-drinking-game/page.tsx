@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Marvel Movie Drinking Game (2024) | MCU Rules for Every Film",
+  title: "Marvel Movie Drinking Game | MCU Rules for Every Film",
   description: "The ultimate Marvel Cinematic Universe drinking game! Rules for every MCU movie - drink for Stan Lee cameos, post-credit scenes, and Avengers assembling.",
   keywords: ["marvel drinking game", "mcu drinking game", "avengers drinking game", "marvel movie drinking rules", "superhero movie drinking game"],
   openGraph: { title: "Marvel Movie Drinking Game - MCU Rules", description: "Avengers, assemble your drinks!", type: "article", url: "https://sipwiki.app/guides/marvel-movie-drinking-game" },

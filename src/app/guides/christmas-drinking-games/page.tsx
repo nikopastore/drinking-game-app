@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "18 Best Christmas Drinking Games (2024) | Holiday Party Games for Adults",
+  title: "18 Best Christmas Drinking Games | Holiday Party Games for Adults",
   description: "Christmas drinking games for adults! Holiday movie drinking games, gift exchange games, ugly sweater games, and festive party ideas. Perfect for Christmas parties 2024!",
   keywords: ["christmas drinking games", "holiday drinking games", "christmas party games for adults", "holiday party games", "christmas movie drinking games"],
   openGraph: { title: "18 Best Christmas Drinking Games", type: "article", url: "https://sipwiki.app/guides/christmas-drinking-games" },

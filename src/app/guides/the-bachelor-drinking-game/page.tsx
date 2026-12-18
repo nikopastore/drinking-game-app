@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "The Bachelor Drinking Game (2024) | Bachelorette Rules Too",
+  title: "The Bachelor Drinking Game | Bachelorette Rules Too",
   description: "The ultimate Bachelor/Bachelorette drinking game! Drink for roses, dramatic pauses, 'here for the right reasons,' and helicopter dates. Complete rules for every episode.",
   keywords: ["the bachelor drinking game", "bachelor drinking game rules", "bachelorette drinking game", "bachelor watch party", "bachelor finale drinking game"],
   openGraph: { title: "The Bachelor Drinking Game - Complete Rules", description: "Will you accept this drink?", type: "article", url: "https://sipwiki.app/guides/the-bachelor-drinking-game" },

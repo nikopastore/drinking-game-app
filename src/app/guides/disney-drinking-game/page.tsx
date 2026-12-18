@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Disney Movie Drinking Game (2024) | Rules for Classic & New Films",
+  title: "Disney Movie Drinking Game | Rules for Classic & New Films",
   description: "The ultimate Disney drinking game! Drink for villain songs, dead parents, 'I want' songs, and happily ever afters. Rules for classics and new releases.",
   keywords: ["disney drinking game", "disney movie drinking game", "disney drinking rules", "watch disney drinking game", "disney princess drinking game"],
   openGraph: { title: "Disney Movie Drinking Game", description: "The most magical drinking game on earth!", type: "article", url: "https://sipwiki.app/guides/disney-drinking-game" },

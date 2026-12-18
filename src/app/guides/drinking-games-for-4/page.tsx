@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Drinking Games for 4 People (2025) | Perfect Foursome Games",
+  title: "Best Drinking Games for 4 People | Perfect Foursome Games",
   description: "The best drinking games for exactly 4 people. 2v2 team games, perfect card games, and more. Four is the magic number for drinking games!",
   keywords: [
     "drinking games for 4",

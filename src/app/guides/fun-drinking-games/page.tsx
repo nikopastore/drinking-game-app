@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Fun Drinking Games (2024) | Most Entertaining Party Games",
+  title: "Fun Drinking Games | Most Entertaining Party Games",
   description: "The most fun drinking games for any party! Games guaranteed to get laughs, create memories, and keep everyone entertained.",
   keywords: ["fun drinking games", "entertaining drinking games", "best drinking games", "funny drinking games", "drinking games for fun"],
   openGraph: { title: "Fun Drinking Games", description: "Maximum entertainment!", type: "article", url: "https://sipwiki.app/guides/fun-drinking-games" },

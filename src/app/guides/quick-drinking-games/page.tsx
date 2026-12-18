@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Quick Drinking Games (2024) | Fast Games Under 10 Minutes",
+  title: "Quick Drinking Games | Fast Games Under 10 Minutes",
   description: "Fast drinking games you can play in under 10 minutes! Perfect for pregaming or quick rounds between activities.",
   keywords: ["quick drinking games", "fast drinking games", "short drinking games", "5 minute drinking games", "pregame drinking games"],
   openGraph: { title: "Quick Drinking Games", description: "Fast and furious fun!", type: "article", url: "https://sipwiki.app/guides/quick-drinking-games" },

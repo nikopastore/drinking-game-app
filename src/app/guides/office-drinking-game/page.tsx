@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "The Office Drinking Game (2024) | Complete Episode Guide",
+  title: "The Office Drinking Game | Complete Episode Guide",
   description: "The ultimate Office drinking game rules! Drink to Michael's 'That's what she said,' Jim's camera looks, and Dwight's ridiculous moments. Episode-specific rules included.",
   keywords: ["the office drinking game", "office drinking game rules", "michael scott drinking game", "the office tv drinking game", "watch the office drinking game"],
   openGraph: { title: "The Office Drinking Game - Complete Rules", description: "That's what she said... drink!", type: "article", url: "https://sipwiki.app/guides/office-drinking-game" },

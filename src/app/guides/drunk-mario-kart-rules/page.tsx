@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drunk Mario Kart Rules (2024) | All Variations & Drinking Games",
+  title: "Drunk Mario Kart Rules | All Variations & Drinking Games",
   description: "Every Mario Kart drinking game variation! From Beerio Kart to item-based drinking rules. The complete guide to drinking and Mario Kart.",
   keywords: ["drunk mario kart", "mario kart drinking game rules", "mario kart drinking", "drunk driving game mario kart", "mario kart alcohol game"],
   openGraph: { title: "Drunk Mario Kart - All Drinking Game Variations", description: "Every way to drink and race!", type: "article", url: "https://sipwiki.app/guides/drunk-mario-kart-rules" },

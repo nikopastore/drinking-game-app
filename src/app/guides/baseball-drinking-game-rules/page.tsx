@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Baseball Drinking Game Rules (2024) | How to Play",
+  title: "Baseball Drinking Game Rules | How to Play",
   description: "Complete Baseball drinking game rules! A flip cup variation played like America's favorite pastime with innings and home runs.",
   keywords: ["baseball drinking game", "baseball drinking game rules", "flip cup baseball", "baseball beer game", "drinking game baseball"],
   openGraph: { title: "Baseball Drinking Game Rules", description: "Play ball and drink!", type: "article", url: "https://sipwiki.app/guides/baseball-drinking-game-rules" },

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Mario Party Drinking Game Rules 2025: Star Cup Edition",
+  title: "Mario Party Drinking Game Rules: Star Cup Edition",
   description: "Complete Mario Party drinking game rules! Drink on mini-game losses, star steals, and Bowser appearances. Perfect for Mario Party Superstars.",
   keywords: [
     "Mario Party drinking game",

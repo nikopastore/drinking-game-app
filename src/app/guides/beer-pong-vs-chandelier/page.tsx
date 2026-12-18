@@ -4,7 +4,7 @@ import { QuickAnswer, ComparisonTable } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Beer Pong vs Chandelier: Which Game Should You Play? (2024)",
+  title: "Beer Pong vs Chandelier: Which Game Should You Play?",
   description: "Beer Pong vs Chandelier comparison! Rules, difficulty, party size, and which game is better for your party. Both are classic ball-and-cup games with different vibes.",
   keywords: ["beer pong vs chandelier", "chandelier vs beer pong", "difference between beer pong and chandelier"],
   openGraph: { title: "Beer Pong vs Chandelier Comparison", type: "article", url: "https://sipwiki.app/guides/beer-pong-vs-chandelier" },

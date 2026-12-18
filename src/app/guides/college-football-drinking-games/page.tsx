@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "College Football Drinking Games: Saturday Watch Party (2025)",
+  title: "College Football Drinking Games: Saturday Watch Party",
   description: "College football drinking games for game day! Touchdown rules, rivalry games, upset specials, and more. Make every Saturday more exciting.",
   keywords: [
     "college football drinking games",

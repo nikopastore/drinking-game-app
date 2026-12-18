@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Rage Cage vs Slap Cup: Which Drinking Game is Better? (2025)",
+  title: "Rage Cage vs Slap Cup: Which Drinking Game is Better?",
   description: "Rage Cage vs Slap Cup comparison guide. Learn the key differences, rules, and when to play each high-energy drinking game at your next party.",
   keywords: [
     "Rage Cage vs Slap Cup",

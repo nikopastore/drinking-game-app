@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Low Key Drinking Games (2024) | Chill & Relaxed Games",
+  title: "Low Key Drinking Games | Chill & Relaxed Games",
   description: "Low-key drinking games for chill nights! Games that don't require high energy, perfect for relaxed hangouts and winding down.",
   keywords: ["low key drinking games", "chill drinking games", "relaxed drinking games", "calm drinking games", "mellow drinking games"],
   openGraph: { title: "Low Key Drinking Games", description: "Chill vibes only!", type: "article", url: "https://sipwiki.app/guides/low-key-drinking-games" },

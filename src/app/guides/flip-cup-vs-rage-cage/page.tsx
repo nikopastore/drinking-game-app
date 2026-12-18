@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Flip Cup vs Rage Cage: Team vs Free-For-All Comparison (2025)",
+  title: "Flip Cup vs Rage Cage: Team vs Free-For-All Comparison",
   description: "Flip Cup vs Rage Cage drinking game comparison. Learn the differences between these classic party games and when to play each one.",
   keywords: [
     "Flip Cup vs Rage Cage",

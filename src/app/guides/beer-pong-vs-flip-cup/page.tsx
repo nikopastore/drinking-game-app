@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Beer Pong vs Flip Cup: Which Game is Better? (2025 Comparison)",
+  title: "Beer Pong vs Flip Cup: Which Game is Better?",
   description: "Beer Pong vs Flip Cup - which drinking game should you play? Complete comparison of rules, skill level, party size, and when to play each game.",
   keywords: [
     "beer pong vs flip cup",

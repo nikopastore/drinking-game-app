@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Graduation Party Drinking Games (2024) | Grad Party Ideas",
+  title: "Graduation Party Drinking Games | Grad Party Ideas",
   description: "Best drinking games for graduation parties! Celebrate finishing school with games perfect for grad celebrations.",
   keywords: ["graduation drinking games", "grad party drinking games", "graduation party games", "college graduation drinking", "high school graduation party"],
   openGraph: { title: "Graduation Drinking Games", description: "Congrats grad!", type: "article", url: "https://sipwiki.app/guides/graduation-drinking-games" },

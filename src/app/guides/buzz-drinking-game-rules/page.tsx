@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Buzz Drinking Game Rules (2024) | Number Counting Game",
+  title: "Buzz Drinking Game Rules | Number Counting Game",
   description: "Learn Buzz drinking game rules! Count around the circle but say 'Buzz' for 7s and multiples - mess up and drink!",
   keywords: ["buzz drinking game", "buzz drinking game rules", "counting drinking game", "7 drinking game", "buzz fizz drinking game"],
   openGraph: { title: "Buzz Drinking Game Rules", description: "Count or drink!", type: "article", url: "https://sipwiki.app/guides/buzz-drinking-game-rules" },

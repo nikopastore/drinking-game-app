@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Thanksgiving Drinking Games (2024) | Holiday Family Games",
+  title: "Thanksgiving Drinking Games | Holiday Family Games",
   description: "Drinking games for Thanksgiving! Survive family dinners, football watching, and holiday gatherings with these festive games.",
   keywords: ["thanksgiving drinking games", "thanksgiving party games", "holiday drinking games thanksgiving", "thanksgiving family games", "turkey day drinking games"],
   openGraph: { title: "Thanksgiving Drinking Games", description: "Gobble gobble drink!", type: "article", url: "https://sipwiki.app/guides/thanksgiving-drinking-games" },

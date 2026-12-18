@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "15 Best Drinking Games for 2 People (2024) | Games for Couples & Friends",
+  title: "15 Best Drinking Games for 2 People | Games for Couples & Friends",
   description: "The ultimate list of fun drinking games for 2 people. Perfect for couples, dates, or two friends. Includes card games, no-prop games, and quick games you can play tonight!",
   keywords: [
     "drinking games for 2",

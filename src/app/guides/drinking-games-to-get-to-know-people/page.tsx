@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Games to Get to Know People (2024) | Social Games",
+  title: "Drinking Games to Get to Know People | Social Games",
   description: "Drinking games that help you learn about people! Perfect for new groups, first dates, and making connections.",
   keywords: ["drinking games to get to know people", "get to know you drinking games", "social drinking games", "drinking games learn about friends", "conversation drinking games"],
   openGraph: { title: "Get to Know People Games", description: "Make connections!", type: "article", url: "https://sipwiki.app/guides/drinking-games-to-get-to-know-people" },

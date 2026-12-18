@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Love Is Blind Drinking Game Rules 2025: Pod Drama Edition",
+  title: "Love Is Blind Drinking Game Rules: Pod Drama Edition",
   description: "Complete Love Is Blind drinking game rules! Drink every time someone says 'my person', there's pod drama, or the gold goblets appear.",
   keywords: [
     "Love Is Blind drinking game",

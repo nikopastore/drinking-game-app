@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Flip Cup Rules: How to Play, Setup & Team Strategies (2024 Guide)",
+  title: "Flip Cup Rules: How to Play, Setup & Team Strategies",
   description: "Official Flip Cup rules explained! Learn the setup, drinking technique, cup flipping method, and winning strategies. Perfect for parties of 6-20+ people.",
   keywords: ["flip cup rules", "how to play flip cup", "flip cup drinking game", "flip cup setup", "flip cup teams", "relay drinking game", "flip cup strategy", "flip cup tournament"],
   openGraph: { title: "Flip Cup Rules: Complete Guide", description: "Master Flip Cup with official rules, setup guides, and pro strategies.", type: "article", url: "https://sipwiki.app/guides/flip-cup-rules" },

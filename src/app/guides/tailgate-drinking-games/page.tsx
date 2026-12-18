@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Tailgate Drinking Games (2024) | Football Pregame Games",
+  title: "Best Tailgate Drinking Games | Football Pregame Games",
   description: "Best drinking games for tailgating before the big game! Cornhole, Flip Cup, and more outdoor games perfect for parking lots.",
   keywords: ["tailgate drinking games", "tailgating games", "football drinking games", "pregame drinking games", "parking lot games"],
   openGraph: { title: "Best Tailgate Drinking Games", description: "Pregame like a champion.", type: "article", url: "https://sipwiki.app/guides/tailgate-drinking-games" },

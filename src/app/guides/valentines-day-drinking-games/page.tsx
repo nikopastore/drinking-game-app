@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Valentine's Day Drinking Games (2024) | Couples & Singles Games",
+  title: "Valentine's Day Drinking Games | Couples & Singles Games",
   description: "Valentine's Day drinking games for couples AND singles! Romantic games for date night or anti-Valentine's parties.",
   keywords: ["valentines day drinking games", "valentine drinking games", "couples drinking games valentines", "anti valentines drinking games", "romantic drinking games"],
   openGraph: { title: "Valentine's Day Drinking Games", description: "Love & drinks!", type: "article", url: "https://sipwiki.app/guides/valentines-day-drinking-games" },

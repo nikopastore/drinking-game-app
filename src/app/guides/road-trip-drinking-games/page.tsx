@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Road Trip Drinking Games (2024) | Car & Travel Games",
+  title: "Road Trip Drinking Games | Car & Travel Games",
   description: "Drinking games for road trips and travel! Games for passengers, rest stops, and destinations. Complete rules for car-safe games. Driver stays sober!",
   keywords: ["road trip drinking games", "car drinking games", "travel drinking games", "passenger drinking games", "road trip games adults"],
   openGraph: { title: "Road Trip Drinking Games", description: "Passengers only!", type: "article", url: "https://sipwiki.app/guides/road-trip-drinking-games" },

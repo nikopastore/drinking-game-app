@@ -265,7 +265,7 @@ export default function TeamGamesPage() {
         <li><Link href="/guides/drinking-games-for-parties" className="text-neon-pink hover:underline">Drinking Games for Parties</Link></li>
         <li><Link href="/guides/college-drinking-games" className="text-neon-pink hover:underline">College Drinking Games</Link></li>
         <li><Link href="/guides/classic-drinking-games" className="text-neon-pink hover:underline">Classic Drinking Games</Link></li>
-        <li><Link href="/guides/large-group-drinking-games" className="text-neon-pink hover:underline">Large Group Drinking Games</Link></li>
+        <li><Link href="/guides/drinking-games-for-large-groups" className="text-neon-pink hover:underline">Large Group Drinking Games</Link></li>
       </ul>
     </GuideLayout>
   );

@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Drinking Games for 9 People (2025) | Odd Group Party Games",
+  title: "Best Drinking Games for 9 People | Odd Group Party Games",
   description: "The best drinking games for exactly 9 people. Perfect for odd-numbered groups with games that don't need even teams. Circle games, free-for-alls, and 5v4 setups!",
   keywords: [
     "drinking games for 9 people",

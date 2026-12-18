@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Intense Drinking Games (2024) | Hardcore Party Games",
+  title: "Intense Drinking Games | Hardcore Party Games",
   description: "The most intense drinking games for hardcore party nights! High stakes, fast drinking, maximum chaos games.",
   keywords: ["intense drinking games", "hardcore drinking games", "extreme drinking games", "hard drinking games", "crazy drinking games"],
   openGraph: { title: "Intense Drinking Games", description: "Maximum intensity!", type: "article", url: "https://sipwiki.app/guides/intense-drinking-games" },

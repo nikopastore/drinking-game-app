@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "25 Best Drinking Games for Parties (2024) | House Party Games",
+  title: "25 Best Drinking Games for Parties | House Party Games",
   description: "The ultimate party drinking games list! From classics like Beer Pong to hidden gems. Complete guide with games for any group size, energy level, and party vibe.",
   keywords: ["drinking games for parties", "party drinking games", "house party games", "best party games", "drinking games for groups", "party game ideas", "large group drinking games"],
   openGraph: { title: "25 Best Party Drinking Games", description: "Games that make every party legendary.", type: "article", url: "https://sipwiki.app/guides/drinking-games-for-parties" },

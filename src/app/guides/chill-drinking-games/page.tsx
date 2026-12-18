@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Chill Drinking Games (2024) | Relaxed Party Games",
+  title: "Chill Drinking Games | Relaxed Party Games",
   description: "Chill drinking games for relaxed nights! No stress, no competition, just good vibes and casual drinking with friends.",
   keywords: ["chill drinking games", "relaxed drinking games", "casual drinking games", "laid back drinking games", "easy going drinking games"],
   openGraph: { title: "Chill Drinking Games", description: "Good vibes only!", type: "article", url: "https://sipwiki.app/guides/chill-drinking-games" },

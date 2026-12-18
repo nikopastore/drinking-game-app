@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drunk Jenga Rules & Block Ideas: 50+ Best Challenges (2024)",
+  title: "Drunk Jenga Rules & Block Ideas: 50+ Best Challenges",
   description: "Complete Drunk Jenga rules and 50+ block ideas! Learn how to set up, write challenges, and play this classic party game. Includes printable rule ideas.",
   keywords: ["drunk jenga rules", "drunk jenga ideas", "drunk jenga blocks", "jenga drinking game", "tipsy tower", "drunk jenga challenges", "jenga block ideas"],
   openGraph: { title: "Drunk Jenga Rules & Block Ideas", description: "Everything you need for Drunk Jenga.", type: "article", url: "https://sipwiki.app/guides/drunk-jenga-rules" },

@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Truth or Drink Rules: Question Drinking Game (2025 Guide)",
+  title: "Truth or Drink Rules: Question Drinking Game",
   description: "Truth or Drink rules explained! Answer the question honestly OR take a drink to skip it. Best questions from mild to wild. Complete guide with tips.",
   keywords: [
     "truth or drink rules",

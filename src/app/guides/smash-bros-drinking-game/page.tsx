@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Super Smash Bros Drinking Game Rules 2025: KO Edition",
+  title: "Super Smash Bros Drinking Game Rules: KO Edition",
   description: "Complete Super Smash Bros drinking game rules! Drink on KOs, SDs, and more. Perfect for Smash Ultimate parties and tournaments.",
   keywords: [
     "Smash Bros drinking game",

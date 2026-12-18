@@ -4,11 +4,11 @@ import { QuickAnswer, ComparisonTable } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Kings Cup vs Ride the Bus: Which Card Game to Play? (2024)",
+  title: "Kings Cup vs Ride the Bus: Which Card Game to Play?",
   description: "Kings Cup vs Ride the Bus comparison! Both are classic card drinking games but completely different experiences. Rules, difficulty, drinking pace compared.",
   keywords: ["kings cup vs ride the bus", "ride the bus vs kings cup", "difference between kings cup and ride the bus"],
-  openGraph: { title: "Kings Cup vs Ride the Bus Comparison", type: "article", url: "https://sipwiki.app/guides/kings-cup-vs-ride-the-bus" },
-  alternates: { canonical: "https://sipwiki.app/guides/kings-cup-vs-ride-the-bus" },
+  openGraph: { title: "Kings Cup vs Ride the Bus Comparison", type: "article", url: "https://sipwiki.app/guides/kings-cup-vs-ride-the-bus-comparison" },
+  alternates: { canonical: "https://sipwiki.app/guides/kings-cup-vs-ride-the-bus-comparison" },
 };
 
 export default function KingsCupVsRideTheBusPage() {

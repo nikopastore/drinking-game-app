@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "15 Best Drinking Games for Large Groups (10+ People) | Party Games 2024",
+  title: "15 Best Drinking Games for Large Groups (10+ People) | Party Games",
   description: "The ultimate list of drinking games for large groups and big parties. Team games, elimination games, and activities that keep 10-30+ people entertained. Perfect for house parties!",
   keywords: [
     "drinking games for large groups",

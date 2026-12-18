@@ -335,7 +335,7 @@ export default function DormDrinkingGamesPage() {
         <li><Link href="/guides/apartment-drinking-games" className="text-neon-pink hover:underline">Apartment Drinking Games</Link></li>
         <li><Link href="/guides/college-drinking-games" className="text-neon-pink hover:underline">College Drinking Games</Link></li>
         <li><Link href="/guides/drinking-games-for-small-groups" className="text-neon-pink hover:underline">Drinking Games for Small Groups</Link></li>
-        <li><Link href="/guides/drinking-games-for-two-people" className="text-neon-pink hover:underline">Drinking Games for Two People</Link></li>
+        <li><Link href="/guides/drinking-games-for-2" className="text-neon-pink hover:underline">Drinking Games for Two People</Link></li>
       </ul>
     </GuideLayout>
   );

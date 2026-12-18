@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "20 Best Summer Drinking Games (2024) | Beach & Outdoor Party Games",
+  title: "20 Best Summer Drinking Games | Beach & Outdoor Party Games",
   description: "Summer drinking games for outdoors! Beach games, pool party games, backyard BBQ games, and warm weather party ideas. Perfect for summer 2024!",
   keywords: ["summer drinking games", "beach drinking games", "pool party games", "outdoor drinking games summer", "backyard drinking games"],
   openGraph: { title: "20 Best Summer Drinking Games", type: "article", url: "https://sipwiki.app/guides/summer-drinking-games" },

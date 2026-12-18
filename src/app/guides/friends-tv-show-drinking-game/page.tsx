@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Friends Drinking Game (2024) | TV Show Drinking Rules",
+  title: "Friends Drinking Game | TV Show Drinking Rules",
   description: "The ultimate Friends drinking game! Drink every time Ross says 'we were on a break,' Monica cleans obsessively, or Joey says 'how you doin'?' Complete rules inside.",
   keywords: ["friends drinking game", "friends tv show drinking game", "friends drinking game rules", "watch friends drinking game", "friends episode drinking game"],
   openGraph: { title: "Friends Drinking Game - Complete Rules", description: "Could this BE any more fun?", type: "article", url: "https://sipwiki.app/guides/friends-tv-show-drinking-game" },

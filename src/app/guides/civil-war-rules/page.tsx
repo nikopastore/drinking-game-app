@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Civil War Beer Pong Rules: Chaotic Team Game (2024 Guide)",
+  title: "Civil War Beer Pong Rules: Chaotic Team Game",
   description: "Civil War drinking game rules! Learn this fast-paced, no-turns beer pong variant. 3v3 chaos with everyone shooting at once. Setup, rules, and strategies.",
   keywords: ["civil war rules", "civil war drinking game", "civil war beer pong", "3v3 beer pong", "team drinking games", "chaotic beer pong"],
   openGraph: { title: "Civil War Beer Pong Rules", description: "The most chaotic beer pong variant.", type: "article", url: "https://sipwiki.app/guides/civil-war-rules" },

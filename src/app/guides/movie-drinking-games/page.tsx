@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Movie Drinking Games (2024) | Watch & Drink Rules",
+  title: "Movie Drinking Games | Watch & Drink Rules",
   description: "The best movie drinking games! Rules for popular movies and how to create your own. Perfect for movie nights.",
   keywords: ["movie drinking games", "film drinking games", "drinking games for movies", "watch and drink", "movie night drinking games"],
   openGraph: { title: "Movie Drinking Games", description: "Watch and sip!", type: "article", url: "https://sipwiki.app/guides/movie-drinking-games" },

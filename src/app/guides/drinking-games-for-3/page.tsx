@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "15 Best Drinking Games for 3 People (2025) | Trio Party Games",
+  title: "15 Best Drinking Games for 3 People | Trio Party Games",
   description: "The ultimate list of drinking games for exactly 3 people. Perfect for trios, threesomes of friends, or when someone bailed. Card games, no-prop games, and competitive options!",
   keywords: [
     "drinking games for 3",

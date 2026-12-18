@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "15 Best House Party Drinking Games | Indoor Party Games for 2024",
+  title: "15 Best House Party Drinking Games | Indoor Party Games",
   description: "The best drinking games for house parties! Games that work in living rooms, basements, and backyards. Complete party planning guide with room-by-room setups.",
   keywords: ["house party drinking games", "home party games", "indoor drinking games", "living room drinking games", "basement party games", "party games at home"],
   openGraph: { title: "15 Best House Party Drinking Games", description: "Party at home!", type: "article", url: "https://sipwiki.app/guides/house-party-drinking-games" },
@@ -299,7 +299,7 @@ export default function HousePartyGamesPage() {
         <li><Link href="/guides/drinking-games-for-parties" className="text-neon-pink hover:underline">Drinking Games for Parties</Link></li>
         <li><Link href="/guides/backyard-drinking-games" className="text-neon-pink hover:underline">Backyard Drinking Games</Link></li>
         <li><Link href="/guides/apartment-drinking-games" className="text-neon-pink hover:underline">Apartment Drinking Games</Link></li>
-        <li><Link href="/guides/large-group-drinking-games" className="text-neon-pink hover:underline">Large Group Drinking Games</Link></li>
+        <li><Link href="/guides/drinking-games-for-large-groups" className="text-neon-pink hover:underline">Large Group Drinking Games</Link></li>
       </ul>
     </GuideLayout>
   );

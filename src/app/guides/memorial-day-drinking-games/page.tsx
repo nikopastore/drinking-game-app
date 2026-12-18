@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Memorial Day Drinking Games: Summer Kickoff Party (2025)",
+  title: "Memorial Day Drinking Games: Summer Kickoff Party",
   description: "Memorial Day drinking games for the first big BBQ of summer! Backyard games, pool party kickoff, and patriotic celebrations. Start summer right.",
   keywords: [
     "memorial day drinking games",

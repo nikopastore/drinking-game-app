@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "World Series Drinking Games: MLB Playoff Watch Party (2025)",
+  title: "World Series Drinking Games: MLB Playoff Watch Party",
   description: "World Series drinking games for baseball fans! Game action rules, inning-by-inning drinking, pitcher changes, and more. Make the Fall Classic even better.",
   keywords: [
     "world series drinking games",
