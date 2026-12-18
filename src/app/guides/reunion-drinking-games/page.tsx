@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Reunion Drinking Games (2024) | Class & Family Reunion Games",
+  title: "Reunion Drinking Games | Class & Family Reunion Games",
   description: "Drinking games for reunions! Perfect for class reunions, family gatherings, and reconnecting with old friends.",
   keywords: ["reunion drinking games", "class reunion drinking games", "family reunion games adults", "high school reunion games", "reunion party games"],
   openGraph: { title: "Reunion Drinking Games", description: "Reconnect and drink!", type: "article", url: "https://sipwiki.app/guides/reunion-drinking-games" },

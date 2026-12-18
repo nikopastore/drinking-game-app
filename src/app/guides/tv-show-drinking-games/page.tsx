@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "TV Show Drinking Games (2024) | Binge-Watching Games",
+  title: "TV Show Drinking Games | Binge-Watching Games",
   description: "Drinking games for TV shows! Rules for popular series and how to create games for any show. Perfect for binge-watching.",
   keywords: ["tv show drinking games", "tv drinking games", "binge watching drinking games", "series drinking games", "netflix drinking games"],
   openGraph: { title: "TV Show Drinking Games", description: "Binge and sip!", type: "article", url: "https://sipwiki.app/guides/tv-show-drinking-games" },

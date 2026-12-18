@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Super Bowl Drinking Games (2024) | Football Watching Games",
+  title: "Super Bowl Drinking Games | Football Watching Games",
   description: "Make the Super Bowl even more exciting with these drinking games! Complete guide with game action rules, commercial games, halftime activities, and party tips for the big game.",
   keywords: ["super bowl drinking games", "football drinking games", "super bowl party games", "nfl drinking games", "watching football drinking game", "big game drinking games"],
   openGraph: { title: "Super Bowl Drinking Games", description: "Game day, drink day!", type: "article", url: "https://sipwiki.app/guides/super-bowl-drinking-games" },

@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "7-11-Doubles Rules: The Racing Dice Drinking Game (2025 Guide)",
+  title: "7-11-Doubles Rules: The Racing Dice Drinking Game",
   description: "7-11-Doubles drinking game rules! The intense dice race where you chug while someone tries to roll 7, 11, or doubles. Complete rules, strategies, and tips.",
   keywords: [
     "7-11 doubles rules",

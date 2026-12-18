@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Sports Drinking Games (2024) | Games for Watching Sports",
+  title: "Sports Drinking Games | Games for Watching Sports",
   description: "Drinking games for watching sports! Rules for football, basketball, baseball, and more. Make game day even better.",
   keywords: ["sports drinking games", "football drinking game", "basketball drinking game", "watching sports drinking game", "game day drinking games"],
   openGraph: { title: "Sports Drinking Games", description: "Game day ready!", type: "article", url: "https://sipwiki.app/guides/sports-drinking-games" },

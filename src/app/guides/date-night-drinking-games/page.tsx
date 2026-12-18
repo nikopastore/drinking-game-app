@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Date Night Drinking Games (2024) | Couples Games for Two",
+  title: "Date Night Drinking Games | Couples Games for Two",
   description: "Fun drinking games for date night! Perfect for couples wanting to spice up an evening at home with flirty, romantic games.",
   keywords: ["date night drinking games", "couples drinking games", "romantic drinking games", "drinking games for two", "date night games"],
   openGraph: { title: "Date Night Drinking Games", description: "Couples game night!", type: "article", url: "https://sipwiki.app/guides/date-night-drinking-games" },

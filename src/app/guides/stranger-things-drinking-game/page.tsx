@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Stranger Things Drinking Game Rules 2025: Upside Down Edition",
+  title: "Stranger Things Drinking Game Rules: Upside Down Edition",
   description: "Complete Stranger Things drinking game rules! Drink every time Eleven uses her powers, someone says 'Upside Down', or 80s nostalgia appears.",
   keywords: [
     "Stranger Things drinking game",

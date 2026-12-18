@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "10 Best Dice Drinking Games (2025) | Games with Dice",
+  title: "10 Best Dice Drinking Games | Games with Dice",
   description: "The best drinking games that use dice! From Three Man to 7-11 Doubles, complete rules for every dice game classic. Easy to learn, fun to play.",
   keywords: [
     "dice drinking games",

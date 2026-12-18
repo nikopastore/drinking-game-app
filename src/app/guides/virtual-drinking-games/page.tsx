@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Virtual Drinking Games (2024) | Online & Zoom Party Games",
+  title: "Virtual Drinking Games | Online & Zoom Party Games",
   description: "Best drinking games for video calls! Complete guide for Zoom parties, Discord hangouts, and long-distance friend groups with platform-specific tips.",
   keywords: ["virtual drinking games", "zoom drinking games", "online drinking games", "video call drinking games", "remote drinking games", "discord drinking games"],
   openGraph: { title: "Virtual Drinking Games", description: "Cheers through the screen!", type: "article", url: "https://sipwiki.app/guides/virtual-drinking-games" },

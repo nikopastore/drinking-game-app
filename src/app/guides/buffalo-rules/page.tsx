@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Buffalo Drinking Game Rules: The All-Night Hand Rule (2025 Guide)",
+  title: "Buffalo Drinking Game Rules: The All-Night Hand Rule",
   description: "Buffalo drinking game rules explained! The simple but brutal rule: drink with your non-dominant hand only. Get caught? Finish your drink. Complete rules and tips.",
   keywords: [
     "buffalo rules",

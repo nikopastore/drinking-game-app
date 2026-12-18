@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Bachelor Party Drinking Games (2024) | Stag Do Games",
+  title: "Best Bachelor Party Drinking Games | Stag Do Games",
   description: "Epic drinking games for bachelor parties! Games to roast the groom, compete with the crew, and create legendary stories. Complete guide with groom-focused games and group activities.",
   keywords: ["bachelor party drinking games", "stag do games", "bachelor party games", "groom drinking games", "guys night drinking games", "stag party games"],
   openGraph: { title: "Bachelor Party Drinking Games", description: "Send him off in style.", type: "article", url: "https://sipwiki.app/guides/bachelor-party-drinking-games" },

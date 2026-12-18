@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Game of Thrones Drinking Game (2024) | Complete Rules by Season",
+  title: "Game of Thrones Drinking Game | Complete Rules by Season",
   description: "The ultimate Game of Thrones drinking game! Drink for deaths, nudity, 'Winter is Coming,' and dragon appearances. Season-specific rules included.",
   keywords: ["game of thrones drinking game", "got drinking game", "game of thrones drinking rules", "watch game of thrones drinking", "thrones drinking game"],
   openGraph: { title: "Game of Thrones Drinking Game", description: "Drink or die!", type: "article", url: "https://sipwiki.app/guides/game-of-thrones-drinking-game" },

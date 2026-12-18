@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Truth or Drink vs Drink or Dare: Question Game Comparison (2025)",
+  title: "Truth or Drink vs Drink or Dare: Question Game Comparison",
   description: "Truth or Drink vs Drink or Dare - compare these confession drinking games. Learn the differences and which is better for your party.",
   keywords: [
     "truth or drink vs drink or dare",

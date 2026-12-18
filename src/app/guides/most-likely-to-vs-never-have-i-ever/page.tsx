@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Most Likely To vs Never Have I Ever: Social Game Comparison (2025)",
+  title: "Most Likely To vs Never Have I Ever: Social Game Comparison",
   description: "Most Likely To vs Never Have I Ever - compare these popular social drinking games. Learn the differences and when to play each party game.",
   keywords: [
     "most likely to vs never have i ever",

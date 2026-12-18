@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Edward 40 Hands vs Wizard Staff: Endurance Game Comparison (2025)",
+  title: "Edward 40 Hands vs Wizard Staff: Endurance Game Comparison",
   description: "Edward 40 Hands vs Wizard Staff - two legendary endurance drinking challenges compared. Learn which marathon game is right for your party.",
   keywords: [
     "edward 40 hands vs wizard staff",

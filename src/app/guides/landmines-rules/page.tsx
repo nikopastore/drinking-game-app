@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Landmines Drinking Game Rules: Coin Spin Challenge (2025 Guide)",
+  title: "Landmines Drinking Game Rules: Coin Spin Challenge",
   description: "Landmines drinking game rules! Spin a coin, drink, and catch it before it stops. Empty cans become obstacles that make the game harder. Full rules and tips.",
   keywords: [
     "landmines rules",

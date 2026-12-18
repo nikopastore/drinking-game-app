@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Roxanne Drinking Game Rules (2024) | The Police Song Game",
+  title: "Roxanne Drinking Game Rules | The Police Song Game",
   description: "Roxanne drinking game rules! Split into teams - one drinks on 'Roxanne', the other on 'Red Light'. A party classic!",
   keywords: ["roxanne drinking game", "roxanne rules", "the police drinking game", "roxanne red light game", "roxanne song drinking game"],
   openGraph: { title: "Roxanne Drinking Game", description: "Roxanne! Red Light!", type: "article", url: "https://sipwiki.app/guides/roxanne-drinking-game-rules" },

@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Beer Pong vs Civil War: Which Game Should You Play? (2025)",
+  title: "Beer Pong vs Civil War: Which Game Should You Play?",
   description: "Beer Pong vs Civil War - complete comparison of these team drinking games. Learn the key differences, when to play each, and which is better for your party.",
   keywords: [
     "beer pong vs civil war",

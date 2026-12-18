@@ -1,14 +1,12 @@
 import { Metadata } from "next";
-import { Header } from "@/components/Header";
-import { Sidebar } from "@/components/Sidebar";
-import { MobileNav } from "@/components/MobileNav";
+import {CocktailShell} from "@/components/cocktails/CocktailShell";
 import { QuickAnswer, ComparisonTable } from "@/components/seo";
 import Link from "next/link";
 import { generateArticleSchema } from "@/lib/schema";
-import { EmailCapture } from "@/components/EmailCapture";
+
 
 export const metadata: Metadata = {
-  title: "Best Cocktails Guide: Classic & Modern Recipes (2025)",
+  title: "Best Cocktails Guide: Classic & Modern Recipes",
   description: "Complete guide to cocktails: 50+ classic and modern recipes, bartending tips, ingredient guides, and mixing techniques. From Margaritas to Old Fashioneds, master them all.",
   keywords: [
     "cocktail recipes",
@@ -51,14 +49,10 @@ export default function CocktailsGuidePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
 
-      <div className="min-h-screen bg-dark-900">
-        <Header />
-        <Sidebar />
-
-        <main className="max-w-5xl mx-auto px-4 py-8 pb-24 md:pb-8">
+      <CocktailShell><div className="max-w-5xl mx-auto px-4 py-8 pb-24 md:pb-8">
           <div className="mb-8">
             <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">
-              Complete Guide to Cocktails: Master 50+ Classic & Modern Recipes
+              Cocktail techniques and recipes
             </h1>
             <p className="text-gray-400 text-lg">
               From Margaritas to Old Fashioneds, learn how to make every cocktail perfectly. Professional bartending techniques, ingredient guides, and expert tips for beginners and pros.
@@ -66,8 +60,8 @@ export default function CocktailsGuidePage() {
           </div>
 
           <QuickAnswer
-            question="What are the most popular cocktails?"
-            answer="The most popular cocktails worldwide are: Margarita (tequila, lime, triple sec), Old Fashioned (whiskey, bitters, sugar), Mojito (rum, mint, lime), Martini (gin/vodka, vermouth), and Cosmopolitan (vodka, cranberry, lime). These classics have stood the test of time due to perfect flavor balance and versatility. Margarita tops the list as the #1 ordered cocktail globally, followed by Old Fashioned which has seen a massive resurgence since 2015."
+            question="Which cocktail technique should I learn first?"
+answer="Start with a highball built directly in the glass. Next, stir a Negroni to practice chilling and dilution. Shake a Daiquiri to learn how citrus, syrup and rum balance each other. Add sparkling mixers after shaking."
             tips={[
               "Start with classic cocktails before experimenting",
               "Fresh ingredients make the biggest difference",
@@ -80,7 +74,11 @@ export default function CocktailsGuidePage() {
 
 
           <div className="prose prose-invert max-w-none mt-12">
-            <h2>What Are Cocktails?</h2>
+            <h2>Practice by technique</h2><ul>
+<li>Build in the glass — <Link href="/cocktails/gin-and-tonic">Gin and Tonic</Link> or <Link href="/cocktails/moscow-mule">Moscow Mule</Link></li>
+<li>Stir over ice — <Link href="/cocktails/negroni">Negroni</Link> or <Link href="/cocktails/old-fashioned">Old Fashioned</Link></li>
+<li>Shake with citrus — <Link href="/cocktails/daiquiri">Daiquiri</Link> or <Link href="/cocktails/margarita">Margarita</Link></li>
+<li>Work with fresh mint — <Link href="/cocktails/mojito">Mojito</Link> or <Link href="/cocktails/virgin-mojito">Virgin Mojito</Link></li></ul><h2>What Are Cocktails?</h2>
             <p>
               A cocktail is a mixed alcoholic drink combining spirits with other ingredients like fruit juices, syrups, bitters, herbs, or carbonated beverages. The term "cocktail" originated in the early 1800s America and has evolved into a sophisticated art form practiced by bartenders worldwide.
             </p>
@@ -497,7 +495,7 @@ export default function CocktailsGuidePage() {
             </p>
           </div>
 
-          <EmailCapture source="guide" />
+
 
           <div className="mt-12 p-6 bg-gradient-to-br from-neon-pink/10 to-neon-blue/10 rounded-xl border border-neon-pink/30">
             <h3 className="text-xl font-bold text-white mb-3">More Cocktail Resources</h3>
@@ -525,10 +523,7 @@ export default function CocktailsGuidePage() {
               </Link>
             </div>
           </div>
-        </main>
-
-        <MobileNav />
-      </div>
+        </div></CocktailShell>
     </>
   );
 }

@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Cinco de Mayo Drinking Games: Fiesta Party Ideas (2025)",
+  title: "Cinco de Mayo Drinking Games: Fiesta Party Ideas",
   description: "Cinco de Mayo drinking games for your fiesta! Tequila games, Mexican-themed challenges, and margarita madness. Make your celebration unforgettable.",
   keywords: [
     "cinco de mayo drinking games",

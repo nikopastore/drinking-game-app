@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Spring Break Drinking Games: Beach & Pool Party (2025)",
+  title: "Spring Break Drinking Games: Beach & Pool Party",
   description: "Spring break drinking games for beach, pool, and hotel parties! Pool games, beach challenges, and vacation classics. Make your break unforgettable.",
   keywords: [
     "spring break drinking games",

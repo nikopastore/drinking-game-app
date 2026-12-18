@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Across the Bridge Drinking Game Rules (2024) | Card Bridge Game",
+  title: "Across the Bridge Drinking Game Rules | Card Bridge Game",
   description: "Learn Across the Bridge drinking game rules! Cross a bridge of cards - flip face cards and drink, make it across to win.",
   keywords: ["across the bridge drinking game", "bridge drinking game rules", "card bridge game", "cross the bridge drinking", "bridge card drinking game"],
   openGraph: { title: "Across the Bridge Rules", description: "Cross if you dare!", type: "article", url: "https://sipwiki.app/guides/across-the-bridge-rules" },

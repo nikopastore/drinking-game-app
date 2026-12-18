@@ -4,8 +4,8 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Kings Cup Rules: Complete Card Meanings & How to Play",
-  description: "Official Kings Cup rules with all card meanings explained. Learn the waterfall, make a rule, question master & more. Free printable rules + popular variations.",
+  title: "Kings Cup Card Meanings, Ace to King and House Rules",
+  description: "Look up each card from Ace through King, choose a rule for the Jack and Queen, and agree on how the fourth King ends your game.",
   keywords: [
     "kings cup rules",
     "kings cup card meanings",

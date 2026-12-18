@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Solo Drinking Games: Best Games to Play Alone (2025)",
+  title: "Solo Drinking Games: Best Games to Play Alone",
   description: "The best drinking games you can play by yourself. Movie drinking games, video game rules, solo card games, and more. Perfect for a night in.",
   keywords: [
     "solo drinking games",

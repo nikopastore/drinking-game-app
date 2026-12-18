@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Drinking Games for 16-20 People (2025) | Huge Party Games",
+  title: "Best Drinking Games for 16-20 People | Huge Party Games",
   description: "The best drinking games for big groups of 16-20 people. Multi-station setups, Beer Olympics, tournaments, and mass participation games!",
   keywords: [
     "drinking games for 16 people",

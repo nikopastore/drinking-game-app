@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Never Have I Ever Rules: Classic Confession Drinking Game (2025)",
+  title: "Never Have I Ever Rules: Classic Confession Drinking Game",
   description: "Never Have I Ever drinking game rules! The classic confession game where you drink if you've done it. Best questions, variations, and tips for a great game.",
   keywords: [
     "never have i ever rules",

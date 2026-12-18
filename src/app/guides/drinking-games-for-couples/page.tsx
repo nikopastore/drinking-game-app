@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "15 Best Drinking Games for Couples (2024) | Date Night Games",
+  title: "15 Best Drinking Games for Couples | Date Night Games",
   description: "Romantic drinking games for couples! From deep conversations to flirty challenges. Perfect for date nights, anniversaries, and cozy nights in. Includes spicy games and getting-to-know-you options.",
   keywords: ["drinking games for couples", "couple drinking games", "date night drinking games", "romantic drinking games", "2 player drinking games", "couples game night", "flirty drinking games"],
   openGraph: { title: "15 Best Drinking Games for Couples", description: "Make date night unforgettable with these couple games.", type: "article", url: "https://sipwiki.app/guides/drinking-games-for-couples" },

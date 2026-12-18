@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Games for Roommates (2024) | Apartment Games",
+  title: "Drinking Games for Roommates | Apartment Games",
   description: "Best drinking games for roommates! Perfect for staying in, pre-gaming, or just a random Tuesday night with your housemates.",
   keywords: ["drinking games for roommates", "roommate drinking games", "housemate drinking games", "apartment drinking games roommates", "living together drinking games"],
   openGraph: { title: "Roommate Drinking Games", description: "Home is where the drinks are!", type: "article", url: "https://sipwiki.app/guides/drinking-games-for-roommates" },

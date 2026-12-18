@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drunk Jenga vs Kings Cup: Which Drinking Game is Better? (2025)",
+  title: "Drunk Jenga vs Kings Cup: Which Drinking Game is Better?",
   description: "Drunk Jenga vs Kings Cup comparison guide. Compare these two classic drinking games and learn which one is right for your party.",
   keywords: [
     "Drunk Jenga vs Kings Cup",

@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Medusa vs Buffalo: Ongoing Rule Drinking Games Compared (2025)",
+  title: "Medusa vs Buffalo: Ongoing Rule Drinking Games Compared",
   description: "Medusa vs Buffalo - compare these unique drinking games with persistent rules. Learn the differences and when to play each game.",
   keywords: [
     "medusa vs buffalo",

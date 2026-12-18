@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Easter Drinking Games: Adult Egg Hunt Party (2025)",
+  title: "Easter Drinking Games: Adult Egg Hunt Party",
   description: "Easter drinking games for adults! Boozy egg hunts, bunny-themed games, and brunch drinking ideas. Make Easter Sunday fun for grown-ups.",
   keywords: [
     "easter drinking games",

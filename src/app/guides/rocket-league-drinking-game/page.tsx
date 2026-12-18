@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Rocket League Drinking Game Rules 2025: Nice Shot Edition",
+  title: "Rocket League Drinking Game Rules: Nice Shot Edition",
   description: "Complete Rocket League drinking game rules! Drink on goals, own goals, and savage quick chats. Perfect for 1v1, 2v2, and 3v3 matches.",
   keywords: [
     "Rocket League drinking game",

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Wine Drinking Games (2024) | Games for Wine Nights",
+  title: "Wine Drinking Games | Games for Wine Nights",
   description: "Classy drinking games for wine lovers! Perfect for wine nights, girls' nights, and sophisticated gatherings. Sip in style.",
   keywords: ["wine drinking games", "wine night games", "wine party games", "drinking games with wine", "girls night drinking games"],
   openGraph: { title: "Wine Drinking Games", description: "Classy sipping games.", type: "article", url: "https://sipwiki.app/guides/wine-drinking-games" },

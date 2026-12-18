@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Medusa Drinking Game Rules: Eye Contact Game (2025 Guide)",
+  title: "Medusa Drinking Game Rules: Eye Contact Game",
   description: "Medusa drinking game rules! Look down, look up, lock eyes with someone = both drink! The simple, hilarious party game. Complete rules and variations.",
   keywords: [
     "medusa rules",

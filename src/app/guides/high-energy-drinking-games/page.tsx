@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "High Energy Drinking Games (2024) | Active Party Games",
+  title: "High Energy Drinking Games | Active Party Games",
   description: "High energy drinking games that get everyone moving! Perfect for when the party needs a boost of excitement and activity.",
   keywords: ["high energy drinking games", "active drinking games", "energetic drinking games", "hype drinking games", "party energy games"],
   openGraph: { title: "High Energy Drinking Games", description: "Bring the energy!", type: "article", url: "https://sipwiki.app/guides/high-energy-drinking-games" },

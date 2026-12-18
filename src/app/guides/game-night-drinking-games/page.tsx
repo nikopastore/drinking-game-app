@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Game Night Drinking Games (2024) | Board Games + Drinks",
+  title: "Game Night Drinking Games | Board Games + Drinks",
   description: "Turn game night into drinking night! Add drinking rules to board games, card games, and video games for adult fun.",
   keywords: ["game night drinking games", "drinking board games", "adult game night", "drinking game night ideas", "board games with drinking"],
   openGraph: { title: "Game Night Drinking Games", description: "Level up game night!", type: "article", url: "https://sipwiki.app/guides/game-night-drinking-games" },

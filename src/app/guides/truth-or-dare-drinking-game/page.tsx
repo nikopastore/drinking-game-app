@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Truth or Dare Drinking Game (2024) | Rules & Best Dares",
+  title: "Truth or Dare Drinking Game | Rules & Best Dares",
   description: "How to play Truth or Dare as a drinking game! Rules, best questions, and dare ideas. Add drinks for extra fun.",
   keywords: ["truth or dare drinking game", "truth or dare rules", "truth or dare questions", "truth or dare dares", "adult truth or dare"],
   openGraph: { title: "Truth or Dare Drinking Game", description: "Classic with a twist!", type: "article", url: "https://sipwiki.app/guides/truth-or-dare-drinking-game" },

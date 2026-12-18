@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Kings Cup vs Ride the Bus: Which Card Game is Better? (2025)",
+  title: "Kings Cup vs Ride the Bus: Which Card Game is Better?",
   description: "Kings Cup vs Ride the Bus - which card drinking game should you play? Complete comparison of rules, group size, intensity, and when to play each game.",
   keywords: [
     "kings cup vs ride the bus",

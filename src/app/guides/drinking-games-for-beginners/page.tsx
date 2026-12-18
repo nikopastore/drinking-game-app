@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Easy Drinking Games for Beginners (2024) | Simple Rules, Big Fun",
+  title: "Easy Drinking Games for Beginners | Simple Rules, Big Fun",
   description: "New to drinking games? Start here! Simple games with easy rules that anyone can learn in seconds. Perfect for first-time players.",
   keywords: ["drinking games for beginners", "easy drinking games", "simple drinking games", "beginner drinking games", "drinking games simple rules"],
   openGraph: { title: "Drinking Games for Beginners", description: "Simple games anyone can play.", type: "article", url: "https://sipwiki.app/guides/drinking-games-for-beginners" },

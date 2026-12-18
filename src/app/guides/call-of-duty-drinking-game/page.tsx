@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Call of Duty Drinking Game Rules 2025: Warzone & Multiplayer",
+  title: "Call of Duty Drinking Game Rules: Warzone & Multiplayer",
   description: "Complete Call of Duty drinking game rules for Warzone, multiplayer, and Zombies! Drink on deaths, killstreaks, and rage quits.",
   keywords: [
     "Call of Duty drinking game",

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Games for Introverts (2024) | Low-Key Party Games",
+  title: "Drinking Games for Introverts | Low-Key Party Games",
   description: "Drinking games perfect for introverts! Games that don't require being the center of attention or excessive social performance.",
   keywords: ["drinking games for introverts", "quiet drinking games", "low key drinking games", "shy people drinking games", "introvert party games"],
   openGraph: { title: "Drinking Games for Introverts", description: "No spotlight needed!", type: "article", url: "https://sipwiki.app/guides/drinking-games-for-introverts" },

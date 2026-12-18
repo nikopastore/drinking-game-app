@@ -278,6 +278,33 @@ export function CocktailDetailClient({
           </section>
         </div>
       </article>
+      <nav className={s.chips} aria-label="Recipe collections">
+        <Link className={s.chip} href="/guides/cocktails">
+          Cocktail techniques
+        </Link>
+        {["gin", "rum", "vodka", "brandy", "whiskey", "tequila"].includes(
+          c.baseSpirit,
+        ) && (
+          <Link className={s.chip} href={"/cocktails/" + c.baseSpirit}>
+            {spiritLabel(c.baseSpirit)} recipes
+          </Link>
+        )}
+        {c.category === "mocktail" && (
+          <Link className={s.chip} href="/drinks/mocktails">
+            More zero-proof drinks
+          </Link>
+        )}
+        {batch && (
+          <Link className={s.chip} href="/drinks/punches">
+            Punch recipes
+          </Link>
+        )}
+        {c.category === "shooter" && (
+          <Link className={s.chip} href="/drinks/shots">
+            Shot recipes
+          </Link>
+        )}
+      </nav>
       {related.length > 0 && (
         <section className={s.section}>
           <div className={s.sectionHead}>

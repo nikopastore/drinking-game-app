@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Avalanche Drinking Game Rules (2024) | Dice Drinking Game",
+  title: "Avalanche Drinking Game Rules | Dice Drinking Game",
   description: "Complete Avalanche drinking game rules! A fast-paced dice game where the cup builds until someone has to drink it all. Full rules, variations, and strategy.",
   keywords: ["avalanche drinking game", "avalanche rules", "avalanche dice game", "dice drinking game", "avalanche drinking game rules", "cup dice game"],
   openGraph: { title: "Avalanche Drinking Game", description: "Roll or drink!", type: "article", url: "https://sipwiki.app/guides/avalanche-drinking-game-rules" },

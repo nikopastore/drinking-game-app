@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Pool Party Drinking Games (2024) | Swimming Pool Games",
+  title: "Pool Party Drinking Games | Swimming Pool Games",
   description: "Best drinking games for pool parties! Complete guide with in-pool games, poolside competitions, floating beer pong, and essential water safety tips.",
   keywords: ["pool party drinking games", "pool drinking games", "swimming pool drinking games", "poolside drinking games", "water drinking games", "pool beer pong"],
   openGraph: { title: "Pool Party Drinking Games", description: "Splash and sip!", type: "article", url: "https://sipwiki.app/guides/pool-party-drinking-games" },

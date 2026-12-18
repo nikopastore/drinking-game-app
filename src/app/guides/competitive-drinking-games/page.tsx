@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Competitive Drinking Games (2024) | Games for Rivals",
+  title: "Competitive Drinking Games | Games for Rivals",
   description: "Intense competitive drinking games for those who play to win! 1v1 battles and tournament-style games.",
   keywords: ["competitive drinking games", "1v1 drinking games", "tournament drinking games", "drinking game competition", "versus drinking games"],
   openGraph: { title: "Competitive Drinking Games", description: "Play to win!", type: "article", url: "https://sipwiki.app/guides/competitive-drinking-games" },

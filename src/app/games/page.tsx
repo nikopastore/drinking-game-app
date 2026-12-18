@@ -8,7 +8,13 @@ export const metadata: Metadata = {
   },
   title: "All Drinking Games - Complete Rules & How to Play",
   description:
-    "Browse 58 drinking games with complete rules. Card games, cup games, dice games, and no-prop favorites. Find the perfect party game tonight!",
+    "Filter 58 drinking games by players and supplies. Read setup, turn order and scoring for Beer Pong, King’s Cup, dice games and no-prop games.",
+  openGraph: {
+    type: "website",
+    url: "https://sipwiki.app/games",
+    title: "Drinking game rules by group size and supplies",
+    images: ["/tabletop/feature.webp"],
+  },
   keywords: [
     "drinking games",
     "drinking game rules",

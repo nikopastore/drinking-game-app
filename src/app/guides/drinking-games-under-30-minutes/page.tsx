@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Games Under 30 Minutes (2024) | Medium Length Games",
+  title: "Drinking Games Under 30 Minutes | Medium Length Games",
   description: "Drinking games that wrap up in 30 minutes or less! Perfect length for multiple games in one night without dragging on.",
   keywords: ["30 minute drinking games", "drinking games under 30 minutes", "medium length drinking games", "half hour drinking games", "timed drinking games"],
   openGraph: { title: "30 Minute Drinking Games", description: "Perfect pacing!", type: "article", url: "https://sipwiki.app/guides/drinking-games-under-30-minutes" },

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Drinking Games with Shots (2024) | Shot-Based Games",
+  title: "Best Drinking Games with Shots | Shot-Based Games",
   description: "Drinking games using shots instead of beer! Higher stakes, faster action. These games are perfect for shot-based parties.",
   keywords: ["drinking games with shots", "shot drinking games", "shot games", "liquor drinking games", "hard liquor games"],
   openGraph: { title: "Drinking Games with Shots", description: "Up the stakes!", type: "article", url: "https://sipwiki.app/guides/drinking-games-with-shots" },

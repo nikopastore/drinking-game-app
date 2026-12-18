@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Waterfall Drinking Game Rules (2024) | How to Play Waterfall",
+  title: "Waterfall Drinking Game Rules | How to Play Waterfall",
   description: "Complete Waterfall drinking game rules! Learn how to play this classic card game where everyone drinks in a cascading chain reaction.",
   keywords: ["waterfall drinking game", "waterfall rules", "how to play waterfall", "waterfall card game", "cascade drinking game"],
   openGraph: { title: "Waterfall Drinking Game Rules", description: "Master the cascade!", type: "article", url: "https://sipwiki.app/guides/waterfall-rules" },

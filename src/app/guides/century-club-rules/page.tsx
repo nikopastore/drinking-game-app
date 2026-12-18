@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Century Club Rules (2024) | 100 Shots of Beer Challenge",
+  title: "Century Club Rules | 100 Shots of Beer Challenge",
   description: "Century Club drinking game rules - take a shot of beer every minute for 100 minutes. The ultimate endurance drinking challenge!",
   keywords: ["century club", "century club rules", "100 shots of beer", "power hour 100", "century drinking game", "100 minute drinking game"],
   openGraph: { title: "Century Club Rules", description: "100 shots, 100 minutes!", type: "article", url: "https://sipwiki.app/guides/century-club-rules" },

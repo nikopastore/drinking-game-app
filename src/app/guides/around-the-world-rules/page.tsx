@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Around the World Drinking Game Rules: Card Guessing (2025 Guide)",
+  title: "Around the World Drinking Game Rules: Card Guessing",
   description: "Around the World drinking game rules! Four card guesses in a row: color, higher/lower, inside/outside, suit. Get all 4 right to give drinks. Complete guide.",
   keywords: [
     "around the world rules",

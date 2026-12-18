@@ -77,9 +77,7 @@ export const metadata: Metadata = {
     description:
       "Browse 58 drinking games with complete rules. Find the perfect party game tonight!",
   },
-  alternates: {
-    canonical: "https://sipwiki.app",
-  },
+
   verification: {
     google: "KC3FMAdS3TCHgFyNLYxcrvGnuk2NOyHOGmXZHEsfqz0",
   },
@@ -87,6 +85,7 @@ export const metadata: Metadata = {
     "mobile-web-app-capable": "yes",
   },
   robots: {
+    "max-image-preview": "large",
     index: true,
     follow: true,
   },

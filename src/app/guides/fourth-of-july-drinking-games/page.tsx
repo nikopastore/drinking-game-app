@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "4th of July Drinking Games (2024) | Independence Day Party",
+  title: "4th of July Drinking Games | Independence Day Party",
   description: "Best drinking games for July 4th! Complete guide with patriotic games, BBQ activities, firework drinking rules, and all-American party games.",
   keywords: ["4th of july drinking games", "fourth of july drinking games", "independence day drinking games", "july 4th party games", "patriotic drinking games", "fireworks drinking game"],
   openGraph: { title: "4th of July Drinking Games", description: "USA! USA! Drink!", type: "article", url: "https://sipwiki.app/guides/fourth-of-july-drinking-games" },

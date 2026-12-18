@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Chandelier vs Slap Cup: Which Fast-Paced Game is Better? (2025)",
+  title: "Chandelier vs Slap Cup: Which Fast-Paced Game is Better?",
   description: "Chandelier vs Slap Cup comparison - two fast-paced drinking games with cups and balls. Learn the differences and when to play each game.",
   keywords: [
     "chandelier vs slap cup",

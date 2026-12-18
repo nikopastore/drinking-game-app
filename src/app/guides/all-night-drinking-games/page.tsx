@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "All Night Drinking Games (2024) | Marathon Party Games",
+  title: "All Night Drinking Games | Marathon Party Games",
   description: "Drinking games designed for long nights! Complete guide with marathon games, pacing strategies, and activities that keep the party going until dawn.",
   keywords: ["all night drinking games", "marathon drinking games", "long drinking games", "party all night games", "hours long drinking games", "overnight party games"],
   openGraph: { title: "All Night Drinking Games", description: "Party until dawn!", type: "article", url: "https://sipwiki.app/guides/all-night-drinking-games" },

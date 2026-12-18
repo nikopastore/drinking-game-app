@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "15 Best Card Drinking Games (2025) | Games with a Deck of Cards",
+  title: "15 Best Card Drinking Games | Games with a Deck of Cards",
   description: "The best drinking games you can play with just a deck of cards! From Kings Cup to Ride the Bus, complete rules and strategies for every card game classic.",
   keywords: [
     "card drinking games",

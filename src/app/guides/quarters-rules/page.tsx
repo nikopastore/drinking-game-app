@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Quarters Rules: How to Play the Classic Coin Drinking Game (2024)",
+  title: "Quarters Rules: How to Play the Classic Coin Drinking Game",
   description: "Complete Quarters drinking game rules with bouncing techniques, wall shot rules, Speed Quarters, and pro tips. Master the classic coin game that's been played in bars for generations.",
   keywords: ["quarters rules", "quarters drinking game", "how to play quarters", "coin drinking game", "bounce quarters", "quarters game rules", "bar drinking games", "speed quarters"],
   openGraph: { title: "Quarters Rules: Complete Guide", description: "Master the classic Quarters drinking game.", type: "article", url: "https://sipwiki.app/guides/quarters-rules" },
@@ -146,7 +146,7 @@ export default function QuartersRulesPage() {
       <h2>Why Quarters Has Lasted Generations</h2>
       <p>Quarters works because it&apos;s the perfect bar game: minimal equipment, scales to any group, skill-based but with enough luck to keep it interesting, and creates genuine excitement when you&apos;re on a streak. It&apos;s been played in college dorms and dive bars since the 1960s, and it&apos;s not going anywhere.</p>
 
-      <p>Ready to play? Try our <Link href="/games/quarters" className="text-neon-pink hover:underline">digital Quarters game</Link> or browse more <Link href="/games/classic" className="text-neon-pink hover:underline">classic drinking games</Link>.</p>
+      <p>Ready to play? Try our <Link href="/games/quarters" className="text-neon-pink hover:underline">digital Quarters game</Link> or browse more <Link href="/games" className="text-neon-pink hover:underline">classic drinking games</Link>.</p>
     </GuideLayout>
   );
 }

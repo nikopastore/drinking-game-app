@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Labor Day Drinking Games: End of Summer BBQ Party (2025)",
+  title: "Labor Day Drinking Games: End of Summer BBQ Party",
   description: "Labor Day drinking games for the last big summer party! BBQ games, backyard challenges, and end-of-summer celebrations. Send off summer right.",
   keywords: [
     "labor day drinking games",

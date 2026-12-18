@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Olympics Drinking Games: Medal Ceremony Watch Party (2025)",
+  title: "Olympics Drinking Games: Medal Ceremony Watch Party",
   description: "Olympics drinking games for every sport! Medal ceremonies, national anthem rules, upset specials, and more. Make the Games even more exciting.",
   keywords: [
     "olympics drinking games",

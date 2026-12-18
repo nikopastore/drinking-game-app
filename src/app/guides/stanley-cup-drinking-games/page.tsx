@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Stanley Cup Drinking Games: NHL Playoff Watch Party (2025)",
+  title: "Stanley Cup Drinking Games: NHL Playoff Watch Party",
   description: "Stanley Cup drinking games for hockey fans! Goal rules, penalty box drinks, hat tricks, and overtime chaos. Make the playoffs even more intense.",
   keywords: [
     "stanley cup drinking games",

@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Horse Race Drinking Game Rules: Card Betting Game (2025 Guide)",
+  title: "Horse Race Drinking Game Rules: Card Betting Game",
   description: "Horse Race drinking game rules! Bet on which suit will win the race. Watch the Aces race down the track. Losers drink their bet! Complete setup and rules.",
   keywords: [
     "horse race rules",

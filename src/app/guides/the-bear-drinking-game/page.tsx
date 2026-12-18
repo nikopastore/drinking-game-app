@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "The Bear Drinking Game Rules 2025: Yes Chef Edition",
+  title: "The Bear Drinking Game Rules: Yes Chef Edition",
   description: "Complete drinking game rules for The Bear on Hulu/FX. Drink every time someone says 'Yes Chef', the kitchen descends into chaos, or Carmy has a meltdown.",
   keywords: [
     "The Bear drinking game",

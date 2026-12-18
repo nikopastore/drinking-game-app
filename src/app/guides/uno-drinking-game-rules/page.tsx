@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drunk Uno Rules (2024) | Complete Uno Drinking Game Guide",
+  title: "Drunk Uno Rules | Complete Uno Drinking Game Guide",
   description: "The ultimate Uno drinking game rules! Transform the classic card game into a hilarious drinking game with our complete guide, variations, and pro tips.",
   keywords: ["uno drinking game", "drunk uno rules", "uno drinking game rules", "drinking uno", "uno with alcohol", "uno card drinking game"],
   openGraph: { title: "Drunk Uno - The Complete Drinking Game Rules", description: "Turn Uno into the ultimate party game!", type: "article", url: "https://sipwiki.app/guides/uno-drinking-game-rules" },

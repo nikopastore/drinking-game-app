@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "150+ Most Likely To Questions (2024) | Funny, Dirty & Party Questions",
+  title: "150+ Most Likely To Questions | Funny, Dirty & Party Questions",
   description: "Best Most Likely To questions for drinking games and parties! Includes funny questions, spicy adult questions, and friend group questions. Vote and drink!",
   keywords: ["most likely to questions", "most likely to drinking game", "who is most likely to", "party voting game", "most likely to dirty", "most likely to funny"],
   openGraph: { title: "150+ Most Likely To Questions", description: "The best Most Likely To questions for any party.", type: "article", url: "https://sipwiki.app/guides/most-likely-to-questions" },

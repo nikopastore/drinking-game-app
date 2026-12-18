@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Beerio Kart Rules (2024) | Mario Kart Drinking Game Guide",
+  title: "Beerio Kart Rules | Mario Kart Drinking Game Guide",
   description: "Complete Beerio Kart rules - the legendary Mario Kart drinking game! Finish your beer before the race ends, but you can't drink and drive. Full guide with variations.",
   keywords: ["beerio kart", "beerio kart rules", "mario kart drinking game", "drunk mario kart", "mario kart beer game", "don't drink and drive game"],
   openGraph: { title: "Beerio Kart - Mario Kart Drinking Game", description: "Don't drink and drive!", type: "article", url: "https://sipwiki.app/guides/beerio-kart-rules" },

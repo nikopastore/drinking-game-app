@@ -115,7 +115,7 @@ export default function ApartmentDrinkingGamesPage() {
         <li><strong>Players:</strong> 4-8</li>
         <li><strong>Why it&apos;s apartment-perfect:</strong> Strategic, seated, engaging</li>
       </ul>
-      <p><Link href="/games/pyramid" className="text-neon-pink hover:underline">Full Pyramid Rules</Link></p>
+      <p><Link href="/games/beeramid" className="text-neon-pink hover:underline">Full Pyramid Rules</Link></p>
 
       <h3>9. Cheers to the Governor</h3>
       <p>Count from 1-21 around the circle. At 21, everyone toasts and drinks. The person who says 21 creates a new rule (swap numbers, actions, etc.).</p>
@@ -259,7 +259,7 @@ export default function ApartmentDrinkingGamesPage() {
       <ul>
         <li><Link href="/guides/drinking-games-for-parties" className="text-neon-pink hover:underline">Drinking Games for Parties</Link></li>
         <li><Link href="/guides/best-card-drinking-games" className="text-neon-pink hover:underline">Best Card Drinking Games</Link></li>
-        <li><Link href="/guides/two-player-drinking-games" className="text-neon-pink hover:underline">Two Player Drinking Games</Link></li>
+        <li><Link href="/guides/drinking-games-for-2" className="text-neon-pink hover:underline">Two Player Drinking Games</Link></li>
         <li><Link href="/guides/drinking-games-for-small-groups" className="text-neon-pink hover:underline">Games for Small Groups</Link></li>
       </ul>
     </GuideLayout>

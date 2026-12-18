@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Wednesday Drinking Game Rules 2025: Nevermore Edition",
+  title: "Wednesday Drinking Game Rules: Nevermore Edition",
   description: "Complete Wednesday Addams drinking game rules for the Netflix series! Drink every time Wednesday is deadpan, Thing appears, or Enid is enthusiastic.",
   keywords: [
     "Wednesday drinking game",

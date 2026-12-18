@@ -4,8 +4,8 @@ import { QuickAnswer, ComparisonTable, GameComparisonTable } from "@/components/
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Games: The Complete Guide to 100+ Party Games (2025)",
-  description: "The ultimate drinking games guide. Learn rules for 100+ games including Beer Pong, Kings Cup, Flip Cup, and more. Organized by player count, materials, and occasion.",
+  title: "Drinking Games: The Complete Guide to Party Games",
+  description: "The ultimate drinking games guide. Learn rules for games including Beer Pong, Kings Cup, Flip Cup, and more. Organized by player count, materials, and occasion.",
   keywords: [
     "drinking games",
     "party drinking games",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "popular drinking games",
   ],
   openGraph: {
-    title: "Drinking Games: Complete Guide to 100+ Party Games",
+    title: "Drinking Games: Complete Guide to Party Games",
     description: "The definitive drinking games encyclopedia. Rules, variations, and tips for every occasion.",
     type: "article",
     url: "https://sipwiki.app/guides/drinking-games",
@@ -47,7 +47,7 @@ export default function DrinkingGamesPillarPage() {
       "url": "https://sipwiki.app",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://sipwiki.app/logo.png"
+        "url": "https://sipwiki.app/icons/icon-512x512.png"
       }
     },
     "datePublished": "2024-12-22",
@@ -83,7 +83,7 @@ export default function DrinkingGamesPillarPage() {
           Drinking games are social activities that combine rules, competition, and drinking into entertaining party experiences. They range from skill-based games like <Link href="/games/beer-pong" className="text-neon-pink hover:underline">Beer Pong</Link> to social games like <Link href="/games/never-have-i-ever" className="text-neon-pink hover:underline">Never Have I Ever</Link>. The best drinking games create memorable moments, break the ice at parties, and bring people together.
         </p>
         <p>
-          This guide covers <strong>over 100 drinking games</strong>, organized by player count, materials needed, difficulty level, and occasion. Whether you're looking for <Link href="/guides/drinking-games-for-2" className="text-neon-pink hover:underline">games for couples</Link>, <Link href="/guides/drinking-games-for-large-groups" className="text-neon-pink hover:underline">large group games</Link>, or <Link href="/guides/drinking-games-without-cards" className="text-neon-pink hover:underline">games that need no equipment</Link>, we've got you covered.
+          This guide covers <strong>party games</strong>, organized by player count, materials needed, difficulty level, and occasion. Whether you're looking for <Link href="/guides/drinking-games-for-2" className="text-neon-pink hover:underline">games for couples</Link>, <Link href="/guides/drinking-games-for-large-groups" className="text-neon-pink hover:underline">large group games</Link>, or <Link href="/guides/drinking-games-without-cards" className="text-neon-pink hover:underline">games that need no equipment</Link>, we've got you covered.
         </p>
 
         <h2>The Most Popular Drinking Games</h2>

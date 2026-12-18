@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "20 Best College Drinking Games (2024) | Dorm & Frat Party Games",
+  title: "20 Best College Drinking Games | Dorm & Frat Party Games",
   description: "The definitive college drinking games list! From basement beer pong to dorm room cards. RA-proof options, frat classics, tailgate essentials, and freshman survival tips.",
   keywords: ["college drinking games", "frat party games", "dorm drinking games", "college party games", "university drinking games", "best college games", "21+ college games"],
   openGraph: { title: "20 Best College Drinking Games", description: "Games that defined the college experience.", type: "article", url: "https://sipwiki.app/guides/college-drinking-games" },

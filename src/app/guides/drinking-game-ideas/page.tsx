@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Game Ideas (2024) | 100+ Game Ideas & Inspiration",
+  title: "Drinking Game Ideas | 100+ Game Ideas & Inspiration",
   description: "Need drinking game inspiration? 100+ ideas for every occasion, group size, and vibe. Find your perfect game tonight!",
   keywords: ["drinking game ideas", "drinking games list", "party game ideas", "drinking game inspiration", "what drinking game to play"],
   openGraph: { title: "Drinking Game Ideas", description: "100+ ideas for any party!", type: "article", url: "https://sipwiki.app/guides/drinking-game-ideas" },

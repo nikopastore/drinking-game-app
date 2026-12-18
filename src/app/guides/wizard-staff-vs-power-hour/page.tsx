@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Wizard Staff vs Power Hour: Endurance Drinking Game Comparison (2025)",
+  title: "Wizard Staff vs Power Hour: Endurance Drinking Game Comparison",
   description: "Wizard Staff vs Power Hour - two endurance drinking challenges compared. Learn the differences and which marathon drinking game is right for you.",
   keywords: [
     "wizard staff vs power hour",

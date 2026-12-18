@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Video Game Drinking Games (2024) | Gaming + Drinking Rules",
+  title: "Video Game Drinking Games | Gaming + Drinking Rules",
   description: "Drinking games for video games! Rules for Mario Kart, Smash Bros, Call of Duty, and more. Level up your gaming nights.",
   keywords: ["video game drinking games", "gaming drinking games", "mario kart drinking game", "smash bros drinking game", "drunk gaming"],
   openGraph: { title: "Video Game Drinking Games", description: "Level up + drink up!", type: "article", url: "https://sipwiki.app/guides/video-game-drinking-games" },

@@ -3,7 +3,7 @@ import { GuideLayout } from "@/components/GuideLayout";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Drinking Games for Coworkers (2024) | Work Party Games",
+  title: "Drinking Games for Coworkers | Work Party Games",
   description: "Appropriate drinking games for work events! Fun games for office parties, happy hours, and team building that won't get you fired.",
   keywords: ["drinking games for coworkers", "work drinking games", "office party drinking games", "team building drinking games", "happy hour games"],
   openGraph: { title: "Drinking Games for Coworkers", description: "Work appropriate fun!", type: "article", url: "https://sipwiki.app/guides/drinking-games-for-coworkers" },

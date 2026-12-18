@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Drinking Games for 8 People (2025) | Perfect Party Games",
+  title: "Best Drinking Games for 8 People | Perfect Party Games",
   description: "The best drinking games for exactly 8 people. Perfect 4v4 team splits for Flip Cup, Beer Pong tournaments, and more. Ideal party size!",
   keywords: [
     "drinking games for 8 people",
@@ -223,7 +223,11 @@ export default function DrinkingGamesFor8Page() {
           </div>
         </div>
 
-        <h2>Team Setups for 8 Players</h2>
+        <h2>One-table schedule for eight players</h2>
+<p>Pair up into teams A, B, C and D. For a <Link href="/games/beer-pong">Beer Pong</Link> round robin, use this order. Each team plays three games and meets every other team once.</p>
+<ol><li>A vs B, then C vs D</li><li>A vs C, then B vs D</li><li>A vs D, then B vs C</li></ol>
+<p>Score one point for each win. To keep the night moving, set a timer for each match and count remaining cups at the buzzer. Break a tie with one throw per team, taking turns shooting first. For a shorter schedule, use the bracket below.</p>
+<h2>Team Setups for 8 Players</h2>
 
         <h3>4v4 Games</h3>
         <p>The classic split. Works for:</p>

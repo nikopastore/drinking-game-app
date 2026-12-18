@@ -4,7 +4,7 @@ import { QuickAnswer, ComparisonTable } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Flip Cup vs Slap Cup: Which Relay Game to Play? (2024)",
+  title: "Flip Cup vs Slap Cup: Which Relay Game to Play?",
   description: "Flip Cup vs Slap Cup comparison! Both are high-energy cup games but completely different mechanics. Rules, intensity, party size, and which is better for your crew.",
   keywords: ["flip cup vs slap cup", "slap cup vs flip cup", "difference between flip cup and slap cup"],
   openGraph: { title: "Flip Cup vs Slap Cup Comparison", type: "article", url: "https://sipwiki.app/guides/flip-cup-vs-slap-cup" },

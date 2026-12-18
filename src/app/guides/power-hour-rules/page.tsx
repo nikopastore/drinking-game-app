@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Power Hour Rules: 60 Shots in 60 Minutes Drinking Game (2024)",
+  title: "Power Hour Rules: 60 Shots in 60 Minutes Drinking Game",
   description: "Power Hour rules explained! Take a shot of beer every minute for an hour. Learn variations, playlists, and tips to survive this legendary endurance drinking game.",
   keywords: ["power hour rules", "power hour drinking game", "60 shots 60 minutes", "power hour playlist", "century club", "drinking game endurance"],
   openGraph: { title: "Power Hour Rules", description: "The legendary 60-minute drinking challenge.", type: "article", url: "https://sipwiki.app/guides/power-hour-rules" },

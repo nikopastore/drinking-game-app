@@ -4,7 +4,7 @@ import { QuickAnswer } from "@/components/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Drinking Games for 5 People (2025) | Goldilocks Group Size",
+  title: "Best Drinking Games for 5 People | Goldilocks Group Size",
   description: "The best drinking games for exactly 5 people. Not too small, not too big - five is the sweet spot for competitive games, card games, and party chaos!",
   keywords: [
     "drinking games for 5",
